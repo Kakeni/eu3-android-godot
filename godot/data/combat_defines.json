@@ -1,0 +1,77 @@
+{
+  "phase_days": 3,
+  "dice_sides": 10,
+  "min_retreat_days": 12,
+  "front_line_modifier": 1.0,
+  "back_line_modifier": 0.5,
+  "base_damage_table": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    160,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500,
+    600
+  ],
+  "strength_mult": 0.2,
+  "morale_mult": 1.75,
+  "morale_divisor": 3.0,
+  "tactics_combined_bonus": 1.25,
+  "overrun_ratio": 10.0,
+  "early_wipe_ratio": 2.0,
+  "base_max_morale": 2.5,
+  "daily_morale_recovery": 0.01,
+  "monthly_morale_recovery": 0.3,
+  "tech_base": {
+    "level": 3,
+    "military_tactics": 1.0,
+    "land_morale": 0.0,
+    "infantry_fire": 0.05,
+    "cavalry_fire": 0.0,
+    "artillery_fire": 0.05,
+    "infantry_shock": 0.4,
+    "cavalry_shock": 0.8,
+    "artillery_shock": 0.044
+  },
+  "siege": {
+    "cycle_days": 30,
+    "max_progress": 8,
+    "garrison_per_level": 1000,
+    "assault_attacker_loss": 1.0,
+    "assault_defender_loss": 0.05,
+    "assault_dice_modifier": 5
+  },
+  "naval": {
+    "tech_base": {
+      "level": 3,
+      "range": 115.0,
+      "bigship_fire": 0.25,
+      "lightship_fire": 0.25,
+      "galley_fire": 0.25,
+      "transport_fire": 0.25,
+      "bigship_shock": 0.25,
+      "lightship_shock": 0.5,
+      "galley_shock": 0.7,
+      "transport_shock": 0.5
+    },
+    "ship_repair_speed": 0.1,
+    "open_sea_attrition_months": 2
+  },
+  "colonial": {
+    "colonist_cost": 20.0,
+    "colonist_chance": 0.35,
+    "colonial_growth": 50,
+    "colony_city_threshold": 1000,
+    "initial_colony_pop": 100,
+    "colonist_pop_bonus": 100,
+    "colonial_maintenance": 20.0
+  }
+}

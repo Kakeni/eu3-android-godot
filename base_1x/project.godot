@@ -1,0 +1,29 @@
+config_version=5
+
+[application]
+config/name="Atlas de las Tres Costas"
+config/version="0.1.0"
+config/icon="res://assets/compass.png"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+run/main_scene="res://scenes/campaign.tscn"
+config/quit_on_go_back=false
+run/max_fps=45
+run/low_processor_mode=true
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+limits/opengl/max_lights_per_object=1
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.047, 0.102, 0.118, 1)
+
+[gui]
+theme/default_font_multichannel_signed_distance_field=true
+

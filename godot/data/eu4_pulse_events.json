@@ -1,0 +1,1905 @@
+{
+  "pulses": {
+    "on_bi_yearly_pulse": [
+      {
+        "id": 91001,
+        "key": "pulse_comet_sighted",
+        "type": "country",
+        "title": "¡Un cometa ha sido avistado!",
+        "desc": "Una larga cola de luz cruza el cielo de $CAPITAL$. El astrónomo de la corte promete explicar el fenómeno en cuanto recupere su escalera. La multitud ya la ha usado para subir al campanario a tocar a rebato.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "¡Que dimita el astrónomo! Él lleva las cuentas del cielo.",
+            "ai_chance": 25,
+            "effects": [
+              {"op": "stability", "val": -1}
+            ]
+          },
+          {
+            "name": "Cerremos las ventanas hasta que pase el mal agüero.",
+            "ai_chance": 25,
+            "effects": [
+              {"op": "stability", "val": -1}
+            ]
+          },
+          {
+            "name": "¿Y si le cobramos un peaje por cruzar nuestro cielo?",
+            "ai_chance": 25,
+            "effects": [
+              {"op": "stability", "val": -1}
+            ]
+          },
+          {
+            "name": "¡Devolvedle la escalera, por lo menos!",
+            "ai_chance": 25,
+            "effects": [
+              {"op": "stability", "val": -1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 45,
+        "weight_multipliers": []
+      },
+      {
+        "id": 91002,
+        "key": "pulse_court_portrait",
+        "type": "country",
+        "title": "Un retrato demasiado fiel",
+        "desc": "El pintor de la corte ha incluido en un retrato de grupo a cada consejero con el legajo que tenía delante. A plena luz se distingue en uno de ellos la lista de pensiones secretas. El embajador que encargó la copia viene mañana a recogerla.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Paguemos al pintor para que sustituya el legajo por un atlas.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "treasury", "val": -20},
+              {"op": "prestige", "val": 6}
+            ]
+          },
+          {
+            "name": "Publiquemos las pensiones y revisemos la lista.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "government_tech", "val": 100},
+              {"op": "badboy", "val": -1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 90,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "advisor", "val": "artist"}
+            ],
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "id": 91003,
+        "key": "pulse_advisors_debate",
+        "type": "country",
+        "title": "La cátedra vacante",
+        "desc": "Dos sabios aspiran a la cátedra que paga el consejo. El primero ha calculado cuánto grano pierde cada molino por una mala nivelación. El segundo sabe fechar una carta por el sello y ha descubierto tres privilegios falsos en el archivo.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Que el geómetra instruya a los maestros molineros.",
+            "ai_chance": 55,
+            "effects": [
+              {"op": "production_tech", "val": 125},
+              {"op": "treasury", "val": -15}
+            ]
+          },
+          {
+            "name": "Demos al archivero las llaves de la cancillería.",
+            "ai_chance": 45,
+            "effects": [
+              {"op": "government_tech", "val": 100},
+              {"op": "diplomats", "val": 1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 110,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "advisor", "val": "natural_scientist"}
+            ],
+            "factor": 1.8
+          }
+        ]
+      },
+      {
+        "id": 91004,
+        "key": "pulse_veterans_pay",
+        "type": "country",
+        "title": "Las pagas de los veteranos",
+        "desc": "Al licenciar a una compañía, el contador ha descubierto que las pagas pendientes superan el contenido del cofre. Los veteranos aceptarían quedarse como instructores si sus familias reciben de inmediato una parte de lo que se les debe.",
+        "trigger": [
+          {"op": "manpower_percentage", "val": 0.1}
+        ],
+        "options": [
+          {
+            "name": "Paguemos los atrasos y conservemos a los instructores.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "years_of_income", "val": -0.2},
+              {"op": "army_tradition", "val": 0.08},
+              {"op": "land_tech", "val": 60}
+            ]
+          },
+          {
+            "name": "Concedamos parcelas a quienes vuelvan a sus aldeas.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "manpower", "val": 1},
+              {"op": "war_exhaustion", "val": -1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "war_exhaustion", "val": 2}
+            ],
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "id": 91005,
+        "key": "pulse_pilots_soundings",
+        "type": "country",
+        "title": "El banco de arena errante",
+        "desc": "Dos pilotos han marcado profundidades distintas en la entrada del puerto. Una sonda nueva confirma que las crecidas desplazan el canal cada invierno. El gremio ofrece mantener una barca en la bocana si puede cobrar por guiar a los mercantes.",
+        "trigger": [
+          {"op": "num_of_ports", "val": 1}
+        ],
+        "options": [
+          {
+            "name": "Encarguemos a la marina una nueva carta de la costa.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "treasury", "val": -20},
+              {"op": "navy_tradition", "val": 0.08},
+              {"op": "naval_tech", "val": 90}
+            ]
+          },
+          {
+            "name": "Arrendemos el servicio de practicaje al gremio.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "years_of_income", "val": 0.15},
+              {"op": "merchants", "val": 1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "advisor", "val": "navigator"}
+            ],
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "id": 91006,
+        "key": "pulse_clipped_coin",
+        "type": "country",
+        "title": "Ducados de poco peso",
+        "desc": "Un cambista ha pesado las monedas del último pago de impuestos. A muchas les falta una fina tira del borde y las piezas enteras han desaparecido de los mercados. Los oficiales de la ceca ofrecen acuñar de nuevo las recortadas.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Retiremos la moneda ligera y asumamos la pérdida.",
+            "ai_chance": 70,
+            "effects": [
+              {"op": "years_of_income", "val": -0.2},
+              {"op": "inflation", "val": -0.5},
+              {"op": "production_tech", "val": 65}
+            ]
+          },
+          {
+            "name": "Aceptémosla por su valor nominal hasta la próxima feria.",
+            "ai_chance": 30,
+            "effects": [
+              {"op": "years_of_income", "val": 0.3},
+              {"op": "inflation", "val": 0.4}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "inflation", "val": 2}
+            ],
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "id": 91007,
+        "key": "pulse_fair_scales",
+        "type": "country",
+        "title": "Dos pesas para una misma libra",
+        "desc": "Un mercader forastero ha demostrado que los corredores de la feria compran con una libra más pesada que la que usan para vender. Los jueces piden una pesa de bronce que sirva de patrón y una multa para quienes la alteren.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Encarguemos pesas oficiales para cada mercado.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "treasury", "val": -15},
+              {"op": "trade_tech", "val": 120},
+              {"op": "merchants", "val": 1}
+            ]
+          },
+          {
+            "name": "Dejemos que los gremios indemnicen al mercader.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "prestige", "val": 4},
+              {"op": "badboy", "val": -1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 115,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "idea", "val": "national_trade_policy"}
+            ],
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "id": 91008,
+        "key": "pulse_millrace",
+        "type": "province",
+        "title": "El pleito de la acequia",
+        "desc": "El molinero de $PROVINCENAME$ ha elevado su presa un palmo y los huertos de aguas abajo se han secado. Los regantes proponen turnos de agua por escrito. El concejo preferiría ensanchar el cauce con dinero del impuesto de molienda.",
+        "trigger": [
+          {"op": "base_tax", "val": 2}
+        ],
+        "options": [
+          {
+            "name": "Costeemos las obras con cargo al tesoro.",
+            "ai_chance": 55,
+            "effects": [
+              {"op": "treasury", "val": -35},
+              {"op": "base_tax", "val": 1}
+            ]
+          },
+          {
+            "name": "Grabemos los turnos de riego en la piedra del azud.",
+            "ai_chance": 45,
+            "effects": [
+              {"op": "revolt_risk", "val": -2},
+              {"op": "production_tech", "val": 85}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 95,
+        "weight_multipliers": []
+      }
+    ],
+    "on_tri_yearly_pulse": [
+      {
+        "id": 91009,
+        "key": "pulse_ambassadors_precedence",
+        "type": "country",
+        "title": "El orden de las carrozas",
+        "desc": "Dos embajadas reclaman el primer lugar en la entrada solemne de $CAPITAL$. El maestro de ceremonias ha encontrado una plaza con dos arcos idénticos. Habría que derribar varios puestos del mercado para que las carrozas llegaran a la vez.",
+        "trigger": [
+          {"op": "num_of_allies", "val": 1}
+        ],
+        "options": [
+          {
+            "name": "Indemnicemos a los vendedores y abramos los dos pasos.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "treasury", "val": -25},
+              {"op": "prestige", "val": 8},
+              {"op": "diplomats", "val": 1}
+            ]
+          },
+          {
+            "name": "Recibamos a los enviados en audiencias privadas.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "diplomats", "val": 2},
+              {"op": "prestige", "val": -3}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": []
+      },
+      {
+        "id": 91010,
+        "key": "pulse_letters_of_credit",
+        "type": "country",
+        "title": "Una firma en la feria",
+        "desc": "Una casa de mercaderes ofrece pagar nuestras compras en el extranjero mediante letras giradas sobre la próxima feria. Los arrieros se ahorrarían el transporte de plata, pero la quiebra de un solo corresponsal podría dejar sin fondos a todos los demás.",
+        "trigger": [
+          {"op": "merchants", "val": 1}
+        ],
+        "options": [
+          {
+            "name": "Respaldemos las letras y examinemos las cuentas de la casa.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "merchants", "val": 2},
+              {"op": "trade_tech", "val": 150},
+              {"op": "treasury", "val": -30}
+            ]
+          },
+          {
+            "name": "Exijamos un depósito de plata por cada letra.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "years_of_income", "val": 0.25},
+              {"op": "inflation", "val": -0.2}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": []
+      },
+      {
+        "id": 91011,
+        "key": "pulse_parish_registers",
+        "type": "country",
+        "title": "Los libros de la parroquia",
+        "desc": "El clero conserva en arcas separadas las partidas de bautismo, matrimonio y entierro. Tras el incendio de una sacristía, varias familias han perdido la prueba de sus derechos de herencia. Los párrocos se ofrecen a enviar copias cada año.",
+        "trigger": [
+          {"op": "religion_group", "val": "christian"}
+        ],
+        "options": [
+          {
+            "name": "Paguemos un escribano para reunir los duplicados.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "treasury", "val": -30},
+              {"op": "government_tech", "val": 170},
+              {"op": "stability", "val": 1}
+            ]
+          },
+          {
+            "name": "Confiemos el archivo a los monasterios de la comarca.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "missionaries", "val": 2},
+              {"op": "prestige", "val": 5}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "advisor", "val": "theologian"}
+            ],
+            "factor": 1.6
+          }
+        ]
+      },
+      {
+        "id": 91012,
+        "key": "pulse_provincial_audit",
+        "type": "province",
+        "title": "El padrón de los ausentes",
+        "desc": "En $PROVINCENAME$ todavía pagan tributo vecinos fallecidos hace veinte años. Los herederos presentan recibos por duplicado y el recaudador atribuye la diferencia a un error de copia. Los alcaldes proponen rehacer el padrón casa por casa.",
+        "trigger": [
+          {"op": "is_capital", "val": "no"}
+        ],
+        "options": [
+          {
+            "name": "Enviemos visitadores desde la capital.",
+            "ai_chance": 55,
+            "effects": [
+              {"op": "treasury", "val": -40},
+              {"op": "base_tax", "val": 1},
+              {"op": "revolt_risk", "val": 1}
+            ]
+          },
+          {
+            "name": "Devolvamos los cobros indebidos y aceptemos el padrón local.",
+            "ai_chance": 45,
+            "effects": [
+              {"op": "years_of_income", "val": -0.15},
+              {"op": "revolt_risk", "val": -3},
+              {"op": "prestige", "val": 5}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 110,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "revolt_risk", "val": 2}
+            ],
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "id": 91013,
+        "key": "pulse_guild_seats",
+        "type": "country",
+        "title": "Los bancos del concejo",
+        "desc": "Los burgueses que prestaron dinero para reparar las murallas reclaman dos asientos en el concejo. Las familias nobles han retirado los bancos de la sala para que nadie pueda ocuparlos mientras se resuelve el pleito.",
+        "trigger": [
+          {"op": "num_of_cities", "val": 2}
+        ],
+        "options": [
+          {
+            "name": "Concedamos voz y voto a los prestamistas.",
+            "ai_chance": 55,
+            "effects": [
+              {"op": "aristocracy_plutocracy", "val": 1},
+              {"op": "merchants", "val": 1},
+              {"op": "trade_tech", "val": 100}
+            ]
+          },
+          {
+            "name": "Confirmemos los asientos hereditarios y cobremos una contribución.",
+            "ai_chance": 45,
+            "effects": [
+              {"op": "aristocracy_plutocracy", "val": -1},
+              {"op": "years_of_income", "val": 0.3},
+              {"op": "manpower", "val": 1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": []
+      },
+      {
+        "id": 91014,
+        "key": "pulse_recruiting_fair",
+        "type": "country",
+        "title": "La feria de los reclutas",
+        "desc": "Los capitanes han plantado sus mesas de reclutamiento junto a la feria de ganado. Los labradores piden que los mozos puedan terminar la siega antes de presentarse en el cuartel. Con una pequeña prima aceptarían firmar hoy mismo.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Paguemos la prima y esperemos al final de la siega.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "treasury", "val": -35},
+              {"op": "manpower", "val": 2},
+              {"op": "war_exhaustion", "val": -1}
+            ]
+          },
+          {
+            "name": "Hagamos efectiva la leva esta semana.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "manpower", "val": 3},
+              {"op": "revolt_risk", "val": 2}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 95,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {
+                "op": "NOT",
+                "children": [
+                  {"op": "manpower_percentage", "val": 0.4}
+                ]
+              }
+            ],
+            "factor": 2
+          }
+        ]
+      }
+    ],
+    "on_four_year_pulse": [
+      {
+        "id": 91015,
+        "key": "pulse_colonial_boom",
+        "type": "country",
+        "title": "Cartas de ultramar",
+        "desc": "La última nave ha traído cartas de familias que ya cosechan en ultramar. En el muelle se leen de mano en mano las listas de semillas y herramientas que piden. Hay más pasajeros dispuestos a embarcar que plazas en los barcos de la próxima salida.",
+        "trigger": [
+          {"op": "num_of_ports", "val": 1},
+          {
+            "op": "OR",
+            "children": [
+              {"op": "has_colonies", "val": "yes"},
+              {"op": "colonists", "val": 1}
+            ]
+          }
+        ],
+        "options": [
+          {
+            "name": "Fletemos otra nave para las familias y sus aperos.",
+            "ai_chance": 70,
+            "effects": [
+              {"op": "years_of_income", "val": -0.35},
+              {"op": "colonists", "val": 2},
+              {"op": "prestige", "val": 6}
+            ]
+          },
+          {
+            "name": "Reservemos las bodegas para el comercio de suministros.",
+            "ai_chance": 30,
+            "effects": [
+              {"op": "merchants", "val": 2},
+              {"op": "trade_tech", "val": 150}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "idea", "val": "colonial_ventures"}
+            ],
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "id": 91016,
+        "key": "pulse_regional_famine",
+        "type": "province",
+        "title": "El último granero de la comarca",
+        "desc": "La lluvia ha germinado el grano en las espigas de $PROVINCENAME$. El único granero que sigue seco guarda la simiente del año próximo. Si se reparte ahora, habrá que comprar en otra provincia todo lo necesario para la siembra.",
+        "trigger": [
+          {"op": "trade_goods", "val": "grain"}
+        ],
+        "options": [
+          {
+            "name": "Compremos harina fuera y conservemos la simiente.",
+            "ai_chance": 70,
+            "effects": [
+              {"op": "years_of_income", "val": -0.4},
+              {"op": "revolt_risk", "val": -3},
+              {"op": "prestige", "val": 5}
+            ]
+          },
+          {
+            "name": "Abramos el granero y reduzcamos la próxima siembra.",
+            "ai_chance": 30,
+            "effects": [
+              {"op": "base_tax", "val": -1},
+              {"op": "revolt_risk", "val": -1},
+              {"op": "war_exhaustion", "val": -1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 135,
+        "weight_multipliers": []
+      },
+      {
+        "id": 91017,
+        "key": "pulse_summer_manoeuvres",
+        "type": "country",
+        "title": "Las maniobras de verano",
+        "desc": "Tres regimientos convocados para una revista han llegado con una semana de diferencia. Sus coroneles cuentan las jornadas de marcha de tres maneras distintas. El intendente propone reunirlos de nuevo con itinerarios y horarios comunes.",
+        "trigger": [
+          {"op": "war", "val": "no"}
+        ],
+        "options": [
+          {
+            "name": "Repitamos las maniobras a expensas del tesoro.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "years_of_income", "val": -0.25},
+              {"op": "army_tradition", "val": 0.12},
+              {"op": "land_tech", "val": 140}
+            ]
+          },
+          {
+            "name": "Copiemos los itinerarios para las escuelas de oficiales.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "army_tradition", "val": 0.05},
+              {"op": "land_tech", "val": 100}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": []
+      },
+      {
+        "id": 91018,
+        "key": "pulse_royal_dockyards",
+        "type": "country",
+        "title": "Una grada bajo techo",
+        "desc": "Los carpinteros de ribera han cubierto una grada con la madera de un almacén abandonado. Ahora pueden trabajar en los meses de lluvia. Piden conservar la estructura y levantar a su lado un taller para enseñar el oficio a los aprendices.",
+        "trigger": [
+          {"op": "num_of_ports", "val": 1}
+        ],
+        "options": [
+          {
+            "name": "Concedamos madera para el taller y paguemos a los maestros.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "treasury", "val": -60},
+              {"op": "naval_tech", "val": 250},
+              {"op": "navy_tradition", "val": 0.1}
+            ]
+          },
+          {
+            "name": "Alquilemos la grada a los armadores mercantes.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "years_of_income", "val": 0.4},
+              {"op": "trade_tech", "val": 120}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": []
+      },
+      {
+        "id": 91019,
+        "key": "pulse_tax_reform",
+        "type": "country",
+        "title": "Las rentas en subasta",
+        "desc": "Los arrendadores de impuestos han dejado de competir entre sí. En la última subasta todos ofrecieron la misma cifra, hasta la última moneda de cobre. Los contadores aseguran que una administración directa daría más fruto al cabo de varios años.",
+        "trigger": [
+          {"op": "num_of_cities", "val": 2}
+        ],
+        "options": [
+          {
+            "name": "Contratemos recaudadores que respondan ante el consejo.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "years_of_income", "val": -0.3},
+              {"op": "centralization_decentralization", "val": -1},
+              {"op": "government_tech", "val": 220}
+            ]
+          },
+          {
+            "name": "Dividamos los contratos y admitamos a los gremios en la puja.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "years_of_income", "val": 0.5},
+              {"op": "merchants", "val": 1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": []
+      },
+      {
+        "id": 91020,
+        "key": "pulse_court_intrigue",
+        "type": "country",
+        "title": "La carta sin lacre",
+        "desc": "Al retirar una bandeja, un criado ha encontrado una carta que promete la próxima vacante del consejo a cambio de un préstamo privado. La letra parece la del secretario, pero falta su sello. Un juicio público revelaría el nombre de quien prestó el dinero.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Entreguemos la carta a los jueces y abramos los libros.",
+            "ai_chance": 55,
+            "effects": [
+              {"op": "stability", "val": -1},
+              {"op": "badboy", "val": -3},
+              {"op": "government_tech", "val": 220}
+            ]
+          },
+          {
+            "name": "Aceptemos la renuncia discreta del secretario.",
+            "ai_chance": 45,
+            "effects": [
+              {"op": "prestige", "val": -6},
+              {"op": "stability", "val": 1},
+              {"op": "diplomats", "val": 1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {"op": "regency", "val": "yes"}
+            ],
+            "factor": 1.7
+          }
+        ]
+      }
+    ],
+    "on_five_year_pulse": [
+      {
+        "id": 91021,
+        "key": "pulse_ocean_routes",
+        "type": "country",
+        "title": "Una ruta regular entre dos océanos",
+        "desc": "Por primera vez los pilotos de tres puertos han reunido sus diarios de viaje. Comparando las fechas de salida y las escalas han trazado un calendario que permitiría despachar una flota cada año. Los armadores quieren prioridad para sus cargamentos y los colonos para sus familias.",
+        "trigger": [
+          {"op": "num_of_ports", "val": 1}
+        ],
+        "options": [
+          {
+            "name": "Reservemos pasajes para familias de artesanos.",
+            "ai_chance": 55,
+            "effects": [
+              {"op": "colonists", "val": 3},
+              {"op": "naval_tech", "val": 300},
+              {"op": "years_of_income", "val": -0.5}
+            ]
+          },
+          {
+            "name": "Concedamos licencias de carga a las compañías mercantiles.",
+            "ai_chance": 45,
+            "effects": [
+              {"op": "merchants", "val": 2},
+              {"op": "years_of_income", "val": 0.75},
+              {"op": "navy_tradition", "val": 0.15}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 90,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {
+                "op": "OR",
+                "children": [
+                  {"op": "idea", "val": "quest_for_the_new_world"},
+                  {"op": "idea", "val": "colonial_ventures"},
+                  {"op": "idea", "val": "land_of_opportunity"},
+                  {"op": "idea", "val": "vice_roys"}
+                ]
+              }
+            ],
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "id": 91022,
+        "key": "pulse_national_exchange",
+        "type": "country",
+        "title": "La gran bolsa de contratación",
+        "desc": "Los corredores de las ferias quieren reunirse todo el año en una lonja de $CAPITAL$. Ofrecen publicar cada mañana los cambios de moneda y el precio del crédito. Los banqueros aceptarían sufragar el edificio si pudieran reservarse el acceso a las subastas de deuda.",
+        "trigger": [
+          {"op": "num_of_cities", "val": 1}
+        ],
+        "options": [
+          {
+            "name": "Construyamos una lonja abierta a todos los corredores.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "years_of_income", "val": -0.5},
+              {"op": "trade_tech", "val": 400},
+              {"op": "merchants", "val": 3},
+              {"op": "prestige", "val": 8}
+            ]
+          },
+          {
+            "name": "Aceptemos el dinero de los banqueros a cambio de crédito barato.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "years_of_income", "val": 0.75},
+              {"op": "inflation", "val": -0.6},
+              {"op": "production_tech", "val": 150}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {
+                "op": "OR",
+                "children": [
+                  {"op": "idea", "val": "merchant_adventures"},
+                  {"op": "idea", "val": "shrewd_commerce_practise"},
+                  {"op": "idea", "val": "national_trade_policy"},
+                  {"op": "idea", "val": "national_bank"},
+                  {"op": "idea", "val": "smithian_economics"},
+                  {"op": "idea", "val": "bureaucracy"},
+                  {"op": "idea", "val": "scientific_revolution"}
+                ]
+              }
+            ],
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "id": 91023,
+        "key": "pulse_general_muster",
+        "type": "country",
+        "title": "La revista general del ejército",
+        "desc": "Los registros de la última década revelan que las mismas aldeas aportan casi todos los reclutas. Los capitanes proponen repartir los cupos entre todos los distritos. Sus tenientes prefieren mantener compañías pequeñas y dedicar la diferencia a la formación de oficiales.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Distribuyamos los cupos según la población de cada distrito.",
+            "ai_chance": 50,
+            "effects": [
+              {"op": "manpower", "val": 5},
+              {"op": "war_exhaustion", "val": -2},
+              {"op": "quality_quantity", "val": 1}
+            ]
+          },
+          {
+            "name": "Fundemos una academia para los oficiales de todas las provincias.",
+            "ai_chance": 50,
+            "effects": [
+              {"op": "army_tradition", "val": 0.2},
+              {"op": "land_tech", "val": 300},
+              {"op": "years_of_income", "val": -0.5},
+              {"op": "quality_quantity", "val": -1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 100,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {
+                "op": "OR",
+                "children": [
+                  {"op": "idea", "val": "military_drill"},
+                  {"op": "idea", "val": "battlefield_commisions"},
+                  {"op": "idea", "val": "superior_seamanship"},
+                  {"op": "idea", "val": "glorious_arms"},
+                  {"op": "idea", "val": "grand_army"},
+                  {"op": "idea", "val": "national_conscripts"},
+                  {"op": "idea", "val": "press_gangs"},
+                  {"op": "idea", "val": "regimental_system"}
+                ]
+              }
+            ],
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "id": 91024,
+        "key": "pulse_concord",
+        "type": "country",
+        "title": "Una carta de concordia",
+        "desc": "Los magistrados piden una ley común para los matrimonios de familias de distinta confesión. Hoy una herencia válida en una ciudad puede perderse al otro lado del río. Las autoridades religiosas han enviado delegados para acordar qué tribunal conocerá de estos pleitos.",
+        "trigger": [
+          {"op": "num_of_cities", "val": 2}
+        ],
+        "options": [
+          {
+            "name": "Reconozcamos los contratos ante un juez civil.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "stability", "val": 2},
+              {"op": "innovative_narrowminded", "val": -1},
+              {"op": "diplomats", "val": 2}
+            ]
+          },
+          {
+            "name": "Convoquemos un sínodo y publiquemos sus acuerdos.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "missionaries", "val": 3},
+              {"op": "prestige", "val": 12},
+              {"op": "stability", "val": 1},
+              {"op": "years_of_income", "val": -0.25}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 95,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {
+                "op": "OR",
+                "children": [
+                  {"op": "idea", "val": "divine_supremacy"},
+                  {"op": "idea", "val": "deus_vult"},
+                  {"op": "idea", "val": "church_attendance_duty"},
+                  {"op": "idea", "val": "ecumenism"},
+                  {"op": "idea", "val": "cabinet"},
+                  {"op": "idea", "val": "patron_of_art"},
+                  {"op": "idea", "val": "espionage"},
+                  {"op": "idea", "val": "humanist_tolerance"}
+                ]
+              }
+            ],
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "id": 91025,
+        "key": "pulse_post_roads",
+        "type": "country",
+        "title": "Las postas del reino",
+        "desc": "El correo tarda más en cruzar las sierras de nuestro país que en llegar desde la frontera hasta una corte extranjera. Los concejos ofrecen caballos de relevo si las nuevas postas transportan también cartas de particulares. La cancillería reclama el uso exclusivo del servicio.",
+        "trigger": [
+          {"op": "num_of_cities", "val": 3}
+        ],
+        "options": [
+          {
+            "name": "Abramos la red postal a comerciantes y particulares.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "production_tech", "val": 300},
+              {"op": "trade_tech", "val": 250},
+              {"op": "years_of_income", "val": -0.4}
+            ]
+          },
+          {
+            "name": "Reservemos las postas para las órdenes de gobierno.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "government_tech", "val": 350},
+              {"op": "diplomats", "val": 3},
+              {"op": "centralization_decentralization", "val": -1}
+            ]
+          }
+        ],
+        "category": "pulse",
+        "weight": 110,
+        "weight_multipliers": [
+          {
+            "conditions": [
+              {
+                "op": "OR",
+                "children": [
+                  {"op": "idea", "val": "national_bank"},
+                  {"op": "idea", "val": "smithian_economics"},
+                  {"op": "idea", "val": "bureaucracy"},
+                  {"op": "idea", "val": "scientific_revolution"},
+                  {"op": "idea", "val": "cabinet"},
+                  {"op": "idea", "val": "patron_of_art"},
+                  {"op": "idea", "val": "espionage"},
+                  {"op": "idea", "val": "humanist_tolerance"}
+                ]
+              }
+            ],
+            "factor": 2
+          }
+        ]
+      }
+    ]
+  },
+  "idea_group_events": {
+    "exploration": {
+      "idea_ids": ["quest_for_the_new_world", "colonial_ventures"],
+      "events": [
+        {
+          "id": 91101,
+          "key": "idea_return_winds",
+          "type": "country",
+          "title": "Los vientos de vuelta",
+          "desc": "Un piloto ha regresado al puerto tras internarse en el océano en dirección contraria a su destino. Su diario demuestra que, a cierta latitud, los vientos llevan la nave de vuelta a casa. Sus socios le ofrecen una fortuna por guardar el rumbo en secreto.",
+          "trigger": [
+            {"op": "num_of_ports", "val": 1}
+          ],
+          "options": [
+            {
+              "name": "Compremos el diario para la escuela de pilotos.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "treasury", "val": -45},
+                {"op": "navy_tradition", "val": 0.15},
+                {"op": "naval_tech", "val": 200}
+              ]
+            },
+            {
+              "name": "Concedamos al piloto la primera licencia para explotar la ruta.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "colonists", "val": 1},
+                {"op": "merchants", "val": 2},
+                {"op": "years_of_income", "val": 0.2}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "quest_for_the_new_world"}
+              ],
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "id": 91102,
+          "key": "idea_missing_island",
+          "type": "country",
+          "title": "La isla que falta en las cartas",
+          "desc": "Un capitán sitúa una isla de agua dulce a cuatro jornadas de la costa. Otros dos juran haber cruzado ese punto sin ver tierra. La viuda del primer piloto conserva un cuaderno que revela cuánto se desviaba la aguja de su brújula.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Financiemos una expedición que repita las observaciones.",
+              "ai_chance": 60,
+              "effects": [
+                {"op": "years_of_income", "val": -0.25},
+                {"op": "colonists", "val": 2},
+                {"op": "navy_tradition", "val": 0.08}
+              ]
+            },
+            {
+              "name": "Entreguemos el cuaderno a los fabricantes de instrumentos.",
+              "ai_chance": 40,
+              "effects": [
+                {"op": "naval_tech", "val": 220},
+                {"op": "production_tech", "val": 110}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": []
+        }
+      ]
+    },
+    "expansion": {
+      "idea_ids": ["land_of_opportunity", "vice_roys"],
+      "events": [
+        {
+          "id": 91103,
+          "key": "idea_settlers_charter",
+          "type": "country",
+          "title": "El fuero de los nuevos pobladores",
+          "desc": "Varias familias de tejedores solicitan tierras en las que fundar una villa. A cambio de quedar exentas de tributos durante cinco años, se comprometen a mantener un puente y a enseñar el oficio a quienes lleguen después.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Sellemos el fuero y paguemos el transporte de los telares.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "years_of_income", "val": -0.3},
+                {"op": "colonists", "val": 2},
+                {"op": "production_tech", "val": 120}
+              ]
+            },
+            {
+              "name": "Adelantemos el coste del puente con cargo a los futuros peajes.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "trade_tech", "val": 180},
+                {"op": "merchants", "val": 1},
+                {"op": "inflation", "val": 0.2}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "land_of_opportunity"}
+              ],
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "id": 91104,
+          "key": "idea_viceroy_accounts",
+          "type": "country",
+          "title": "El virrey y los cabildos",
+          "desc": "Dos libros de cuentas han llegado en la misma nave. El virrey atribuye la caída de las remesas a la reparación del puerto. Los cabildos aseguran que ya pagaron la obra y adjuntan recibos con el sello de su secretario.",
+          "trigger": [
+            {"op": "has_colonies", "val": "yes"}
+          ],
+          "options": [
+            {
+              "name": "Enviemos un juez con poderes para recobrar las sumas perdidas.",
+              "ai_chance": 55,
+              "effects": [
+                {"op": "years_of_income", "val": 0.5},
+                {"op": "government_tech", "val": 150},
+                {"op": "centralization_decentralization", "val": -1}
+              ]
+            },
+            {
+              "name": "Demos a los cabildos el control de los derechos de puerto.",
+              "ai_chance": 45,
+              "effects": [
+                {"op": "centralization_decentralization", "val": 1},
+                {"op": "colonists", "val": 2},
+                {"op": "stability", "val": 1}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "vice_roys"}
+              ],
+              "factor": 2
+            }
+          ]
+        }
+      ]
+    },
+    "trade": {
+      "idea_ids": ["merchant_adventures", "shrewd_commerce_practise", "national_trade_policy"],
+      "events": [
+        {
+          "id": 91105,
+          "key": "idea_marine_insurance",
+          "type": "country",
+          "title": "La prima del viaje",
+          "desc": "En la lonja se ha vendido por primera vez una póliza que reparte el riesgo de un viaje entre veinte socios. Los jueces del puerto temen que un armador asegure dos veces el mismo cargamento y cobre más por perderlo que por entregarlo.",
+          "trigger": [
+            {"op": "num_of_ports", "val": 1}
+          ],
+          "options": [
+            {
+              "name": "Instauremos un registro público de pólizas.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "treasury", "val": -25},
+                {"op": "trade_tech", "val": 240},
+                {"op": "merchants", "val": 1}
+              ]
+            },
+            {
+              "name": "Exijamos a cada socio una fianza en la aduana.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "years_of_income", "val": 0.35},
+                {"op": "mercantilism_freetrade", "val": -1}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": []
+        },
+        {
+          "id": 91106,
+          "key": "idea_staple_rights",
+          "type": "country",
+          "title": "El derecho de escala",
+          "desc": "Una ciudad conserva el privilegio de obligar a los mercaderes de paso a exponer sus géneros tres días en la plaza. Las caravanas empiezan a dar un rodeo para evitarla y las ventas de los posaderos se han hundido.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Suprimamos la parada obligatoria y abramos el camino.",
+              "ai_chance": 60,
+              "effects": [
+                {"op": "mercantilism_freetrade", "val": 1},
+                {"op": "merchants", "val": 2},
+                {"op": "trade_tech", "val": 120}
+              ]
+            },
+            {
+              "name": "Reduzcamos la escala a un día y cobremos por el almacenaje.",
+              "ai_chance": 40,
+              "effects": [
+                {"op": "years_of_income", "val": 0.4},
+                {"op": "production_tech", "val": 100}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "shrewd_commerce_practise"}
+              ],
+              "factor": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "idea_ids": ["military_drill", "battlefield_commisions", "superior_seamanship", "glorious_arms"],
+      "events": [
+        {
+          "id": 91107,
+          "key": "idea_officers_merit",
+          "type": "country",
+          "title": "El examen de los tenientes",
+          "desc": "Un sargento ha resuelto en minutos el problema de abastecimiento que dejó en blanco el hijo de un marqués. Los examinadores han enviado ambos ejercicios sin firmar para que el consejo decida si debe conocer los apellidos antes de conceder el ascenso.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Publiquemos los resultados y ascendamos al sargento.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "army_tradition", "val": 0.12},
+                {"op": "land_tech", "val": 180},
+                {"op": "aristocracy_plutocracy", "val": 1}
+              ]
+            },
+            {
+              "name": "Conservemos la precedencia y nombremos instructor al sargento.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "prestige", "val": 7},
+                {"op": "land_tech", "val": 120},
+                {"op": "treasury", "val": -20}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "battlefield_commisions"}
+              ],
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "id": 91108,
+          "key": "idea_fleet_exercises",
+          "type": "country",
+          "title": "Señales en la niebla",
+          "desc": "La escuadra regresó a puerto repartida en tres grupos. Cada capitán había interpretado de modo distinto la orden del almirante. Un guardiamarina ha dibujado un libro de señales que se puede leer desde cubierta incluso con poca luz.",
+          "trigger": [
+            {"op": "num_of_ports", "val": 1}
+          ],
+          "options": [
+            {
+              "name": "Imprimamos un ejemplar para cada capitán.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "treasury", "val": -30},
+                {"op": "navy_tradition", "val": 0.14},
+                {"op": "naval_tech", "val": 160}
+              ]
+            },
+            {
+              "name": "Recompensemos al autor y enseñemos su método a los mercantes.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "prestige", "val": 6},
+                {"op": "trade_tech", "val": 160},
+                {"op": "navy_tradition", "val": 0.05}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "superior_seamanship"}
+              ],
+              "factor": 2
+            }
+          ]
+        }
+      ]
+    },
+    "quantity": {
+      "idea_ids": ["grand_army", "national_conscripts", "press_gangs", "regimental_system"],
+      "events": [
+        {
+          "id": 91109,
+          "key": "idea_reserve_rolls",
+          "type": "country",
+          "title": "La segunda lista del distrito",
+          "desc": "Los escribanos han descubierto que los aprendices cuentan a la vez en el padrón de su aldea y en el del gremio de la ciudad. Una lista única permitiría convocarlos por turnos sin dejar los talleres vacíos al comienzo de cada campaña.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Paguemos a los escribanos y organicemos los turnos.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "treasury", "val": -40},
+                {"op": "manpower", "val": 3},
+                {"op": "war_exhaustion", "val": -1}
+              ]
+            },
+            {
+              "name": "Aceptemos una contribución de los gremios en lugar de la leva.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "years_of_income", "val": 0.4},
+                {"op": "production_tech", "val": 100}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "national_conscripts"}
+              ],
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "id": 91110,
+          "key": "idea_winter_quarters",
+          "type": "country",
+          "title": "Invierno en los cuarteles",
+          "desc": "Un coronel ha reunido en viejos almacenes a los reclutas que solían alojarse en casas particulares. Los vecinos ofrecen costear las cubiertas si se les garantiza que nunca más tendrán que ceder sus camas a la tropa.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Extendamos el acuerdo a todos los distritos.",
+              "ai_chance": 60,
+              "effects": [
+                {"op": "years_of_income", "val": -0.4},
+                {"op": "manpower", "val": 2},
+                {"op": "stability", "val": 1}
+              ]
+            },
+            {
+              "name": "Ensayemos el sistema en los regimientos de la capital.",
+              "ai_chance": 40,
+              "effects": [
+                {"op": "revolt_risk", "val": -2},
+                {"op": "army_tradition", "val": 0.07},
+                {"op": "land_tech", "val": 130}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "regimental_system"}
+              ],
+              "factor": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    "religious": {
+      "idea_ids": ["divine_supremacy", "deus_vult", "church_attendance_duty", "ecumenism"],
+      "events": [
+        {
+          "id": 91111,
+          "key": "idea_vernacular_sermons",
+          "type": "country",
+          "title": "Un sermón en dos lenguas",
+          "desc": "En las aldeas del valle los niños recitan las oraciones de memoria, pero apenas entienden las palabras. Un maestro local ha preparado una traducción con ejemplos de la vida campesina. Los encargados del culto piden tiempo para revisar cada página.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Paguemos a los traductores y formemos predicadores locales.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "treasury", "val": -30},
+                {"op": "missionaries", "val": 2},
+                {"op": "prestige", "val": 5}
+              ]
+            },
+            {
+              "name": "Reunamos a los maestros de ambas lenguas en una sola escuela.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "innovative_narrowminded", "val": -1},
+                {"op": "government_tech", "val": 170},
+                {"op": "revolt_risk", "val": -2}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "divine_supremacy"}
+              ],
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "id": 91112,
+          "key": "idea_holy_days",
+          "type": "country",
+          "title": "Dos fiestas en el día de mercado",
+          "desc": "Dos comunidades de mercaderes observan días de descanso distintos. El calendario de la feria obliga cada mes a una de ellas a escoger entre abrir el puesto o perder la jornada de más ventas. Ambas han enviado peticiones al consejo.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Alternemos las fechas y protejamos ambos días de descanso.",
+              "ai_chance": 60,
+              "effects": [
+                {"op": "stability", "val": 1},
+                {"op": "merchants", "val": 1},
+                {"op": "trade_tech", "val": 90}
+              ]
+            },
+            {
+              "name": "Mantengamos la fecha y dediquemos las tasas a obras de caridad.",
+              "ai_chance": 40,
+              "effects": [
+                {"op": "missionaries", "val": 1},
+                {"op": "prestige", "val": 8},
+                {"op": "revolt_risk", "val": -2}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "ecumenism"}
+              ],
+              "factor": 2
+            }
+          ]
+        }
+      ]
+    },
+    "diplomatic": {
+      "idea_ids": ["cabinet", "patron_of_art", "espionage", "humanist_tolerance"],
+      "events": [
+        {
+          "id": 91113,
+          "key": "idea_resident_envoy",
+          "type": "country",
+          "title": "Una casa para la embajada",
+          "desc": "Nuestro enviado lleva seis años trabajando desde una posada. El posadero conoce ya los nombres de todos sus visitantes y ha ofrecido la habitación contigua al representante de otra corte. Hay una casa en venta cerca de la cancillería.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Compremos la casa y establezcamos una misión permanente.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "treasury", "val": -50},
+                {"op": "diplomats", "val": 2},
+                {"op": "badboy", "val": -2}
+              ]
+            },
+            {
+              "name": "Relevemos al enviado y traigamos sus informes al consejo.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "government_tech", "val": 180},
+                {"op": "prestige", "val": 6}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "cabinet"}
+              ],
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "id": 91114,
+          "key": "idea_gift_of_tapestries",
+          "type": "country",
+          "title": "El regalo de los tapices",
+          "desc": "El embajador de un país vecino ha reconocido en un tapiz la ciudad donde nació. Desea llevar la serie completa a su corte como regalo de amistad. Los tejedores aceptarían hacer una segunda serie si se les permite firmar la obra.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Mandemos tejer la copia y enviemos los originales.",
+              "ai_chance": 60,
+              "effects": [
+                {"op": "treasury", "val": -40},
+                {"op": "relation", "val": 35, "who": "NEIGHBOR"},
+                {"op": "prestige", "val": 10}
+              ]
+            },
+            {
+              "name": "Invitemos a sus artesanos a trabajar en nuestros talleres.",
+              "ai_chance": 40,
+              "effects": [
+                {"op": "production_tech", "val": 160},
+                {"op": "diplomats", "val": 1},
+                {"op": "prestige", "val": 4}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "patron_of_art"}
+              ],
+              "factor": 2
+            }
+          ]
+        }
+      ]
+    },
+    "economic": {
+      "idea_ids": ["national_bank", "smithian_economics", "bureaucracy", "scientific_revolution"],
+      "events": [
+        {
+          "id": 91115,
+          "key": "idea_bank_reserves",
+          "type": "country",
+          "title": "Una cola a las puertas del banco",
+          "desc": "El rumor de que se perdió un cargamento de plata ha hecho que los depositantes acudan al banco antes del amanecer. El director tiene fondos para pagarles, pero para abrir la cámara de reserva necesita la segunda llave, que guarda el tesorero.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Abramos la cámara y canjeemos los recibos a la vista.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "years_of_income", "val": -0.3},
+                {"op": "inflation", "val": -0.8},
+                {"op": "stability", "val": 1}
+              ]
+            },
+            {
+              "name": "Ofrezcamos intereses a quienes renueven sus depósitos.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "years_of_income", "val": 0.4},
+                {"op": "trade_tech", "val": 150},
+                {"op": "inflation", "val": 0.3}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "national_bank"}
+              ],
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "id": 91116,
+          "key": "idea_division_of_labour",
+          "type": "country",
+          "title": "El taller de alfileres",
+          "desc": "Un visitante ha contado las tareas necesarias para fabricar un alfiler. En un taller cada oficial hace la pieza entera y en el de enfrente cada cual se ocupa de una sola operación. El segundo entrega en una mañana lo que el primero tarda días en producir.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Financiemos demostraciones del nuevo reparto de tareas.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "treasury", "val": -35},
+                {"op": "production_tech", "val": 300},
+                {"op": "trade_tech", "val": 100}
+              ]
+            },
+            {
+              "name": "Compremos la producción para abastecer las ferias.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "years_of_income", "val": 0.4},
+                {"op": "merchants", "val": 2}
+              ]
+            }
+          ],
+          "category": "idea",
+          "weight": 100,
+          "weight_multipliers": [
+            {
+              "conditions": [
+                {"op": "idea", "val": "smithian_economics"}
+              ],
+              "factor": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "triggered_events": {
+    "on_monarch_death": {
+      "id": 91201,
+      "key": "on_monarch_death",
+      "type": "country",
+      "title": "El sello del reinado anterior",
+      "desc": "Los oficiales de la cancillería han traído el gran sello para quebrarlo al terminar el luto. Sobre la mesa quedan decenas de nombramientos firmados durante la última enfermedad del soberano. Sus beneficiarios aguardan en el patio.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Confirmemos los nombramientos para asegurar la continuidad.",
+          "ai_chance": 65,
+          "effects": [
+            {"op": "stability", "val": 1},
+            {"op": "legitimacy", "val": 5},
+            {"op": "years_of_income", "val": -0.2}
+          ]
+        },
+        {
+          "name": "Revisemos cada merced antes de estampar el nuevo sello.",
+          "ai_chance": 35,
+          "effects": [
+            {"op": "government_tech", "val": 150},
+            {"op": "years_of_income", "val": 0.25},
+            {"op": "prestige", "val": -4}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    },
+    "on_heir_birth": {
+      "id": 91202,
+      "key": "on_heir_birth",
+      "type": "country",
+      "title": "Una cuna para la dinastía",
+      "desc": "La noticia del nacimiento ha llegado a las puertas de la ciudad antes que el heraldo. Los gremios quieren acompañar la presentación de la criatura con una procesión de antorchas. Los enviados extranjeros piden copias selladas del acta de nacimiento.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Invitemos a los enviados a la presentación solemne.",
+          "ai_chance": 70,
+          "effects": [
+            {"op": "treasury", "val": -30},
+            {"op": "legitimacy", "val": 10},
+            {"op": "prestige", "val": 8}
+          ]
+        },
+        {
+          "name": "Repartamos el importe de los festejos entre los hospicios.",
+          "ai_chance": 30,
+          "effects": [
+            {"op": "years_of_income", "val": -0.15},
+            {"op": "stability", "val": 1},
+            {"op": "revolt_risk", "val": -1}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    },
+    "on_heir_death": {
+      "id": 91203,
+      "key": "on_heir_death",
+      "type": "country",
+      "title": "El lugar vacío en la sucesión",
+      "desc": "El maestro de ceremonias ha retirado del salón el dosel que señalaba el lugar del heredero. Antes de que concluya el duelo, dos ramas de la familia han solicitado acceso a los contratos matrimoniales que guarda la cancillería.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Reunamos a la familia y publiquemos el orden sucesorio.",
+          "ai_chance": 65,
+          "effects": [
+            {"op": "diplomats", "val": -1},
+            {"op": "legitimacy", "val": 5},
+            {"op": "prestige", "val": -5}
+          ]
+        },
+        {
+          "name": "Respetemos el luto y aplacemos la audiencia.",
+          "ai_chance": 35,
+          "effects": [
+            {"op": "legitimacy", "val": -8},
+            {"op": "stability", "val": -1},
+            {"op": "prestige", "val": 5}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    },
+    "on_regency_start": {
+      "id": 91204,
+      "key": "on_regency_start",
+      "type": "country",
+      "title": "Las tres llaves de la regencia",
+      "desc": "El testamento dispone que el tesoro quede bajo tres llaves durante la minoría de edad. Quienes deben custodiarlas viven en extremos opuestos del país. Hasta una orden de pago ordinaria podría tardar semanas en reunir las tres firmas.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Alojemos a los tres regentes en palacio.",
+          "ai_chance": 60,
+          "effects": [
+            {"op": "years_of_income", "val": -0.25},
+            {"op": "stability", "val": 1},
+            {"op": "legitimacy", "val": 5}
+          ]
+        },
+        {
+          "name": "Deleguemos los pagos ordinarios en el consejo.",
+          "ai_chance": 40,
+          "effects": [
+            {"op": "centralization_decentralization", "val": 1},
+            {"op": "government_tech", "val": 170},
+            {"op": "diplomats", "val": 1}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    },
+    "on_war_declared": {
+      "id": 91205,
+      "key": "on_war_declared",
+      "type": "country",
+      "title": "Los primeros despachos de guerra",
+      "desc": "Los correos han partido con la declaración de guerra. A la puerta de la tesorería esperan los proveedores de la tropa y los alcaldes que deberán alojarla. Unos quieren adelantos en moneda y los otros piden garantías para sus vecinos.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Adelantemos el dinero a los proveedores.",
+          "ai_chance": 65,
+          "effects": [
+            {"op": "years_of_income", "val": -0.25},
+            {"op": "manpower", "val": 2},
+            {"op": "army_tradition", "val": 0.06}
+          ]
+        },
+        {
+          "name": "Garanticemos el pago de los alojamientos al concluir la campaña.",
+          "ai_chance": 35,
+          "effects": [
+            {"op": "manpower", "val": 1},
+            {"op": "war_exhaustion", "val": 0.5},
+            {"op": "years_of_income", "val": 0.15}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    },
+    "on_war_ended": {
+      "id": 91206,
+      "key": "on_war_ended",
+      "type": "country",
+      "title": "El regreso de las compañías",
+      "desc": "Los caminos vuelven a llenarse de gente que regresa a casa. Los veteranos quieren cobrar las últimas pagas antes de entregar sus enseñas. Varios concejos ofrecen trabajo en la reparación de los puentes que se perdieron durante la campaña.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Paguemos los jornales de reconstrucción.",
+          "ai_chance": 65,
+          "effects": [
+            {"op": "years_of_income", "val": -0.35},
+            {"op": "war_exhaustion", "val": -2},
+            {"op": "production_tech", "val": 100}
+          ]
+        },
+        {
+          "name": "Conservemos a los veteranos como instructores.",
+          "ai_chance": 35,
+          "effects": [
+            {"op": "army_tradition", "val": 0.1},
+            {"op": "manpower", "val": 1},
+            {"op": "war_exhaustion", "val": -1}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    },
+    "on_province_converted": {
+      "id": 91207,
+      "key": "on_province_converted",
+      "type": "province",
+      "title": "Las llaves del templo",
+      "desc": "En $PROVINCENAME$ ha concluido la conversión de la provincia. El concejo custodia las llaves del antiguo templo y los libros de las fundaciones piadosas. Los vecinos preguntan quién seguirá pagando el pan que esas fundaciones repartían cada semana.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Confirmemos las rentas del hospicio local.",
+          "ai_chance": 70,
+          "effects": [
+            {"op": "treasury", "val": -20},
+            {"op": "revolt_risk", "val": -3},
+            {"op": "prestige", "val": 4}
+          ]
+        },
+        {
+          "name": "Confiemos las rentas a los nuevos ministros del culto.",
+          "ai_chance": 30,
+          "effects": [
+            {"op": "missionaries", "val": 1},
+            {"op": "revolt_risk", "val": 1},
+            {"op": "government_tech", "val": 75}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    },
+    "on_colony_completed": {
+      "id": 91208,
+      "key": "on_colony_completed",
+      "type": "province",
+      "title": "La primera elección del cabildo",
+      "desc": "Las familias de $PROVINCENAME$ han reunido vecinos suficientes para elegir su propio cabildo. La primera sesión se celebra a la sombra de un árbol. Con la madera disponible pueden levantar una casa de gobierno o un almacén para la próxima cosecha.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Dotemos al cabildo de casa y archivo.",
+          "ai_chance": 55,
+          "effects": [
+            {"op": "treasury", "val": -40},
+            {"op": "base_tax", "val": 1},
+            {"op": "revolt_risk", "val": -1}
+          ]
+        },
+        {
+          "name": "Construyamos el almacén y organicemos una feria.",
+          "ai_chance": 45,
+          "effects": [
+            {"op": "merchants", "val": 1},
+            {"op": "trade_tech", "val": 140},
+            {"op": "colonists", "val": 1}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    },
+    "on_religion_changed": {
+      "id": 91209,
+      "key": "on_religion_changed",
+      "type": "country",
+      "title": "El juramento de los magistrados",
+      "desc": "El cambio de religión oficial ha dejado sin validez la fórmula con que los magistrados juraban su cargo. Algunos ya han prestado el nuevo juramento. Otros aceptan prometer fidelidad a las leyes si se les permite omitir la profesión de fe.",
+      "trigger": [],
+      "options": [
+        {
+          "name": "Admitamos una promesa civil de fidelidad.",
+          "ai_chance": 60,
+          "effects": [
+            {"op": "stability", "val": 1},
+            {"op": "revolt_risk", "val": -2},
+            {"op": "innovative_narrowminded", "val": -1}
+          ]
+        },
+        {
+          "name": "Exijamos la nueva fórmula y formemos sustitutos.",
+          "ai_chance": 40,
+          "effects": [
+            {"op": "missionaries", "val": 2},
+            {"op": "government_tech", "val": 130},
+            {"op": "stability", "val": -1}
+          ]
+        }
+      ],
+      "category": "triggered",
+      "is_triggered_only": true
+    }
+  }
+}

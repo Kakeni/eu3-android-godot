@@ -1,0 +1,146 @@
+{
+"pti": {
+"id": "pti",
+"name": "terra incognita' permanente",
+"defence": 0,
+"movement_cost": 1.0,
+"attrition": 0,
+"supply_limit": 4,
+"is_water": false
+},
+"ocean": {
+"id": "ocean",
+"name": "océano",
+"defence": 0,
+"movement_cost": 1.0,
+"attrition": 0,
+"supply_limit": 4,
+"is_water": true
+},
+"inland_ocean": {
+"id": "inland_ocean",
+"name": "océano continental",
+"defence": 0,
+"movement_cost": 1.0,
+"attrition": 0,
+"supply_limit": 4,
+"is_water": true
+},
+"arctic": {
+"id": "arctic",
+"name": "Ártico",
+"defence": 0,
+"movement_cost": 1.0,
+"attrition": 2,
+"supply_limit": 1,
+"is_water": false
+},
+"farmlands": {
+"id": "farmlands",
+"name": "Tierra cultivada",
+"defence": 0,
+"movement_cost": 1.25,
+"attrition": 0,
+"supply_limit": 5,
+"is_water": false
+},
+"forest": {
+"id": "forest",
+"name": "Selva",
+"defence": 2,
+"movement_cost": 2.25,
+"attrition": 0,
+"supply_limit": 3,
+"is_water": false
+},
+"hills": {
+"id": "hills",
+"name": "colinas",
+"defence": 4,
+"movement_cost": 1.66,
+"attrition": 0,
+"supply_limit": 3,
+"is_water": false
+},
+"woods": {
+"id": "woods",
+"name": "Bosque",
+"defence": 1,
+"movement_cost": 1.1,
+"attrition": 0,
+"supply_limit": 3,
+"is_water": false
+},
+"mountain": {
+"id": "mountain",
+"name": "Montañas",
+"defence": 5,
+"movement_cost": 3.0,
+"attrition": 2,
+"supply_limit": 2,
+"is_water": false
+},
+"impassable_mountains": {
+"id": "impassable_mountains",
+"name": "montañas infranqueables",
+"defence": 6,
+"movement_cost": 8.0,
+"attrition": 0,
+"supply_limit": 4,
+"is_water": false
+},
+"steppe": {
+"id": "steppe",
+"name": "estepas",
+"defence": 0,
+"movement_cost": 1.0,
+"attrition": 0,
+"supply_limit": 4,
+"is_water": false
+},
+"plains": {
+"id": "plains",
+"name": "llanuras",
+"defence": 0,
+"movement_cost": 1.1,
+"attrition": 0,
+"supply_limit": 5,
+"is_water": false
+},
+"jungle": {
+"id": "jungle",
+"name": "jungla",
+"defence": 2,
+"movement_cost": 3.0,
+"attrition": 2,
+"supply_limit": 2,
+"is_water": false
+},
+"marsh": {
+"id": "marsh",
+"name": "pantano",
+"defence": 3,
+"movement_cost": 2.2,
+"attrition": 1,
+"supply_limit": 2,
+"is_water": false
+},
+"desert": {
+"id": "desert",
+"name": "desierto",
+"defence": 0,
+"movement_cost": 1.25,
+"attrition": 2,
+"supply_limit": 1,
+"is_water": false
+},
+"coastal_desert": {
+"id": "coastal_desert",
+"name": "Desierto",
+"defence": 0,
+"movement_cost": 1.0,
+"attrition": 2,
+"supply_limit": 2,
+"is_water": false
+}
+}

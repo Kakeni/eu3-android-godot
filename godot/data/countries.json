@@ -1,0 +1,8410 @@
+{
+"REB": {
+"tag": "REB",
+"name": "Rebeldes",
+"color": [
+25,
+25,
+25
+],
+"flag": "res://assets/flags/REB.png",
+"capital": 0,
+"government": "",
+"primary_culture": "",
+"religion": "",
+"technology_group": "western",
+"policies": {},
+"is_rebel": true
+},
+"PIR": {
+"tag": "PIR",
+"name": "Piratas",
+"color": [
+110,
+109,
+94
+],
+"flag": "res://assets/flags/PIR.png",
+"capital": 0,
+"government": "",
+"primary_culture": "",
+"religion": "",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 0,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 0,
+"serfdom_freesubjects": 0
+}
+},
+"NAT": {
+"tag": "NAT",
+"name": "Indígenas",
+"color": [
+203,
+164,
+103
+],
+"flag": "res://assets/flags/NAT.png",
+"capital": 0,
+"government": "",
+"primary_culture": "",
+"religion": "",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 0,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 0,
+"serfdom_freesubjects": 0
+}
+},
+"SWE": {
+"tag": "SWE",
+"name": "Suecia",
+"color": [
+8,
+82,
+165
+],
+"flag": "res://assets/flags/SWE.png",
+"capital": 1,
+"government": "feudal_monarchy",
+"primary_culture": "swedish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": -2,
+"serfdom_freesubjects": 2
+}
+},
+"DAN": {
+"tag": "DAN",
+"name": "Dinamarca",
+"color": [
+190,
+70,
+70
+],
+"flag": "res://assets/flags/DAN.png",
+"capital": 12,
+"government": "feudal_monarchy",
+"primary_culture": "danish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 1,
+"serfdom_freesubjects": 1
+}
+},
+"FIN": {
+"tag": "FIN",
+"name": "Finlandia",
+"color": [
+182,
+134,
+100
+],
+"flag": "res://assets/flags/FIN.png",
+"capital": 27,
+"government": "feudal_monarchy",
+"primary_culture": "finnish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 2,
+"serfdom_freesubjects": 2
+}
+},
+"GOT": {
+"tag": "GOT",
+"name": "Gotland",
+"color": [
+191,
+113,
+133
+],
+"flag": "res://assets/flags/GOT.png",
+"capital": 25,
+"government": "noble_republic",
+"primary_culture": "swedish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 1,
+"serfdom_freesubjects": 1
+}
+},
+"NOR": {
+"tag": "NOR",
+"name": "Noruega",
+"color": [
+117,
+165,
+188
+],
+"flag": "res://assets/flags/NOR.png",
+"capital": 17,
+"government": "feudal_monarchy",
+"primary_culture": "norwegian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 3,
+"quality_quantity": 2,
+"serfdom_freesubjects": 2
+}
+},
+"SHL": {
+"tag": "SHL",
+"name": "Holstein",
+"color": [
+220,
+150,
+158
+],
+"flag": "res://assets/flags/SHL.png",
+"capital": 1775,
+"government": "feudal_monarchy",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"SCA": {
+"tag": "SCA",
+"name": "Escandinavia",
+"color": [
+62,
+122,
+189
+],
+"flag": "res://assets/flags/SCA.png",
+"capital": 1,
+"government": "administrative_monarchy",
+"primary_culture": "swedish",
+"religion": "protestant",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 0,
+"centralization_decentralization": 3,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": -2,
+"serfdom_freesubjects": 3
+}
+},
+"ACH": {
+"tag": "ACH",
+"name": "Acaia",
+"color": [
+255,
+213,
+51
+],
+"flag": "res://assets/flags/ACH.png",
+"capital": 1773,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"ALB": {
+"tag": "ALB",
+"name": "Albania",
+"color": [
+181,
+72,
+106
+],
+"flag": "res://assets/flags/ALB.png",
+"capital": 143,
+"government": "despotic_monarchy",
+"primary_culture": "albanian",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"ATH": {
+"tag": "ATH",
+"name": "Atenas",
+"color": [
+113,
+112,
+96
+],
+"flag": "res://assets/flags/ATH.png",
+"capital": 146,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"BOS": {
+"tag": "BOS",
+"name": "Bosnia",
+"color": [
+240,
+167,
+130
+],
+"flag": "res://assets/flags/BOS.png",
+"capital": 140,
+"government": "feudal_monarchy",
+"primary_culture": "serbian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"BUL": {
+"tag": "BUL",
+"name": "Bulgaria",
+"color": [
+116,
+107,
+140
+],
+"flag": "res://assets/flags/BUL.png",
+"capital": 150,
+"government": "feudal_monarchy",
+"primary_culture": "bulgarian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"BYZ": {
+"tag": "BYZ",
+"name": "Imperio Bizantino",
+"color": [
+147,
+82,
+173
+],
+"flag": "res://assets/flags/BYZ.png",
+"capital": 151,
+"government": "imperial_government",
+"primary_culture": "greek",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 2,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"CEP": {
+"tag": "CEP",
+"name": "Corfú",
+"color": [
+211,
+172,
+185
+],
+"flag": "res://assets/flags/CEP.png",
+"capital": 142,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": 0
+}
+},
+"CRO": {
+"tag": "CRO",
+"name": "Croacia",
+"color": [
+174,
+227,
+95
+],
+"flag": "res://assets/flags/CRO.png",
+"capital": 131,
+"government": "feudal_monarchy",
+"primary_culture": "croatian",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"CRT": {
+"tag": "CRT",
+"name": "Creta",
+"color": [
+138,
+110,
+130
+],
+"flag": "res://assets/flags/CRT.png",
+"capital": 163,
+"government": "feudal_monarchy",
+"primary_culture": "greek",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"CYP": {
+"tag": "CYP",
+"name": "Chipre",
+"color": [
+78,
+75,
+39
+],
+"flag": "res://assets/flags/CYP.png",
+"capital": 321,
+"government": "feudal_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"EPI": {
+"tag": "EPI",
+"name": "Epiro",
+"color": [
+166,
+196,
+10
+],
+"flag": "res://assets/flags/EPI.png",
+"capital": 144,
+"government": "despotic_monarchy",
+"primary_culture": "greek",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"GRE": {
+"tag": "GRE",
+"name": "Grecia",
+"color": [
+249,
+206,
+173
+],
+"flag": "res://assets/flags/GRE.png",
+"capital": 146,
+"government": "feudal_monarchy",
+"primary_culture": "greek",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": 0
+}
+},
+"KNI": {
+"tag": "KNI",
+"name": "Los Caballeros",
+"color": [
+106,
+127,
+183
+],
+"flag": "res://assets/flags/KNI.png",
+"capital": 126,
+"government": "theocratic_government",
+"primary_culture": "maltese",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 2,
+"land_naval": 1,
+"quality_quantity": -5,
+"serfdom_freesubjects": -3
+}
+},
+"MOE": {
+"tag": "MOE",
+"name": "Morea",
+"color": [
+113,
+150,
+11
+],
+"flag": "res://assets/flags/MOE.png",
+"capital": 145,
+"government": "feudal_monarchy",
+"primary_culture": "greek",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"MOL": {
+"tag": "MOL",
+"name": "Moldavia",
+"color": [
+136,
+157,
+23
+],
+"flag": "res://assets/flags/MOL.png",
+"capital": 268,
+"government": "feudal_monarchy",
+"primary_culture": "romanian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"MON": {
+"tag": "MON",
+"name": "Montenegro",
+"color": [
+39,
+108,
+140
+],
+"flag": "res://assets/flags/MON.png",
+"capital": 138,
+"government": "feudal_monarchy",
+"primary_culture": "serbian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"NAX": {
+"tag": "NAX",
+"name": "Naxos",
+"color": [
+107,
+94,
+169
+],
+"flag": "res://assets/flags/NAX.png",
+"capital": 164,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"RAG": {
+"tag": "RAG",
+"name": "Ragusa",
+"color": [
+202,
+112,
+85
+],
+"flag": "res://assets/flags/RAG.png",
+"capital": 137,
+"government": "noble_republic",
+"primary_culture": "croatian",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 1,
+"land_naval": 2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"RMN": {
+"tag": "RMN",
+"name": "Romania",
+"color": [
+121,
+106,
+108
+],
+"flag": "res://assets/flags/RMN.png",
+"capital": 161,
+"government": "feudal_monarchy",
+"primary_culture": "romanian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": -1,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -3
+}
+},
+"SER": {
+"tag": "SER",
+"name": "Serbia",
+"color": [
+166,
+72,
+57
+],
+"flag": "res://assets/flags/SER.png",
+"capital": 141,
+"government": "feudal_monarchy",
+"primary_culture": "serbian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"TRA": {
+"tag": "TRA",
+"name": "Transilvania",
+"color": [
+211,
+207,
+173
+],
+"flag": "res://assets/flags/TRA.png",
+"capital": 158,
+"government": "feudal_monarchy",
+"primary_culture": "hungarian",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"WAL": {
+"tag": "WAL",
+"name": "Valaquia",
+"color": [
+161,
+126,
+128
+],
+"flag": "res://assets/flags/WAL.png",
+"capital": 161,
+"government": "feudal_monarchy",
+"primary_culture": "romanian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"HUN": {
+"tag": "HUN",
+"name": "Hungría",
+"color": [
+152,
+85,
+92
+],
+"flag": "res://assets/flags/HUN.png",
+"capital": 153,
+"government": "feudal_monarchy",
+"primary_culture": "hungarian",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"TUR": {
+"tag": "TUR",
+"name": "Los Otomanos",
+"color": [
+126,
+203,
+120
+],
+"flag": "res://assets/flags/TUR.png",
+"capital": 149,
+"government": "despotic_monarchy",
+"primary_culture": "turkish",
+"religion": "sunni",
+"technology_group": "ottoman",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": -2,
+"serfdom_freesubjects": 0
+}
+},
+"CNN": {
+"tag": "CNN",
+"name": "Connaught",
+"color": [
+193,
+237,
+85
+],
+"flag": "res://assets/flags/CNN.png",
+"capital": 376,
+"government": "feudal_monarchy",
+"primary_culture": "irish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -2
+}
+},
+"CRN": {
+"tag": "CRN",
+"name": "Cornwall",
+"color": [
+255,
+87,
+127
+],
+"flag": "res://assets/flags/CRN.png",
+"capital": 233,
+"government": "feudal_monarchy",
+"primary_culture": "welsh",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -2
+}
+},
+"ENG": {
+"tag": "ENG",
+"name": "Inglaterra",
+"color": [
+193,
+26,
+14
+],
+"flag": "res://assets/flags/ENG.png",
+"capital": 236,
+"government": "feudal_monarchy",
+"primary_culture": "english",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": -2,
+"serfdom_freesubjects": -2
+}
+},
+"LEI": {
+"tag": "LEI",
+"name": "Leinster",
+"color": [
+48,
+164,
+51
+],
+"flag": "res://assets/flags/LEI.png",
+"capital": 374,
+"government": "feudal_monarchy",
+"primary_culture": "irish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -2
+}
+},
+"IRE": {
+"tag": "IRE",
+"name": "Irlanda",
+"color": [
+112,
+150,
+105
+],
+"flag": "res://assets/flags/IRE.png",
+"capital": 373,
+"government": "feudal_monarchy",
+"primary_culture": "irish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -2
+}
+},
+"LAN": {
+"tag": "LAN",
+"name": "Lancaster",
+"color": [
+121,
+162,
+109
+],
+"flag": "res://assets/flags/LAN.png",
+"capital": 244,
+"government": "feudal_monarchy",
+"primary_culture": "english",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": -1,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": -2,
+"serfdom_freesubjects": 0
+}
+},
+"MNS": {
+"tag": "MNS",
+"name": "Münster",
+"color": [
+104,
+137,
+140
+],
+"flag": "res://assets/flags/MNS.png",
+"capital": 375,
+"government": "feudal_monarchy",
+"primary_culture": "irish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -2
+}
+},
+"SCO": {
+"tag": "SCO",
+"name": "Escocia",
+"color": [
+199,
+175,
+12
+],
+"flag": "res://assets/flags/SCO.png",
+"capital": 248,
+"government": "feudal_monarchy",
+"primary_culture": "scottish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -3
+}
+},
+"TYR": {
+"tag": "TYR",
+"name": "Tyrone",
+"color": [
+131,
+101,
+85
+],
+"flag": "res://assets/flags/TYR.png",
+"capital": 372,
+"government": "feudal_monarchy",
+"primary_culture": "irish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"WLS": {
+"tag": "WLS",
+"name": "Gales",
+"color": [
+117,
+127,
+174
+],
+"flag": "res://assets/flags/WLS.png",
+"capital": 242,
+"government": "feudal_monarchy",
+"primary_culture": "welsh",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -2
+}
+},
+"YOR": {
+"tag": "YOR",
+"name": "York",
+"color": [
+107,
+170,
+77
+],
+"flag": "res://assets/flags/YOR.png",
+"capital": 245,
+"government": "feudal_monarchy",
+"primary_culture": "english",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": -1,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": -2,
+"serfdom_freesubjects": 0
+}
+},
+"NOL": {
+"tag": "NOL",
+"name": "Northumberland",
+"color": [
+83,
+149,
+105
+],
+"flag": "res://assets/flags/NOL.png",
+"capital": 246,
+"government": "feudal_monarchy",
+"primary_culture": "english",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": -2,
+"serfdom_freesubjects": -2
+}
+},
+"GBR": {
+"tag": "GBR",
+"name": "Gran Bretaña",
+"color": [
+153,
+0,
+0
+],
+"flag": "res://assets/flags/GBR.png",
+"capital": 236,
+"government": "constitutional_monarchy",
+"primary_culture": "english",
+"religion": "protestant",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": -3,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 5,
+"offensive_defensive": -2,
+"land_naval": 0,
+"quality_quantity": -4,
+"serfdom_freesubjects": 1
+}
+},
+"BRZ": {
+"tag": "BRZ",
+"name": "Brasil",
+"color": [
+129,
+177,
+125
+],
+"flag": "res://assets/flags/BRZ.png",
+"capital": 756,
+"government": "despotic_monarchy",
+"primary_culture": "portugese",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"CAN": {
+"tag": "CAN",
+"name": "Canadá",
+"color": [
+94,
+117,
+55
+],
+"flag": "res://assets/flags/CAN.png",
+"capital": 991,
+"government": "constitutional_republic",
+"primary_culture": "english",
+"religion": "protestant",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 0,
+"centralization_decentralization": -1,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -2,
+"quality_quantity": 0,
+"serfdom_freesubjects": 3
+}
+},
+"CHL": {
+"tag": "CHL",
+"name": "Chile",
+"color": [
+236,
+159,
+89
+],
+"flag": "res://assets/flags/CHL.png",
+"capital": 787,
+"government": "revolutionary_republic",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": -4,
+"innovative_narrowminded": -4,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 2,
+"land_naval": 0,
+"quality_quantity": -3,
+"serfdom_freesubjects": 1
+}
+},
+"COL": {
+"tag": "COL",
+"name": "Colombia",
+"color": [
+89,
+140,
+176
+],
+"flag": "res://assets/flags/COL.png",
+"capital": 825,
+"government": "revolutionary_republic",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"HAT": {
+"tag": "HAT",
+"name": "Haití",
+"color": [
+139,
+179,
+207
+],
+"flag": "res://assets/flags/HAT.png",
+"capital": 488,
+"government": "despotic_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": -3,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 3,
+"land_naval": 0,
+"quality_quantity": 2,
+"serfdom_freesubjects": 3
+}
+},
+"LAP": {
+"tag": "LAP",
+"name": "La Plata",
+"color": [
+101,
+102,
+163
+],
+"flag": "res://assets/flags/LAP.png",
+"capital": 778,
+"government": "republican_dictatorship",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"LOU": {
+"tag": "LOU",
+"name": "Louisiana",
+"color": [
+144,
+52,
+53
+],
+"flag": "res://assets/flags/LOU.png",
+"capital": 922,
+"government": "constitutional_republic",
+"primary_culture": "english",
+"religion": "reformed",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -2
+}
+},
+"MEX": {
+"tag": "MEX",
+"name": "México",
+"color": [
+219,
+124,
+139
+],
+"flag": "res://assets/flags/MEX.png",
+"capital": 852,
+"government": "revolutionary_republic",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"PEU": {
+"tag": "PEU",
+"name": "Perú",
+"color": [
+124,
+140,
+162
+],
+"flag": "res://assets/flags/PEU.png",
+"capital": 809,
+"government": "administrative_republic",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": -4,
+"innovative_narrowminded": -4,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 2,
+"land_naval": 0,
+"quality_quantity": -3,
+"serfdom_freesubjects": 1
+}
+},
+"PRG": {
+"tag": "PRG",
+"name": "Paraguay",
+"color": [
+75,
+188,
+60
+],
+"flag": "res://assets/flags/PRG.png",
+"capital": 775,
+"government": "republican_dictatorship",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"QUE": {
+"tag": "QUE",
+"name": "Québec",
+"color": [
+194,
+140,
+86
+],
+"flag": "res://assets/flags/QUE.png",
+"capital": 986,
+"government": "constitutional_republic",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 0,
+"centralization_decentralization": -1,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -2,
+"quality_quantity": 0,
+"serfdom_freesubjects": 3
+}
+},
+"CAM": {
+"tag": "CAM",
+"name": "PUCA",
+"color": [
+204,
+186,
+201
+],
+"flag": "res://assets/flags/CAM.png",
+"capital": 841,
+"government": "revolutionary_republic",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"USA": {
+"tag": "USA",
+"name": "EE.UU.",
+"color": [
+69,
+157,
+208
+],
+"flag": "res://assets/flags/USA.png",
+"capital": 965,
+"government": "administrative_republic",
+"primary_culture": "american",
+"religion": "protestant",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 2,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 2,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": 5
+}
+},
+"VNZ": {
+"tag": "VNZ",
+"name": "Venezuela",
+"color": [
+213,
+82,
+109
+],
+"flag": "res://assets/flags/VNZ.png",
+"capital": 831,
+"government": "republican_dictatorship",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"DNZ": {
+"tag": "DNZ",
+"name": "Danzig",
+"color": [
+78,
+129,
+151
+],
+"flag": "res://assets/flags/DNZ.png",
+"capital": 43,
+"government": "noble_republic",
+"primary_culture": "prussian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -3
+}
+},
+"KRA": {
+"tag": "KRA",
+"name": "Cracovia",
+"color": [
+138,
+193,
+231
+],
+"flag": "res://assets/flags/KRA.png",
+"capital": 262,
+"government": "feudal_monarchy",
+"primary_culture": "polish",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 4,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -3,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"LIT": {
+"tag": "LIT",
+"name": "Lituania",
+"color": [
+154,
+69,
+116
+],
+"flag": "res://assets/flags/LIT.png",
+"capital": 272,
+"government": "feudal_monarchy",
+"primary_culture": "lithuanian",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -2,
+"offensive_defensive": -3,
+"land_naval": -2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -5
+}
+},
+"LIV": {
+"tag": "LIV",
+"name": "Orden de Livonia",
+"color": [
+179,
+29,
+100
+],
+"flag": "res://assets/flags/LIV.png",
+"capital": 37,
+"government": "theocratic_government",
+"primary_culture": "prussian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"MAZ": {
+"tag": "MAZ",
+"name": "Mazovia",
+"color": [
+195,
+149,
+155
+],
+"flag": "res://assets/flags/MAZ.png",
+"capital": 257,
+"government": "feudal_monarchy",
+"primary_culture": "polish",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 4,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -3,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"POL": {
+"tag": "POL",
+"name": "Polonia",
+"color": [
+197,
+92,
+106
+],
+"flag": "res://assets/flags/POL.png",
+"capital": 262,
+"government": "feudal_monarchy",
+"primary_culture": "polish",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 4,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -3,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"PRU": {
+"tag": "PRU",
+"name": "Prusia",
+"color": [
+143,
+141,
+128
+],
+"flag": "res://assets/flags/PRU.png",
+"capital": 41,
+"government": "feudal_monarchy",
+"primary_culture": "prussian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -3
+}
+},
+"KUR": {
+"tag": "KUR",
+"name": "Curlandia",
+"color": [
+99,
+137,
+153
+],
+"flag": "res://assets/flags/KUR.png",
+"capital": 39,
+"government": "feudal_monarchy",
+"primary_culture": "old_prussian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"RIG": {
+"tag": "RIG",
+"name": "Riga",
+"color": [
+183,
+176,
+194
+],
+"flag": "res://assets/flags/RIG.png",
+"capital": 38,
+"government": "theocratic_government",
+"primary_culture": "latvian",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": -2,
+"serfdom_freesubjects": -5
+}
+},
+"TEU": {
+"tag": "TEU",
+"name": "Orden Teutónica",
+"color": [
+102,
+105,
+104
+],
+"flag": "res://assets/flags/TEU.png",
+"capital": 41,
+"government": "theocratic_government",
+"primary_culture": "prussian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": -2,
+"serfdom_freesubjects": -5
+}
+},
+"ALE": {
+"tag": "ALE",
+"name": "Alençon",
+"color": [
+162,
+116,
+225
+],
+"flag": "res://assets/flags/ALE.png",
+"capital": 1879,
+"government": "feudal_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": -5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 5,
+"land_naval": -4,
+"quality_quantity": -3,
+"serfdom_freesubjects": -3
+}
+},
+"ALS": {
+"tag": "ALS",
+"name": "Alsacia",
+"color": [
+246,
+223,
+15
+],
+"flag": "res://assets/flags/ALS.png",
+"capital": 75,
+"government": "theocratic_government",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 3,
+"centralization_decentralization": -2,
+"innovative_narrowminded": 4,
+"mercantilism_freetrade": 2,
+"offensive_defensive": 4,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": -4
+}
+},
+"AMG": {
+"tag": "AMG",
+"name": "Armagnac",
+"color": [
+154,
+182,
+242
+],
+"flag": "res://assets/flags/AMG.png",
+"capital": 175,
+"government": "feudal_monarchy",
+"primary_culture": "gascon",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -5,
+"innovative_narrowminded": -4,
+"mercantilism_freetrade": 2,
+"offensive_defensive": -2,
+"land_naval": -2,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"AUV": {
+"tag": "AUV",
+"name": "Auvernia",
+"color": [
+81,
+122,
+125
+],
+"flag": "res://assets/flags/AUV.png",
+"capital": 199,
+"government": "feudal_monarchy",
+"primary_culture": "occitain",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"AVI": {
+"tag": "AVI",
+"name": "Aviñón",
+"color": [
+205,
+178,
+107
+],
+"flag": "res://assets/flags/AVI.png",
+"capital": 202,
+"government": "theocratic_government",
+"primary_culture": "occitain",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 3,
+"land_naval": -3,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"BOU": {
+"tag": "BOU",
+"name": "Bourbonnais",
+"color": [
+120,
+148,
+140
+],
+"flag": "res://assets/flags/BOU.png",
+"capital": 190,
+"government": "feudal_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -5,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 3,
+"land_naval": -3,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"BRI": {
+"tag": "BRI",
+"name": "Bretaña",
+"color": [
+118,
+99,
+151
+],
+"flag": "res://assets/flags/BRI.png",
+"capital": 172,
+"government": "feudal_monarchy",
+"primary_culture": "breton",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 2,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 2,
+"land_naval": 2,
+"quality_quantity": 2,
+"serfdom_freesubjects": -2
+}
+},
+"BUR": {
+"tag": "BUR",
+"name": "Borgoña",
+"color": [
+148,
+30,
+70
+],
+"flag": "res://assets/flags/BUR.png",
+"capital": 192,
+"government": "feudal_monarchy",
+"primary_culture": "burgundian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": 2,
+"offensive_defensive": -5,
+"land_naval": -3,
+"quality_quantity": -2,
+"serfdom_freesubjects": 2
+}
+},
+"CHP": {
+"tag": "CHP",
+"name": "Champaña",
+"color": [
+166,
+125,
+164
+],
+"flag": "res://assets/flags/CHP.png",
+"capital": 186,
+"government": "feudal_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 3,
+"offensive_defensive": -2,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": 2
+}
+},
+"COR": {
+"tag": "COR",
+"name": "Córcega",
+"color": [
+106,
+178,
+46
+],
+"flag": "res://assets/flags/COR.png",
+"capital": 1247,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 3,
+"land_naval": 4,
+"quality_quantity": -1,
+"serfdom_freesubjects": 2
+}
+},
+"DAU": {
+"tag": "DAU",
+"name": "Delfinado",
+"color": [
+93,
+194,
+122
+],
+"flag": "res://assets/flags/DAU.png",
+"capital": 204,
+"government": "feudal_monarchy",
+"primary_culture": "occitain",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": 2,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 3,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -4
+}
+},
+"FOI": {
+"tag": "FOI",
+"name": "Foix",
+"color": [
+105,
+106,
+182
+],
+"flag": "res://assets/flags/FOI.png",
+"capital": 176,
+"government": "feudal_monarchy",
+"primary_culture": "gascon",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -1,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 1,
+"offensive_defensive": 4,
+"land_naval": -4,
+"quality_quantity": -1,
+"serfdom_freesubjects": 1
+}
+},
+"FRA": {
+"tag": "FRA",
+"name": "Francia",
+"color": [
+20,
+50,
+210
+],
+"flag": "res://assets/flags/FRA.png",
+"capital": 183,
+"government": "feudal_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 3,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -1,
+"offensive_defensive": -2,
+"land_naval": -2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"GUY": {
+"tag": "GUY",
+"name": "Guyena",
+"color": [
+32,
+144,
+204
+],
+"flag": "res://assets/flags/GUY.png",
+"capital": 194,
+"government": "feudal_monarchy",
+"primary_culture": "aquitaine",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 2,
+"land_naval": 2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"NEV": {
+"tag": "NEV",
+"name": "Nevers",
+"color": [
+207,
+111,
+64
+],
+"flag": "res://assets/flags/NEV.png",
+"capital": 191,
+"government": "feudal_monarchy",
+"primary_culture": "burgundian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 4,
+"land_naval": -4,
+"quality_quantity": 3,
+"serfdom_freesubjects": -3
+}
+},
+"NRM": {
+"tag": "NRM",
+"name": "Normandía",
+"color": [
+131,
+138,
+116
+],
+"flag": "res://assets/flags/NRM.png",
+"capital": 168,
+"government": "feudal_monarchy",
+"primary_culture": "normand",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 3,
+"land_naval": 3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -3
+}
+},
+"ORL": {
+"tag": "ORL",
+"name": "Orleans",
+"color": [
+111,
+122,
+184
+],
+"flag": "res://assets/flags/ORL.png",
+"capital": 184,
+"government": "feudal_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": -5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 5,
+"land_naval": -4,
+"quality_quantity": -3,
+"serfdom_freesubjects": -3
+}
+},
+"PRO": {
+"tag": "PRO",
+"name": "Provenza",
+"color": [
+93,
+160,
+163
+],
+"flag": "res://assets/flags/PRO.png",
+"capital": 201,
+"government": "feudal_monarchy",
+"primary_culture": "occitain",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": -3,
+"land_naval": 4,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"RFR": {
+"tag": "RFR",
+"name": "Francia rev.",
+"color": [
+39,
+100,
+157
+],
+"flag": "res://assets/flags/RFR.png",
+"capital": 183,
+"government": "constitutional_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": -2,
+"innovative_narrowminded": -3,
+"mercantilism_freetrade": -1,
+"offensive_defensive": -3,
+"land_naval": -2,
+"quality_quantity": -1,
+"serfdom_freesubjects": 3
+}
+},
+"SPI": {
+"tag": "SPI",
+"name": "Piamonte-Cerdeña",
+"color": [
+97,
+209,
+251
+],
+"flag": "res://assets/flags/SPI.png",
+"capital": 103,
+"government": "despotic_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"TOU": {
+"tag": "TOU",
+"name": "Toulouse",
+"color": [
+127,
+170,
+146
+],
+"flag": "res://assets/flags/TOU.png",
+"capital": 196,
+"government": "feudal_monarchy",
+"primary_culture": "aquitaine",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -5,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 0,
+"serfdom_freesubjects": 2
+}
+},
+"BER": {
+"tag": "BER",
+"name": "Berry",
+"color": [
+85,
+65,
+215
+],
+"flag": "res://assets/flags/BER.png",
+"capital": 179,
+"government": "feudal_monarchy",
+"primary_culture": "occitain",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"AAC": {
+"tag": "AAC",
+"name": "Aachen",
+"color": [
+157,
+51,
+167
+],
+"flag": "res://assets/flags/AAC.png",
+"capital": 1878,
+"government": "administrative_republic",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -1,
+"land_naval": -2,
+"quality_quantity": -2,
+"serfdom_freesubjects": 5
+}
+},
+"ANH": {
+"tag": "ANH",
+"name": "Anhalt",
+"color": [
+203,
+93,
+124
+],
+"flag": "res://assets/flags/ANH.png",
+"capital": 58,
+"government": "feudal_monarchy",
+"primary_culture": "saxon",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 0,
+"serfdom_freesubjects": -1
+}
+},
+"ANS": {
+"tag": "ANS",
+"name": "Ansbach",
+"color": [
+120,
+77,
+119
+],
+"flag": "res://assets/flags/ANS.png",
+"capital": 67,
+"government": "feudal_monarchy",
+"primary_culture": "bavarian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"AUG": {
+"tag": "AUG",
+"name": "Augsburgo",
+"color": [
+20,
+188,
+131
+],
+"flag": "res://assets/flags/AUG.png",
+"capital": 1868,
+"government": "theocratic_government",
+"primary_culture": "bavarian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"BAD": {
+"tag": "BAD",
+"name": "Baden",
+"color": [
+117,
+161,
+67
+],
+"flag": "res://assets/flags/BAD.png",
+"capital": 74,
+"government": "feudal_monarchy",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"BAV": {
+"tag": "BAV",
+"name": "Baviera",
+"color": [
+178,
+163,
+143
+],
+"flag": "res://assets/flags/BAV.png",
+"capital": 65,
+"government": "feudal_monarchy",
+"primary_culture": "bavarian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"BOH": {
+"tag": "BOH",
+"name": "Bohemia",
+"color": [
+161,
+139,
+40
+],
+"flag": "res://assets/flags/BOH.png",
+"capital": 266,
+"government": "feudal_monarchy",
+"primary_culture": "czech",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"BRA": {
+"tag": "BRA",
+"name": "Brandeburgo",
+"color": [
+123,
+90,
+90
+],
+"flag": "res://assets/flags/BRA.png",
+"capital": 50,
+"government": "feudal_monarchy",
+"primary_culture": "saxon",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"BRE": {
+"tag": "BRE",
+"name": "Bremen",
+"color": [
+33,
+101,
+137
+],
+"flag": "res://assets/flags/BRE.png",
+"capital": 54,
+"government": "theocratic_government",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"BRU": {
+"tag": "BRU",
+"name": "Brunswick",
+"color": [
+116,
+92,
+39
+],
+"flag": "res://assets/flags/BRU.png",
+"capital": 53,
+"government": "feudal_monarchy",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"FRN": {
+"tag": "FRN",
+"name": "Frankfurt",
+"color": [
+243,
+201,
+33
+],
+"flag": "res://assets/flags/FRN.png",
+"capital": 1876,
+"government": "administrative_republic",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -1,
+"land_naval": -2,
+"quality_quantity": -2,
+"serfdom_freesubjects": 5
+}
+},
+"GER": {
+"tag": "GER",
+"name": "Alemania",
+"color": [
+150,
+177,
+161
+],
+"flag": "res://assets/flags/GER.png",
+"capital": 50,
+"government": "feudal_monarchy",
+"primary_culture": "prussian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"HAB": {
+"tag": "HAB",
+"name": "Austria",
+"color": [
+220,
+220,
+220
+],
+"flag": "res://assets/flags/HAB.png",
+"capital": 134,
+"government": "feudal_monarchy",
+"primary_culture": "austrian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"HAM": {
+"tag": "HAM",
+"name": "Hamburgo",
+"color": [
+104,
+148,
+71
+],
+"flag": "res://assets/flags/HAM.png",
+"capital": 44,
+"government": "noble_republic",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"HAN": {
+"tag": "HAN",
+"name": "Hannover",
+"color": [
+164,
+217,
+127
+],
+"flag": "res://assets/flags/HAN.png",
+"capital": 57,
+"government": "feudal_monarchy",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"HES": {
+"tag": "HES",
+"name": "Hesse",
+"color": [
+114,
+171,
+184
+],
+"flag": "res://assets/flags/HES.png",
+"capital": 81,
+"government": "feudal_monarchy",
+"primary_culture": "hessian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"HRE": {
+"tag": "HRE",
+"name": "Sacro Imperio Romano",
+"color": [
+150,
+177,
+161
+],
+"flag": "res://assets/flags/HRE.png",
+"capital": 50,
+"government": "feudal_monarchy",
+"primary_culture": "prussian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"KLE": {
+"tag": "KLE",
+"name": "Cleves",
+"color": [
+173,
+176,
+113
+],
+"flag": "res://assets/flags/KLE.png",
+"capital": 84,
+"government": "feudal_monarchy",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"KOL": {
+"tag": "KOL",
+"name": "Colonia",
+"color": [
+84,
+124,
+48
+],
+"flag": "res://assets/flags/KOL.png",
+"capital": 85,
+"government": "theocratic_government",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"LAU": {
+"tag": "LAU",
+"name": "Saxe-Lauenburg",
+"color": [
+79,
+139,
+99
+],
+"flag": "res://assets/flags/LAU.png",
+"capital": 1857,
+"government": "feudal_monarchy",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"LOR": {
+"tag": "LOR",
+"name": "Lorena",
+"color": [
+115,
+142,
+205
+],
+"flag": "res://assets/flags/LOR.png",
+"capital": 189,
+"government": "feudal_monarchy",
+"primary_culture": "burgundian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -4,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": 2
+}
+},
+"LUN": {
+"tag": "LUN",
+"name": "Lüneburg",
+"color": [
+135,
+109,
+147
+],
+"flag": "res://assets/flags/LUN.png",
+"capital": 53,
+"government": "feudal_monarchy",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"MAG": {
+"tag": "MAG",
+"name": "Magdeburgo",
+"color": [
+189,
+115,
+99
+],
+"flag": "res://assets/flags/MAG.png",
+"capital": 52,
+"government": "theocratic_government",
+"primary_culture": "saxon",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"MAI": {
+"tag": "MAI",
+"name": "Maguncia",
+"color": [
+178,
+145,
+87
+],
+"flag": "res://assets/flags/MAI.png",
+"capital": 78,
+"government": "theocratic_government",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"MEI": {
+"tag": "MEI",
+"name": "Meissen",
+"color": [
+58,
+174,
+61
+],
+"flag": "res://assets/flags/MEI.png",
+"capital": 59,
+"government": "feudal_monarchy",
+"primary_culture": "saxon",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"MKL": {
+"tag": "MKL",
+"name": "Mecklenburgo",
+"color": [
+55,
+140,
+143
+],
+"flag": "res://assets/flags/MKL.png",
+"capital": 46,
+"government": "feudal_monarchy",
+"primary_culture": "pommeranian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"MUN": {
+"tag": "MUN",
+"name": "Münster",
+"color": [
+205,
+103,
+80
+],
+"flag": "res://assets/flags/MUN.png",
+"capital": 86,
+"government": "theocratic_government",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"OLD": {
+"tag": "OLD",
+"name": "Oldenburg",
+"color": [
+147,
+130,
+118
+],
+"flag": "res://assets/flags/OLD.png",
+"capital": 55,
+"government": "feudal_monarchy",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"PAL": {
+"tag": "PAL",
+"name": "El Palatinado",
+"color": [
+57,
+151,
+142
+],
+"flag": "res://assets/flags/PAL.png",
+"capital": 77,
+"government": "feudal_monarchy",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"POM": {
+"tag": "POM",
+"name": "Pomerania",
+"color": [
+61,
+136,
+66
+],
+"flag": "res://assets/flags/POM.png",
+"capital": 1858,
+"government": "feudal_monarchy",
+"primary_culture": "pommeranian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"SAX": {
+"tag": "SAX",
+"name": "Sajonia",
+"color": [
+155,
+147,
+180
+],
+"flag": "res://assets/flags/SAX.png",
+"capital": 62,
+"government": "feudal_monarchy",
+"primary_culture": "saxon",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"SIL": {
+"tag": "SIL",
+"name": "Silesia",
+"color": [
+84,
+166,
+93
+],
+"flag": "res://assets/flags/SIL.png",
+"capital": 263,
+"government": "feudal_monarchy",
+"primary_culture": "schlesian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 0,
+"serfdom_freesubjects": -1
+}
+},
+"SLZ": {
+"tag": "SLZ",
+"name": "Salzburgo",
+"color": [
+149,
+119,
+9
+],
+"flag": "res://assets/flags/SLZ.png",
+"capital": 76,
+"government": "theocratic_government",
+"primary_culture": "austrian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 0,
+"serfdom_freesubjects": -1
+}
+},
+"STY": {
+"tag": "STY",
+"name": "Estiria",
+"color": [
+60,
+133,
+142
+],
+"flag": "res://assets/flags/STY.png",
+"capital": 132,
+"government": "feudal_monarchy",
+"primary_culture": "austrian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 0,
+"serfdom_freesubjects": -1
+}
+},
+"SWI": {
+"tag": "SWI",
+"name": "Suiza",
+"color": [
+153,
+122,
+108
+],
+"flag": "res://assets/flags/SWI.png",
+"capital": 165,
+"government": "administrative_republic",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -1,
+"land_naval": -2,
+"quality_quantity": -2,
+"serfdom_freesubjects": 5
+}
+},
+"THU": {
+"tag": "THU",
+"name": "Turingia",
+"color": [
+146,
+155,
+156
+],
+"flag": "res://assets/flags/THU.png",
+"capital": 61,
+"government": "feudal_monarchy",
+"primary_culture": "saxon",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"TIR": {
+"tag": "TIR",
+"name": "Tirol",
+"color": [
+170,
+43,
+21
+],
+"flag": "res://assets/flags/TIR.png",
+"capital": 73,
+"government": "feudal_monarchy",
+"primary_culture": "austrian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"TRI": {
+"tag": "TRI",
+"name": "Tréveris",
+"color": [
+208,
+104,
+44
+],
+"flag": "res://assets/flags/TRI.png",
+"capital": 80,
+"government": "theocratic_government",
+"primary_culture": "rheinlaender",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -2
+}
+},
+"ULM": {
+"tag": "ULM",
+"name": "Ulm",
+"color": [
+202,
+202,
+202
+],
+"flag": "res://assets/flags/ULM.png",
+"capital": 1872,
+"government": "administrative_republic",
+"primary_culture": "bavarian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -1,
+"land_naval": -2,
+"quality_quantity": -2,
+"serfdom_freesubjects": 5
+}
+},
+"WBG": {
+"tag": "WBG",
+"name": "Würzburgo",
+"color": [
+147,
+146,
+106
+],
+"flag": "res://assets/flags/WBG.png",
+"capital": 79,
+"government": "theocratic_government",
+"primary_culture": "bavarian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"WES": {
+"tag": "WES",
+"name": "Westfalia",
+"color": [
+231,
+230,
+138
+],
+"flag": "res://assets/flags/WES.png",
+"capital": 81,
+"government": "constitutional_monarchy",
+"primary_culture": "hannoverian",
+"religion": "protestant",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": 4
+}
+},
+"WUR": {
+"tag": "WUR",
+"name": "Württemberg",
+"color": [
+111,
+162,
+128
+],
+"flag": "res://assets/flags/WUR.png",
+"capital": 70,
+"government": "feudal_monarchy",
+"primary_culture": "bavarian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"ARA": {
+"tag": "ARA",
+"name": "Aragón",
+"color": [
+166,
+68,
+72
+],
+"flag": "res://assets/flags/ARA.png",
+"capital": 213,
+"government": "feudal_monarchy",
+"primary_culture": "catalan",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 5,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 0,
+"land_naval": 2,
+"quality_quantity": 2,
+"serfdom_freesubjects": 3
+}
+},
+"CAS": {
+"tag": "CAS",
+"name": "Castilla",
+"color": [
+193,
+171,
+8
+],
+"flag": "res://assets/flags/CAS.png",
+"capital": 219,
+"government": "feudal_monarchy",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 2,
+"land_naval": 0,
+"quality_quantity": -1,
+"serfdom_freesubjects": 1
+}
+},
+"CAT": {
+"tag": "CAT",
+"name": "Cataluña",
+"color": [
+213,
+132,
+76
+],
+"flag": "res://assets/flags/CAT.png",
+"capital": 213,
+"government": "feudal_monarchy",
+"primary_culture": "catalan",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": 3,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": 4,
+"offensive_defensive": 4,
+"land_naval": 4,
+"quality_quantity": -2,
+"serfdom_freesubjects": -2
+}
+},
+"GRA": {
+"tag": "GRA",
+"name": "Granada",
+"color": [
+194,
+205,
+83
+],
+"flag": "res://assets/flags/GRA.png",
+"capital": 223,
+"government": "despotic_monarchy",
+"primary_culture": "andalucian",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": 4,
+"centralization_decentralization": -3,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 5,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -2
+}
+},
+"NAV": {
+"tag": "NAV",
+"name": "Navarra",
+"color": [
+252,
+233,
+58
+],
+"flag": "res://assets/flags/NAV.png",
+"capital": 210,
+"government": "feudal_monarchy",
+"primary_culture": "basque",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": 4,
+"offensive_defensive": 3,
+"land_naval": -3,
+"quality_quantity": -1,
+"serfdom_freesubjects": 2
+}
+},
+"POR": {
+"tag": "POR",
+"name": "Portugal",
+"color": [
+57,
+160,
+101
+],
+"flag": "res://assets/flags/POR.png",
+"capital": 227,
+"government": "feudal_monarchy",
+"primary_culture": "portugese",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 4,
+"quality_quantity": 0,
+"serfdom_freesubjects": -1
+}
+},
+"SPA": {
+"tag": "SPA",
+"name": "España",
+"color": [
+231,
+181,
+12
+],
+"flag": "res://assets/flags/SPA.png",
+"capital": 219,
+"government": "despotic_monarchy",
+"primary_culture": "castillian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": -1,
+"innovative_narrowminded": 4,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -1,
+"land_naval": 2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"GAL": {
+"tag": "GAL",
+"name": "Galicia",
+"color": [
+240,
+167,
+130
+],
+"flag": "res://assets/flags/GAL.png",
+"capital": 206,
+"government": "feudal_monarchy",
+"primary_culture": "galician",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": -3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 2,
+"land_naval": 0,
+"quality_quantity": -1,
+"serfdom_freesubjects": 1
+}
+},
+"AQU": {
+"tag": "AQU",
+"name": "Aquilea",
+"color": [
+34,
+30,
+174
+],
+"flag": "res://assets/flags/AQU.png",
+"capital": 111,
+"government": "theocratic_government",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"ETR": {
+"tag": "ETR",
+"name": "Etruria",
+"color": [
+114,
+154,
+143
+],
+"flag": "res://assets/flags/ETR.png",
+"capital": 116,
+"government": "enlightened_despotism",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"FER": {
+"tag": "FER",
+"name": "Ferrara",
+"color": [
+192,
+102,
+151
+],
+"flag": "res://assets/flags/FER.png",
+"capital": 113,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"GEN": {
+"tag": "GEN",
+"name": "Génova",
+"color": [
+218,
+215,
+56
+],
+"flag": "res://assets/flags/GEN.png",
+"capital": 101,
+"government": "merchant_republic",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 3,
+"land_naval": 3,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"ITA": {
+"tag": "ITA",
+"name": "Italia",
+"color": [
+125,
+171,
+84
+],
+"flag": "res://assets/flags/ITA.png",
+"capital": 118,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": -3,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"MAN": {
+"tag": "MAN",
+"name": "Mantua",
+"color": [
+191,
+83,
+101
+],
+"flag": "res://assets/flags/MAN.png",
+"capital": 109,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"MLO": {
+"tag": "MLO",
+"name": "Milán",
+"color": [
+146,
+108,
+146
+],
+"flag": "res://assets/flags/MLO.png",
+"capital": 104,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"MOD": {
+"tag": "MOD",
+"name": "Módena",
+"color": [
+241,
+252,
+151
+],
+"flag": "res://assets/flags/MOD.png",
+"capital": 106,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"NAP": {
+"tag": "NAP",
+"name": "Nápoles",
+"color": [
+160,
+30,
+154
+],
+"flag": "res://assets/flags/NAP.png",
+"capital": 121,
+"government": "feudal_monarchy",
+"primary_culture": "sicilian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"PAP": {
+"tag": "PAP",
+"name": "Estado Pontificio",
+"color": [
+211,
+220,
+178
+],
+"flag": "res://assets/flags/PAP.png",
+"capital": 118,
+"government": "papal_government",
+"primary_culture": "umbrian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"PAR": {
+"tag": "PAR",
+"name": "Parma",
+"color": [
+128,
+202,
+129
+],
+"flag": "res://assets/flags/PAR.png",
+"capital": 105,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"PIS": {
+"tag": "PIS",
+"name": "Pisa",
+"color": [
+177,
+150,
+109
+],
+"flag": "res://assets/flags/PIS.png",
+"capital": 115,
+"government": "noble_republic",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 4,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"SAR": {
+"tag": "SAR",
+"name": "Cerdeña",
+"color": [
+117,
+146,
+167
+],
+"flag": "res://assets/flags/SAR.png",
+"capital": 127,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"SAV": {
+"tag": "SAV",
+"name": "Saboya",
+"color": [
+235,
+196,
+231
+],
+"flag": "res://assets/flags/SAV.png",
+"capital": 205,
+"government": "feudal_monarchy",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"SIC": {
+"tag": "SIC",
+"name": "Sicilia",
+"color": [
+73,
+152,
+76
+],
+"flag": "res://assets/flags/SIC.png",
+"capital": 125,
+"government": "feudal_monarchy",
+"primary_culture": "sicilian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"SIE": {
+"tag": "SIE",
+"name": "Siena",
+"color": [
+165,
+171,
+115
+],
+"flag": "res://assets/flags/SIE.png",
+"capital": 117,
+"government": "administrative_republic",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"TUS": {
+"tag": "TUS",
+"name": "Toscana",
+"color": [
+84,
+96,
+136
+],
+"flag": "res://assets/flags/TUS.png",
+"capital": 116,
+"government": "noble_republic",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"URB": {
+"tag": "URB",
+"name": "Urbino",
+"color": [
+61,
+152,
+180
+],
+"flag": "res://assets/flags/URB.png",
+"capital": 119,
+"government": "feudal_monarchy",
+"primary_culture": "umbrian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"VEN": {
+"tag": "VEN",
+"name": "Venecia",
+"color": [
+54,
+167,
+156
+],
+"flag": "res://assets/flags/VEN.png",
+"capital": 112,
+"government": "merchant_republic",
+"primary_culture": "lombard",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 3,
+"land_naval": 3,
+"quality_quantity": -1,
+"serfdom_freesubjects": 0
+}
+},
+"BRB": {
+"tag": "BRB",
+"name": "Brabante",
+"color": [
+118,
+193,
+153
+],
+"flag": "res://assets/flags/BRB.png",
+"capital": 95,
+"government": "feudal_monarchy",
+"primary_culture": "dutch",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -2
+}
+},
+"FLA": {
+"tag": "FLA",
+"name": "Flandes",
+"color": [
+43,
+141,
+172
+],
+"flag": "res://assets/flags/FLA.png",
+"capital": 90,
+"government": "feudal_monarchy",
+"primary_culture": "flemish",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"FRI": {
+"tag": "FRI",
+"name": "Friedland",
+"color": [
+165,
+89,
+27
+],
+"flag": "res://assets/flags/FRI.png",
+"capital": 100,
+"government": "feudal_monarchy",
+"primary_culture": "dutch",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"GEL": {
+"tag": "GEL",
+"name": "Gelre",
+"color": [
+139,
+66,
+97
+],
+"flag": "res://assets/flags/GEL.png",
+"capital": 99,
+"government": "feudal_monarchy",
+"primary_culture": "dutch",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"HAI": {
+"tag": "HAI",
+"name": "Hainaut",
+"color": [
+103,
+62,
+185
+],
+"flag": "res://assets/flags/HAI.png",
+"capital": 0,
+"government": "",
+"primary_culture": "",
+"religion": "",
+"technology_group": "",
+"policies": {}
+},
+"HOL": {
+"tag": "HOL",
+"name": "Holanda",
+"color": [
+156,
+96,
+100
+],
+"flag": "res://assets/flags/HOL.png",
+"capital": 97,
+"government": "feudal_monarchy",
+"primary_culture": "dutch",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -1,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": 4,
+"offensive_defensive": 1,
+"land_naval": 2,
+"quality_quantity": -2,
+"serfdom_freesubjects": 2
+}
+},
+"LIE": {
+"tag": "LIE",
+"name": "Lieja",
+"color": [
+149,
+186,
+37
+],
+"flag": "res://assets/flags/LIE.png",
+"capital": 93,
+"government": "theocratic_government",
+"primary_culture": "wallonian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -2
+}
+},
+"LUX": {
+"tag": "LUX",
+"name": "Luxemburgo",
+"color": [
+53,
+140,
+73
+],
+"flag": "res://assets/flags/LUX.png",
+"capital": 94,
+"government": "feudal_monarchy",
+"primary_culture": "wallonian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"NED": {
+"tag": "NED",
+"name": "Países Bajos",
+"color": [
+220,
+138,
+57
+],
+"flag": "res://assets/flags/NED.png",
+"capital": 97,
+"government": "feudal_monarchy",
+"primary_culture": "dutch",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -1,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": 4,
+"offensive_defensive": 1,
+"land_naval": 2,
+"quality_quantity": -2,
+"serfdom_freesubjects": 2
+}
+},
+"UTR": {
+"tag": "UTR",
+"name": "Utrecht",
+"color": [
+223,
+198,
+64
+],
+"flag": "res://assets/flags/UTR.png",
+"capital": 98,
+"government": "theocratic_government",
+"primary_culture": "dutch",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"ARM": {
+"tag": "ARM",
+"name": "Armenia",
+"color": [
+128,
+170,
+63
+],
+"flag": "res://assets/flags/ARM.png",
+"capital": 419,
+"government": "despotic_monarchy",
+"primary_culture": "armenian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"AST": {
+"tag": "AST",
+"name": "Astracán",
+"color": [
+26,
+27,
+154
+],
+"flag": "res://assets/flags/AST.png",
+"capital": 464,
+"government": "steppe_horde",
+"primary_culture": "tartar",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"CRI": {
+"tag": "CRI",
+"name": "Crimea",
+"color": [
+59,
+158,
+125
+],
+"flag": "res://assets/flags/CRI.png",
+"capital": 284,
+"government": "steppe_horde",
+"primary_culture": "tartar",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"GEO": {
+"tag": "GEO",
+"name": "Georgia",
+"color": [
+36,
+132,
+247
+],
+"flag": "res://assets/flags/GEO.png",
+"capital": 423,
+"government": "despotic_monarchy",
+"primary_culture": "georgian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"GOL": {
+"tag": "GOL",
+"name": "Horda de Oro",
+"color": [
+193,
+179,
+127
+],
+"flag": "res://assets/flags/GOL.png",
+"capital": 466,
+"government": "steppe_horde",
+"primary_culture": "tartar",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"KAZ": {
+"tag": "KAZ",
+"name": "Kazán",
+"color": [
+97,
+102,
+135
+],
+"flag": "res://assets/flags/KAZ.png",
+"capital": 1082,
+"government": "steppe_horde",
+"primary_culture": "tartar",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"MOS": {
+"tag": "MOS",
+"name": "Moscovia",
+"color": [
+206,
+181,
+97
+],
+"flag": "res://assets/flags/MOS.png",
+"capital": 295,
+"government": "despotic_monarchy",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"NOV": {
+"tag": "NOV",
+"name": "Nóvgorod",
+"color": [
+97,
+126,
+37
+],
+"flag": "res://assets/flags/NOV.png",
+"capital": 310,
+"government": "merchant_republic",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 2,
+"offensive_defensive": 2,
+"land_naval": -3,
+"quality_quantity": 4,
+"serfdom_freesubjects": -2
+}
+},
+"PSK": {
+"tag": "PSK",
+"name": "Pskov",
+"color": [
+82,
+123,
+95
+],
+"flag": "res://assets/flags/PSK.png",
+"capital": 274,
+"government": "noble_republic",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 2,
+"offensive_defensive": 3,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"QAS": {
+"tag": "QAS",
+"name": "Janato de Qasim",
+"color": [
+82,
+135,
+124
+],
+"flag": "res://assets/flags/QAS.png",
+"capital": 1778,
+"government": "tribal_federation",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 2,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"RUS": {
+"tag": "RUS",
+"name": "Rusia",
+"color": [
+96,
+131,
+80
+],
+"flag": "res://assets/flags/RUS.png",
+"capital": 295,
+"government": "feudal_monarchy",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"RYA": {
+"tag": "RYA",
+"name": "Riazán",
+"color": [
+146,
+134,
+77
+],
+"flag": "res://assets/flags/RYA.png",
+"capital": 301,
+"government": "feudal_monarchy",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 2,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"TVE": {
+"tag": "TVE",
+"name": "Tver",
+"color": [
+136,
+158,
+183
+],
+"flag": "res://assets/flags/TVE.png",
+"capital": 294,
+"government": "feudal_monarchy",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"UKR": {
+"tag": "UKR",
+"name": "Ucrania",
+"color": [
+124,
+183,
+151
+],
+"flag": "res://assets/flags/UKR.png",
+"capital": 280,
+"government": "tribal_federation",
+"primary_culture": "ruthenian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -3
+}
+},
+"YAR": {
+"tag": "YAR",
+"name": "Yaroslavl",
+"color": [
+131,
+141,
+142
+],
+"flag": "res://assets/flags/YAR.png",
+"capital": 308,
+"government": "feudal_monarchy",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -1,
+"offensive_defensive": 2,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"ZAZ": {
+"tag": "ZAZ",
+"name": "Zaporozhie",
+"color": [
+117,
+112,
+131
+],
+"flag": "res://assets/flags/ZAZ.png",
+"capital": 283,
+"government": "tribal_democracy",
+"primary_culture": "tartar",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -3
+}
+},
+"NOG": {
+"tag": "NOG",
+"name": "Nogai",
+"color": [
+144,
+181,
+106
+],
+"flag": "res://assets/flags/NOG.png",
+"capital": 470,
+"government": "steppe_horde",
+"primary_culture": "tartar",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -5,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"SIB": {
+"tag": "SIB",
+"name": "Siberia",
+"color": [
+139,
+138,
+160
+],
+"flag": "res://assets/flags/SIB.png",
+"capital": 1074,
+"government": "steppe_horde",
+"primary_culture": "siberian",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -5,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"PLT": {
+"tag": "PLT",
+"name": "Polotsk",
+"color": [
+81,
+152,
+108
+],
+"flag": "res://assets/flags/PLT.png",
+"capital": 275,
+"government": "feudal_monarchy",
+"primary_culture": "byelorussian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": 1,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 2,
+"offensive_defensive": 3,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"ADE": {
+"tag": "ADE",
+"name": "Yemen",
+"color": [
+213,
+155,
+81
+],
+"flag": "res://assets/flags/ADE.png",
+"capital": 390,
+"government": "despotic_monarchy",
+"primary_culture": "bedouin_arabic",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"ALH": {
+"tag": "ALH",
+"name": "Haasa",
+"color": [
+178,
+103,
+5
+],
+"flag": "res://assets/flags/ALH.png",
+"capital": 394,
+"government": "tribal_despotism",
+"primary_culture": "bedouin_arabic",
+"religion": "shiite",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"OMA": {
+"tag": "OMA",
+"name": "Omán",
+"color": [
+98,
+134,
+153
+],
+"flag": "res://assets/flags/OMA.png",
+"capital": 400,
+"government": "despotic_monarchy",
+"primary_culture": "bedouin_arabic",
+"religion": "shiite",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 0,
+"land_naval": 3,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"NAJ": {
+"tag": "NAJ",
+"name": "Najd",
+"color": [
+175,
+122,
+10
+],
+"flag": "res://assets/flags/NAJ.png",
+"capital": 392,
+"government": "tribal_despotism",
+"primary_culture": "bedouin_arabic",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"HED": {
+"tag": "HED",
+"name": "Hedjaz",
+"color": [
+83,
+167,
+56
+],
+"flag": "res://assets/flags/HED.png",
+"capital": 385,
+"government": "tribal_despotism",
+"primary_culture": "bedouin_arabic",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"SHR": {
+"tag": "SHR",
+"name": "Sharjah",
+"color": [
+64,
+120,
+172
+],
+"flag": "res://assets/flags/SHR.png",
+"capital": 398,
+"government": "tribal_despotism",
+"primary_culture": "bedouin_arabic",
+"religion": "shiite",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 0,
+"land_naval": 3,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"AKK": {
+"tag": "AKK",
+"name": "Akkoyunlu",
+"color": [
+4,
+144,
+178
+],
+"flag": "res://assets/flags/AKK.png",
+"capital": 418,
+"government": "tribal_federation",
+"primary_culture": "azerbadjani",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"AYD": {
+"tag": "AYD",
+"name": "Aydin",
+"color": [
+255,
+151,
+40
+],
+"flag": "res://assets/flags/AYD.png",
+"capital": 318,
+"government": "tribal_despotism",
+"primary_culture": "turkish",
+"religion": "sunni",
+"technology_group": "ottoman",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"CND": {
+"tag": "CND",
+"name": "Candar",
+"color": [
+114,
+70,
+103
+],
+"flag": "res://assets/flags/CND.png",
+"capital": 325,
+"government": "tribal_despotism",
+"primary_culture": "turkish",
+"religion": "sunni",
+"technology_group": "ottoman",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"DUL": {
+"tag": "DUL",
+"name": "Dulkadir",
+"color": [
+204,
+119,
+31
+],
+"flag": "res://assets/flags/DUL.png",
+"capital": 329,
+"government": "tribal_despotism",
+"primary_culture": "turkish",
+"religion": "sunni",
+"technology_group": "ottoman",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"IRQ": {
+"tag": "IRQ",
+"name": "Irak",
+"color": [
+153,
+138,
+161
+],
+"flag": "res://assets/flags/IRQ.png",
+"capital": 410,
+"government": "despotic_monarchy",
+"primary_culture": "al_iraqiya_arabic",
+"religion": "shiite",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 0,
+"land_naval": -4,
+"quality_quantity": -2,
+"serfdom_freesubjects": 0
+}
+},
+"KAR": {
+"tag": "KAR",
+"name": "Karaman",
+"color": [
+153,
+141,
+117
+],
+"flag": "res://assets/flags/KAR.png",
+"capital": 324,
+"government": "despotic_monarchy",
+"primary_culture": "turkish",
+"religion": "sunni",
+"technology_group": "ottoman",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"SYR": {
+"tag": "SYR",
+"name": "Siria",
+"color": [
+203,
+176,
+128
+],
+"flag": "res://assets/flags/SYR.png",
+"capital": 382,
+"government": "despotic_monarchy",
+"primary_culture": "al_suryah_arabic",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 0,
+"land_naval": -4,
+"quality_quantity": -2,
+"serfdom_freesubjects": 0
+}
+},
+"TRE": {
+"tag": "TRE",
+"name": "Trebisonda",
+"color": [
+40,
+164,
+157
+],
+"flag": "res://assets/flags/TRE.png",
+"capital": 330,
+"government": "despotic_monarchy",
+"primary_culture": "greek",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -1
+}
+},
+"SRU": {
+"tag": "SRU",
+"name": "Saruhan",
+"color": [
+0,
+123,
+12
+],
+"flag": "res://assets/flags/SRU.png",
+"capital": 318,
+"government": "tribal_despotism",
+"primary_culture": "turkish",
+"religion": "sunni",
+"technology_group": "ottoman",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"MEN": {
+"tag": "MEN",
+"name": "Mentese",
+"color": [
+120,
+146,
+10
+],
+"flag": "res://assets/flags/MEN.png",
+"capital": 319,
+"government": "tribal_despotism",
+"primary_culture": "turkish",
+"religion": "sunni",
+"technology_group": "ottoman",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"RAM": {
+"tag": "RAM",
+"name": "Ramazan",
+"color": [
+138,
+126,
+53
+],
+"flag": "res://assets/flags/RAM.png",
+"capital": 327,
+"government": "tribal_despotism",
+"primary_culture": "turkish",
+"religion": "sunni",
+"technology_group": "ottoman",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"ALG": {
+"tag": "ALG",
+"name": "Argel",
+"color": [
+220,
+202,
+96
+],
+"flag": "res://assets/flags/ALG.png",
+"capital": 338,
+"government": "despotic_monarchy",
+"primary_culture": "berber",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"FEZ": {
+"tag": "FEZ",
+"name": "Fez",
+"color": [
+191,
+110,
+62
+],
+"flag": "res://assets/flags/FEZ.png",
+"capital": 343,
+"government": "tribal_despotism",
+"primary_culture": "berber",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"MAM": {
+"tag": "MAM",
+"name": "Los Mamelucos",
+"color": [
+188,
+166,
+93
+],
+"flag": "res://assets/flags/MAM.png",
+"capital": 361,
+"government": "tribal_despotism",
+"primary_culture": "al_misr_arabic",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"MOR": {
+"tag": "MOR",
+"name": "Marruecos",
+"color": [
+224,
+146,
+113
+],
+"flag": "res://assets/flags/MOR.png",
+"capital": 343,
+"government": "despotic_monarchy",
+"primary_culture": "maghreb_arabic",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"TRP": {
+"tag": "TRP",
+"name": "Trípoli",
+"color": [
+129,
+204,
+96
+],
+"flag": "res://assets/flags/TRP.png",
+"capital": 354,
+"government": "tribal_despotism",
+"primary_culture": "tuareg",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"TUN": {
+"tag": "TUN",
+"name": "Túnez",
+"color": [
+146,
+134,
+57
+],
+"flag": "res://assets/flags/TUN.png",
+"capital": 341,
+"government": "tribal_despotism",
+"primary_culture": "maghreb_arabic",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"KZH": {
+"tag": "KZH",
+"name": "Kazakh",
+"color": [
+112,
+194,
+63
+],
+"flag": "res://assets/flags/KZH.png",
+"capital": 456,
+"government": "steppe_horde",
+"primary_culture": "khazak",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -5,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"KHI": {
+"tag": "KHI",
+"name": "Khiva",
+"color": [
+121,
+159,
+109
+],
+"flag": "res://assets/flags/KHI.png",
+"capital": 441,
+"government": "tribal_federation",
+"primary_culture": "turkmeni",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -5,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"SHY": {
+"tag": "SHY",
+"name": "Shaybánidas",
+"color": [
+89,
+134,
+166
+],
+"flag": "res://assets/flags/SHY.png",
+"capital": 442,
+"government": "tribal_federation",
+"primary_culture": "uzbehk",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -5,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"KOK": {
+"tag": "KOK",
+"name": "Kokkand",
+"color": [
+98,
+140,
+84
+],
+"flag": "res://assets/flags/KOK.png",
+"capital": 458,
+"government": "tribal_federation",
+"primary_culture": "uzbehk",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -5,
+"quality_quantity": 3,
+"serfdom_freesubjects": -3
+}
+},
+"DUR": {
+"tag": "DUR",
+"name": "Durrani",
+"color": [
+102,
+128,
+52
+],
+"flag": "res://assets/flags/DUR.png",
+"capital": 447,
+"government": "despotic_monarchy",
+"primary_culture": "baluchi",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"KHO": {
+"tag": "KHO",
+"name": "Jorasán",
+"color": [
+130,
+168,
+224
+],
+"flag": "res://assets/flags/KHO.png",
+"capital": 436,
+"government": "despotic_monarchy",
+"primary_culture": "east_persian",
+"religion": "shiite",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"JAI": {
+"tag": "JAI",
+"name": "Jalayarí",
+"color": [
+79,
+89,
+182
+],
+"flag": "res://assets/flags/JAI.png",
+"capital": 410,
+"government": "tribal_despotism",
+"primary_culture": "mongol",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"PER": {
+"tag": "PER",
+"name": "Persia",
+"color": [
+199,
+177,
+128
+],
+"flag": "res://assets/flags/PER.png",
+"capital": 416,
+"government": "theocratic_government",
+"primary_culture": "persian",
+"religion": "shiite",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"QAR": {
+"tag": "QAR",
+"name": "Qara Koyunlu",
+"color": [
+116,
+153,
+8
+],
+"flag": "res://assets/flags/QAR.png",
+"capital": 421,
+"government": "steppe_horde",
+"primary_culture": "azerbadjani",
+"religion": "shiite",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"TIM": {
+"tag": "TIM",
+"name": "Timúridas",
+"color": [
+213,
+0,
+39
+],
+"flag": "res://assets/flags/TIM.png",
+"capital": 454,
+"government": "steppe_horde",
+"primary_culture": "uzbehk",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"AZT": {
+"tag": "AZT",
+"name": "Tierra Azteca",
+"color": [
+48,
+149,
+21
+],
+"flag": "res://assets/flags/AZT.png",
+"capital": 852,
+"government": "tribal_democracy",
+"primary_culture": "aztek",
+"religion": "animism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 5,
+"mercantilism_freetrade": -5,
+"offensive_defensive": -5,
+"land_naval": -5,
+"quality_quantity": 5,
+"serfdom_freesubjects": -5
+}
+},
+"CHE": {
+"tag": "CHE",
+"name": "Tierra Cherokee",
+"color": [
+105,
+145,
+40
+],
+"flag": "res://assets/flags/CHE.png",
+"capital": 929,
+"government": "tribal_democracy",
+"primary_culture": "cherokee",
+"religion": "shamanism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 5,
+"land_naval": -5,
+"quality_quantity": 0,
+"serfdom_freesubjects": 5
+}
+},
+"CHM": {
+"tag": "CHM",
+"name": "Chimu",
+"color": [
+39,
+123,
+126
+],
+"flag": "res://assets/flags/CHM.png",
+"capital": 812,
+"government": "tribal_democracy",
+"primary_culture": "inca",
+"religion": "animism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 5,
+"mercantilism_freetrade": -5,
+"offensive_defensive": -5,
+"land_naval": -5,
+"quality_quantity": 4,
+"serfdom_freesubjects": -5
+}
+},
+"CRE": {
+"tag": "CRE",
+"name": "Tierra Creek",
+"color": [
+108,
+139,
+208
+],
+"flag": "res://assets/flags/CRE.png",
+"capital": 924,
+"government": "tribal_democracy",
+"primary_culture": "creek",
+"religion": "shamanism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 5,
+"land_naval": -5,
+"quality_quantity": 0,
+"serfdom_freesubjects": 5
+}
+},
+"HUR": {
+"tag": "HUR",
+"name": "Tierra Hurón",
+"color": [
+178,
+139,
+60
+],
+"flag": "res://assets/flags/HUR.png",
+"capital": 988,
+"government": "tribal_democracy",
+"primary_culture": "huron",
+"religion": "shamanism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 5,
+"land_naval": -5,
+"quality_quantity": 0,
+"serfdom_freesubjects": 5
+}
+},
+"INC": {
+"tag": "INC",
+"name": "Tierra Inca",
+"color": [
+125,
+92,
+110
+],
+"flag": "res://assets/flags/INC.png",
+"capital": 808,
+"government": "tribal_democracy",
+"primary_culture": "inca",
+"religion": "animism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 5,
+"mercantilism_freetrade": -5,
+"offensive_defensive": -5,
+"land_naval": -5,
+"quality_quantity": 4,
+"serfdom_freesubjects": -5
+}
+},
+"IRO": {
+"tag": "IRO",
+"name": "Tierra Iroquesa",
+"color": [
+87,
+182,
+80
+],
+"flag": "res://assets/flags/IRO.png",
+"capital": 956,
+"government": "tribal_democracy",
+"primary_culture": "iroquis",
+"religion": "shamanism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 5,
+"land_naval": -5,
+"quality_quantity": 0,
+"serfdom_freesubjects": 5
+}
+},
+"MAY": {
+"tag": "MAY",
+"name": "Tierra Maya",
+"color": [
+94,
+136,
+191
+],
+"flag": "res://assets/flags/MAY.png",
+"capital": 842,
+"government": "tribal_despotism",
+"primary_culture": "mayan",
+"religion": "animism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 5,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -5,
+"land_naval": -5,
+"quality_quantity": 4,
+"serfdom_freesubjects": -5
+}
+},
+"SHA": {
+"tag": "SHA",
+"name": "Tierra Shawnee",
+"color": [
+212,
+105,
+118
+],
+"flag": "res://assets/flags/SHA.png",
+"capital": 948,
+"government": "tribal_democracy",
+"primary_culture": "shawnee",
+"religion": "shamanism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": 5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 5,
+"land_naval": -5,
+"quality_quantity": 0,
+"serfdom_freesubjects": 5
+}
+},
+"ZAP": {
+"tag": "ZAP",
+"name": "Zapotec",
+"color": [
+158,
+118,
+120
+],
+"flag": "res://assets/flags/ZAP.png",
+"capital": 847,
+"government": "tribal_democracy",
+"primary_culture": "zapotek",
+"religion": "animism",
+"technology_group": "new_world",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 5,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -5,
+"land_naval": -5,
+"quality_quantity": 4,
+"serfdom_freesubjects": -5
+}
+},
+"ASH": {
+"tag": "ASH",
+"name": "Ashanti",
+"color": [
+97,
+98,
+195
+],
+"flag": "res://assets/flags/ASH.png",
+"capital": 1138,
+"government": "tribal_despotism",
+"primary_culture": "ashanti",
+"religion": "animism",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"BEN": {
+"tag": "BEN",
+"name": "Benín",
+"color": [
+110,
+173,
+129
+],
+"flag": "res://assets/flags/BEN.png",
+"capital": 1147,
+"government": "tribal_despotism",
+"primary_culture": "yorumba",
+"religion": "animism",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"ETH": {
+"tag": "ETH",
+"name": "Etiopía",
+"color": [
+56,
+120,
+191
+],
+"flag": "res://assets/flags/ETH.png",
+"capital": 1224,
+"government": "tribal_despotism",
+"primary_culture": "ethiopian",
+"religion": "orthodox",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"KON": {
+"tag": "KON",
+"name": "Congo",
+"color": [
+199,
+160,
+139
+],
+"flag": "res://assets/flags/KON.png",
+"capital": 1170,
+"government": "tribal_despotism",
+"primary_culture": "kongolese",
+"religion": "shamanism",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"MAL": {
+"tag": "MAL",
+"name": "Malí",
+"color": [
+215,
+135,
+125
+],
+"flag": "res://assets/flags/MAL.png",
+"capital": 1124,
+"government": "tribal_despotism",
+"primary_culture": "mali",
+"religion": "sunni",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"NUB": {
+"tag": "NUB",
+"name": "Tierra Funj",
+"color": [
+84,
+80,
+152
+],
+"flag": "res://assets/flags/NUB.png",
+"capital": 1222,
+"government": "tribal_despotism",
+"primary_culture": "nubian",
+"religion": "orthodox",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"SON": {
+"tag": "SON",
+"name": "Songay",
+"color": [
+62,
+175,
+151
+],
+"flag": "res://assets/flags/SON.png",
+"capital": 1133,
+"government": "despotic_monarchy",
+"primary_culture": "mali",
+"religion": "sunni",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"ZAN": {
+"tag": "ZAN",
+"name": "Tierra Suajili",
+"color": [
+81,
+141,
+85
+],
+"flag": "res://assets/flags/ZAN.png",
+"capital": 1195,
+"government": "tribal_despotism",
+"primary_culture": "swahili",
+"religion": "sunni",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"ZIM": {
+"tag": "ZIM",
+"name": "Mutapa",
+"color": [
+186,
+164,
+78
+],
+"flag": "res://assets/flags/ZIM.png",
+"capital": 1184,
+"government": "tribal_despotism",
+"primary_culture": "shona",
+"religion": "animism",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"ADA": {
+"tag": "ADA",
+"name": "Adal",
+"color": [
+180,
+137,
+148
+],
+"flag": "res://assets/flags/ADA.png",
+"capital": 1211,
+"government": "despotic_monarchy",
+"primary_culture": "somali",
+"religion": "sunni",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 1,
+"serfdom_freesubjects": -5
+}
+},
+"HAU": {
+"tag": "HAU",
+"name": "Hausa",
+"color": [
+48,
+169,
+96
+],
+"flag": "res://assets/flags/HAU.png",
+"capital": 1151,
+"government": "tribal_despotism",
+"primary_culture": "mali",
+"religion": "sunni",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"KBO": {
+"tag": "KBO",
+"name": "Kanem Bornu",
+"color": [
+30,
+131,
+162
+],
+"flag": "res://assets/flags/KBO.png",
+"capital": 1157,
+"government": "tribal_despotism",
+"primary_culture": "mali",
+"religion": "sunni",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"LOA": {
+"tag": "LOA",
+"name": "Loango",
+"color": [
+200,
+202,
+85
+],
+"flag": "res://assets/flags/LOA.png",
+"capital": 1166,
+"government": "tribal_despotism",
+"primary_culture": "kongolese",
+"religion": "animism",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"OYO": {
+"tag": "OYO",
+"name": "Oyo",
+"color": [
+211,
+184,
+179
+],
+"flag": "res://assets/flags/OYO.png",
+"capital": 1146,
+"government": "tribal_democracy",
+"primary_culture": "yorumba",
+"religion": "animism",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": 0,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"SOF": {
+"tag": "SOF",
+"name": "Segu",
+"color": [
+55,
+108,
+158
+],
+"flag": "res://assets/flags/SOF.png",
+"capital": 1131,
+"government": "despotic_monarchy",
+"primary_culture": "mali",
+"religion": "animism",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 1,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"SOK": {
+"tag": "SOK",
+"name": "Sokoto",
+"color": [
+201,
+19,
+70
+],
+"flag": "res://assets/flags/SOK.png",
+"capital": 1148,
+"government": "tribal_despotism",
+"primary_culture": "mali",
+"religion": "sunni",
+"technology_group": "sub_saharan",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": -1,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -5,
+"offensive_defensive": 0,
+"land_naval": -4,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"ANN": {
+"tag": "ANN",
+"name": "Annam",
+"color": [
+186,
+14,
+92
+],
+"flag": "res://assets/flags/ANN.png",
+"capital": 610,
+"government": "despotic_monarchy",
+"primary_culture": "vietnamese",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"ARK": {
+"tag": "ARK",
+"name": "Arakan",
+"color": [
+212,
+211,
+151
+],
+"flag": "res://assets/flags/ARK.png",
+"capital": 579,
+"government": "despotic_monarchy",
+"primary_culture": "bengali",
+"religion": "sunni",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"ATJ": {
+"tag": "ATJ",
+"name": "Aceh",
+"color": [
+88,
+137,
+172
+],
+"flag": "res://assets/flags/ATJ.png",
+"capital": 617,
+"government": "despotic_monarchy",
+"primary_culture": "malayan",
+"religion": "sunni",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 0,
+"land_naval": 3,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"AYU": {
+"tag": "AYU",
+"name": "Ayuthia",
+"color": [
+84,
+152,
+93
+],
+"flag": "res://assets/flags/AYU.png",
+"capital": 600,
+"government": "despotic_monarchy",
+"primary_culture": "central_thai",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"BLI": {
+"tag": "BLI",
+"name": "Bali",
+"color": [
+201,
+97,
+74
+],
+"flag": "res://assets/flags/BLI.png",
+"capital": 631,
+"government": "despotic_monarchy",
+"primary_culture": "sulawesi",
+"religion": "hinduism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 2,
+"quality_quantity": 2,
+"serfdom_freesubjects": -1
+}
+},
+"BAN": {
+"tag": "BAN",
+"name": "Banten",
+"color": [
+130,
+25,
+74
+],
+"flag": "res://assets/flags/BAN.png",
+"capital": 624,
+"government": "tribal_despotism",
+"primary_culture": "sulawesi",
+"religion": "hinduism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": 0,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 1,
+"offensive_defensive": 0,
+"land_naval": -5,
+"quality_quantity": 2,
+"serfdom_freesubjects": 2
+}
+},
+"BEI": {
+"tag": "BEI",
+"name": "Brunei",
+"color": [
+41,
+89,
+174
+],
+"flag": "res://assets/flags/BEI.png",
+"capital": 636,
+"government": "despotic_monarchy",
+"primary_culture": "malayan",
+"religion": "sunni",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 1,
+"offensive_defensive": -2,
+"land_naval": 2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"CHA": {
+"tag": "CHA",
+"name": "Champa",
+"color": [
+53,
+151,
+151
+],
+"flag": "res://assets/flags/CHA.png",
+"capital": 607,
+"government": "despotic_monarchy",
+"primary_culture": "cham",
+"religion": "hinduism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"CHG": {
+"tag": "CHG",
+"name": "Janato de Chagatai",
+"color": [
+87,
+92,
+104
+],
+"flag": "res://assets/flags/CHG.png",
+"capital": 461,
+"government": "steppe_horde",
+"primary_culture": "kirgiz",
+"religion": "sunni",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -5,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"CHK": {
+"tag": "CHK",
+"name": "Champasak",
+"color": [
+139,
+131,
+162
+],
+"flag": "res://assets/flags/CHK.png",
+"capital": 608,
+"government": "despotic_monarchy",
+"primary_culture": "lao",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"DAI": {
+"tag": "DAI",
+"name": "Dai Viet",
+"color": [
+136,
+117,
+90
+],
+"flag": "res://assets/flags/DAI.png",
+"capital": 613,
+"government": "despotic_monarchy",
+"primary_culture": "vietnamese",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"JAP": {
+"tag": "JAP",
+"name": "Japón",
+"color": [
+194,
+53,
+60
+],
+"flag": "res://assets/flags/JAP.png",
+"capital": 1020,
+"government": "feudal_monarchy",
+"primary_culture": "japanese",
+"religion": "shinto",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -5,
+"offensive_defensive": -1,
+"land_naval": 0,
+"quality_quantity": -4,
+"serfdom_freesubjects": -5
+}
+},
+"MIN": {
+"tag": "MIN",
+"name": "Minamoto",
+"color": [
+2,
+31,
+112
+],
+"flag": "res://assets/flags/MIN.png",
+"capital": 1829,
+"government": "feudal_monarchy",
+"primary_culture": "japanese",
+"religion": "shinto",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -5,
+"offensive_defensive": -1,
+"land_naval": 0,
+"quality_quantity": -4,
+"serfdom_freesubjects": -5
+}
+},
+"TAC": {
+"tag": "TAC",
+"name": "Tachibana",
+"color": [
+35,
+220,
+30
+],
+"flag": "res://assets/flags/TAC.png",
+"capital": 1014,
+"government": "feudal_monarchy",
+"primary_culture": "japanese",
+"religion": "shinto",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -5,
+"offensive_defensive": -1,
+"land_naval": 0,
+"quality_quantity": -4,
+"serfdom_freesubjects": -5
+}
+},
+"FUJ": {
+"tag": "FUJ",
+"name": "Fujiwara",
+"color": [
+153,
+21,
+202
+],
+"flag": "res://assets/flags/FUJ.png",
+"capital": 1841,
+"government": "feudal_monarchy",
+"primary_culture": "japanese",
+"religion": "shinto",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -5,
+"offensive_defensive": -1,
+"land_naval": 0,
+"quality_quantity": -4,
+"serfdom_freesubjects": -5
+}
+},
+"TAI": {
+"tag": "TAI",
+"name": "Taira",
+"color": [
+242,
+149,
+0
+],
+"flag": "res://assets/flags/TAI.png",
+"capital": 1835,
+"government": "feudal_monarchy",
+"primary_culture": "japanese",
+"religion": "shinto",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -5,
+"offensive_defensive": -1,
+"land_naval": 0,
+"quality_quantity": -4,
+"serfdom_freesubjects": -5
+}
+},
+"KHA": {
+"tag": "KHA",
+"name": "Janato Mongol",
+"color": [
+108,
+153,
+65
+],
+"flag": "res://assets/flags/KHA.png",
+"capital": 702,
+"government": "steppe_horde",
+"primary_culture": "mongol",
+"religion": "buddhism",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -2,
+"land_naval": -2,
+"quality_quantity": 2,
+"serfdom_freesubjects": -3
+}
+},
+"KHM": {
+"tag": "KHM",
+"name": "Tierra Jémer",
+"color": [
+127,
+180,
+60
+],
+"flag": "res://assets/flags/KHM.png",
+"capital": 604,
+"government": "despotic_monarchy",
+"primary_culture": "khmer",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -1,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"KOR": {
+"tag": "KOR",
+"name": "Corea",
+"color": [
+26,
+53,
+177
+],
+"flag": "res://assets/flags/KOR.png",
+"capital": 735,
+"government": "despotic_monarchy",
+"primary_culture": "korean",
+"religion": "confucianism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": -2,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -2,
+"offensive_defensive": 1,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"LNA": {
+"tag": "LNA",
+"name": "Lanna",
+"color": [
+74,
+92,
+128
+],
+"flag": "res://assets/flags/LNA.png",
+"capital": 589,
+"government": "despotic_monarchy",
+"primary_culture": "northern_thai",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"LUA": {
+"tag": "LUA",
+"name": "Luang Prabang",
+"color": [
+93,
+147,
+88
+],
+"flag": "res://assets/flags/LUA.png",
+"capital": 615,
+"government": "despotic_monarchy",
+"primary_culture": "lao",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"LXA": {
+"tag": "LXA",
+"name": "Lane Xang",
+"color": [
+210,
+46,
+28
+],
+"flag": "res://assets/flags/LXA.png",
+"capital": 615,
+"government": "despotic_monarchy",
+"primary_culture": "lao",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"MAJ": {
+"tag": "MAJ",
+"name": "Majapahit",
+"color": [
+201,
+28,
+54
+],
+"flag": "res://assets/flags/MAJ.png",
+"capital": 628,
+"government": "despotic_monarchy",
+"primary_culture": "sulawesi",
+"religion": "hinduism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 2,
+"quality_quantity": 2,
+"serfdom_freesubjects": -1
+}
+},
+"MCH": {
+"tag": "MCH",
+"name": "Manchuria",
+"color": [
+165,
+132,
+57
+],
+"flag": "res://assets/flags/MCH.png",
+"capital": 725,
+"government": "despotic_monarchy",
+"primary_culture": "manchu",
+"religion": "confucianism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -2,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -5
+}
+},
+"MKS": {
+"tag": "MKS",
+"name": "Macasar",
+"color": [
+117,
+179,
+128
+],
+"flag": "res://assets/flags/MKS.png",
+"capital": 641,
+"government": "despotic_monarchy",
+"primary_culture": "sulawesi",
+"religion": "sunni",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -2,
+"land_naval": 2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"MLC": {
+"tag": "MLC",
+"name": "Malaca",
+"color": [
+100,
+96,
+197
+],
+"flag": "res://assets/flags/MLC.png",
+"capital": 596,
+"government": "despotic_monarchy",
+"primary_culture": "malayan",
+"religion": "sunni",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 2,
+"offensive_defensive": -2,
+"land_naval": 3,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"MNG": {
+"tag": "MNG",
+"name": "Ming",
+"color": [
+179,
+128,
+104
+],
+"flag": "res://assets/flags/MNG.png",
+"capital": 1821,
+"government": "celestial_empire",
+"primary_culture": "chihan",
+"religion": "confucianism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"MTR": {
+"tag": "MTR",
+"name": "Mataram",
+"color": [
+227,
+162,
+94
+],
+"flag": "res://assets/flags/MTR.png",
+"capital": 626,
+"government": "despotic_monarchy",
+"primary_culture": "sulawesi",
+"religion": "hinduism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -2,
+"land_naval": 2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"OIR": {
+"tag": "OIR",
+"name": "Horda Oirat",
+"color": [
+204,
+184,
+177
+],
+"flag": "res://assets/flags/OIR.png",
+"capital": 720,
+"government": "steppe_horde",
+"primary_culture": "mongol",
+"religion": "buddhism",
+"technology_group": "nomad_group",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -3,
+"offensive_defensive": -2,
+"land_naval": -2,
+"quality_quantity": 2,
+"serfdom_freesubjects": -3
+}
+},
+"PAT": {
+"tag": "PAT",
+"name": "Patani",
+"color": [
+162,
+134,
+164
+],
+"flag": "res://assets/flags/PAT.png",
+"capital": 594,
+"government": "despotic_monarchy",
+"primary_culture": "malayan",
+"religion": "sunni",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": 2,
+"offensive_defensive": -2,
+"land_naval": 3,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"PEG": {
+"tag": "PEG",
+"name": "Pegu",
+"color": [
+109,
+168,
+127
+],
+"flag": "res://assets/flags/PEG.png",
+"capital": 586,
+"government": "despotic_monarchy",
+"primary_culture": "mon",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"QIN": {
+"tag": "QIN",
+"name": "Qin",
+"color": [
+140,
+169,
+183
+],
+"flag": "res://assets/flags/QIN.png",
+"capital": 695,
+"government": "despotic_monarchy",
+"primary_culture": "chihan",
+"religion": "confucianism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": -2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"RYU": {
+"tag": "RYU",
+"name": "Ryukyu",
+"color": [
+90,
+138,
+133
+],
+"flag": "res://assets/flags/RYU.png",
+"capital": 1015,
+"government": "despotic_monarchy",
+"primary_culture": "japanese",
+"religion": "animism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": 0,
+"offensive_defensive": -1,
+"land_naval": 2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -3
+}
+},
+"SST": {
+"tag": "SST",
+"name": "Tierra Shan",
+"color": [
+189,
+123,
+130
+],
+"flag": "res://assets/flags/SST.png",
+"capital": 583,
+"government": "despotic_monarchy",
+"primary_culture": "shan",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"SUK": {
+"tag": "SUK",
+"name": "Sukhothai",
+"color": [
+159,
+127,
+255
+],
+"flag": "res://assets/flags/SUK.png",
+"capital": 601,
+"government": "despotic_monarchy",
+"primary_culture": "northern_thai",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"SUL": {
+"tag": "SUL",
+"name": "Sulu",
+"color": [
+89,
+164,
+144
+],
+"flag": "res://assets/flags/SUL.png",
+"capital": 651,
+"government": "despotic_monarchy",
+"primary_culture": "filipino",
+"religion": "sunni",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 1,
+"offensive_defensive": -2,
+"land_naval": 2,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"TAU": {
+"tag": "TAU",
+"name": "Taungu",
+"color": [
+165,
+151,
+80
+],
+"flag": "res://assets/flags/TAU.png",
+"capital": 585,
+"government": "despotic_monarchy",
+"primary_culture": "burmese",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"TIB": {
+"tag": "TIB",
+"name": "Tíbet",
+"color": [
+177,
+207,
+205
+],
+"flag": "res://assets/flags/TIB.png",
+"capital": 677,
+"government": "noble_republic",
+"primary_culture": "tibetan",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": 0,
+"centralization_decentralization": 5,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": 0,
+"offensive_defensive": 3,
+"land_naval": -2,
+"quality_quantity": 2,
+"serfdom_freesubjects": 0
+}
+},
+"TOK": {
+"tag": "TOK",
+"name": "Tonkín",
+"color": [
+81,
+144,
+126
+],
+"flag": "res://assets/flags/TOK.png",
+"capital": 613,
+"government": "despotic_monarchy",
+"primary_culture": "vietnamese",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"VIE": {
+"tag": "VIE",
+"name": "Vientián",
+"color": [
+151,
+174,
+28
+],
+"flag": "res://assets/flags/VIE.png",
+"capital": 614,
+"government": "despotic_monarchy",
+"primary_culture": "lao",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"WUU": {
+"tag": "WUU",
+"name": "Wu",
+"color": [
+209,
+212,
+126
+],
+"flag": "res://assets/flags/WUU.png",
+"capital": 685,
+"government": "despotic_monarchy",
+"primary_culture": "cantonese",
+"religion": "confucianism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": -2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"XIA": {
+"tag": "XIA",
+"name": "Xia",
+"color": [
+140,
+183,
+154
+],
+"flag": "res://assets/flags/XIA.png",
+"capital": 679,
+"government": "despotic_monarchy",
+"primary_culture": "chihan",
+"religion": "confucianism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": -2,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -4
+}
+},
+"AHM": {
+"tag": "AHM",
+"name": "Bihar",
+"color": [
+100,
+94,
+125
+],
+"flag": "res://assets/flags/AHM.png",
+"capital": 559,
+"government": "despotic_monarchy",
+"primary_culture": "bihari",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"ASS": {
+"tag": "ASS",
+"name": "Assam",
+"color": [
+163,
+5,
+77
+],
+"flag": "res://assets/flags/ASS.png",
+"capital": 566,
+"government": "despotic_monarchy",
+"primary_culture": "assamese",
+"religion": "hinduism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"BAH": {
+"tag": "BAH",
+"name": "Decán",
+"color": [
+49,
+175,
+191
+],
+"flag": "res://assets/flags/BAH.png",
+"capital": 543,
+"government": "despotic_monarchy",
+"primary_culture": "telegu",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"BAL": {
+"tag": "BAL",
+"name": "Baluchistán",
+"color": [
+175,
+82,
+16
+],
+"flag": "res://assets/flags/BAL.png",
+"capital": 577,
+"government": "despotic_monarchy",
+"primary_culture": "baluchi",
+"religion": "sunni",
+"technology_group": "muslim",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"BAS": {
+"tag": "BAS",
+"name": "Ahmednagar",
+"color": [
+74,
+87,
+138
+],
+"flag": "res://assets/flags/BAS.png",
+"capital": 544,
+"government": "despotic_monarchy",
+"primary_culture": "marathi",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"BNG": {
+"tag": "BNG",
+"name": "Bengala",
+"color": [
+36,
+109,
+194
+],
+"flag": "res://assets/flags/BNG.png",
+"capital": 561,
+"government": "despotic_monarchy",
+"primary_culture": "bengali",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"BRR": {
+"tag": "BRR",
+"name": "Bërar",
+"color": [
+193,
+172,
+101
+],
+"flag": "res://assets/flags/BRR.png",
+"capital": 546,
+"government": "despotic_monarchy",
+"primary_culture": "marathi",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"BHO": {
+"tag": "BHO",
+"name": "Tierra Bhonsle",
+"color": [
+154,
+129,
+35
+],
+"flag": "res://assets/flags/BHO.png",
+"capital": 546,
+"government": "despotic_monarchy",
+"primary_culture": "marathi",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"BHU": {
+"tag": "BHU",
+"name": "Bután",
+"color": [
+93,
+180,
+76
+],
+"flag": "res://assets/flags/BHU.png",
+"capital": 565,
+"government": "theocratic_government",
+"primary_culture": "tibetan",
+"religion": "buddhism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 2,
+"serfdom_freesubjects": -2
+}
+},
+"BIJ": {
+"tag": "BIJ",
+"name": "Bijapur",
+"color": [
+40,
+121,
+66
+],
+"flag": "res://assets/flags/BIJ.png",
+"capital": 532,
+"government": "despotic_monarchy",
+"primary_culture": "kannada",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"BND": {
+"tag": "BND",
+"name": "Bundelkhand",
+"color": [
+23,
+114,
+143
+],
+"flag": "res://assets/flags/BND.png",
+"capital": 550,
+"government": "despotic_monarchy",
+"primary_culture": "avadhi",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"DLH": {
+"tag": "DLH",
+"name": "Delhi",
+"color": [
+157,
+200,
+42
+],
+"flag": "res://assets/flags/DLH.png",
+"capital": 522,
+"government": "despotic_monarchy",
+"primary_culture": "kanauji",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"GAK": {
+"tag": "GAK",
+"name": "Gakwar",
+"color": [
+245,
+139,
+127
+],
+"flag": "res://assets/flags/GAK.png",
+"capital": 517,
+"government": "despotic_monarchy",
+"primary_culture": "gujarati",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"GOC": {
+"tag": "GOC",
+"name": "Golcanda",
+"color": [
+183,
+176,
+94
+],
+"flag": "res://assets/flags/GOC.png",
+"capital": 543,
+"government": "despotic_monarchy",
+"primary_culture": "telegu",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"GDW": {
+"tag": "GDW",
+"name": "Gondwana",
+"color": [
+133,
+156,
+174
+],
+"flag": "res://assets/flags/GDW.png",
+"capital": 551,
+"government": "despotic_monarchy",
+"primary_culture": "avadhi",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"GUJ": {
+"tag": "GUJ",
+"name": "Gujarat",
+"color": [
+231,
+224,
+107
+],
+"flag": "res://assets/flags/GUJ.png",
+"capital": 516,
+"government": "despotic_monarchy",
+"primary_culture": "gujarati",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"HYD": {
+"tag": "HYD",
+"name": "Hyderabad",
+"color": [
+89,
+141,
+140
+],
+"flag": "res://assets/flags/HYD.png",
+"capital": 543,
+"government": "despotic_monarchy",
+"primary_culture": "telegu",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"KRK": {
+"tag": "KRK",
+"name": "Carnatic",
+"color": [
+132,
+70,
+102
+],
+"flag": "res://assets/flags/KRK.png",
+"capital": 537,
+"government": "despotic_monarchy",
+"primary_culture": "telegu",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"KSH": {
+"tag": "KSH",
+"name": "Cachemira",
+"color": [
+63,
+150,
+30
+],
+"flag": "res://assets/flags/KSH.png",
+"capital": 509,
+"government": "despotic_monarchy",
+"primary_culture": "kashmiri",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -4,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -3,
+"land_naval": -3,
+"quality_quantity": -5,
+"serfdom_freesubjects": -2
+}
+},
+"KHD": {
+"tag": "KHD",
+"name": "Kandesh",
+"color": [
+138,
+151,
+103
+],
+"flag": "res://assets/flags/KHD.png",
+"capital": 527,
+"government": "despotic_monarchy",
+"primary_culture": "marathi",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -3,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"KTH": {
+"tag": "KTH",
+"name": "Ceilán",
+"color": [
+60,
+123,
+65
+],
+"flag": "res://assets/flags/KTH.png",
+"capital": 573,
+"government": "despotic_monarchy",
+"primary_culture": "sinhala",
+"religion": "buddhism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"MAD": {
+"tag": "MAD",
+"name": "Madurai",
+"color": [
+190,
+180,
+93
+],
+"flag": "res://assets/flags/MAD.png",
+"capital": 536,
+"government": "despotic_monarchy",
+"primary_culture": "tamil",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"MAR": {
+"tag": "MAR",
+"name": "Maharasthra",
+"color": [
+67,
+124,
+181
+],
+"flag": "res://assets/flags/MAR.png",
+"capital": 546,
+"government": "despotic_monarchy",
+"primary_culture": "marathi",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"MLB": {
+"tag": "MLB",
+"name": "Manipur",
+"color": [
+149,
+191,
+117
+],
+"flag": "res://assets/flags/MLB.png",
+"capital": 569,
+"government": "despotic_monarchy",
+"primary_culture": "bengali",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"MLD": {
+"tag": "MLD",
+"name": "Maldivas",
+"color": [
+79,
+166,
+103
+],
+"flag": "res://assets/flags/MLD.png",
+"capital": 1248,
+"government": "despotic_monarchy",
+"primary_culture": "malayalam",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 2,
+"serfdom_freesubjects": -2
+}
+},
+"MLW": {
+"tag": "MLW",
+"name": "Malva",
+"color": [
+168,
+174,
+133
+],
+"flag": "res://assets/flags/MLW.png",
+"capital": 526,
+"government": "despotic_monarchy",
+"primary_culture": "kanauji",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"MUG": {
+"tag": "MUG",
+"name": "Mughal",
+"color": [
+154,
+133,
+153
+],
+"flag": "res://assets/flags/MUG.png",
+"capital": 458,
+"government": "despotic_monarchy",
+"primary_culture": "uzbehk",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"MYS": {
+"tag": "MYS",
+"name": "Misora",
+"color": [
+184,
+193,
+89
+],
+"flag": "res://assets/flags/MYS.png",
+"capital": 533,
+"government": "despotic_monarchy",
+"primary_culture": "kannada",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"NIZ": {
+"tag": "NIZ",
+"name": "Deva Bengala",
+"color": [
+17,
+16,
+203
+],
+"flag": "res://assets/flags/NIZ.png",
+"capital": 561,
+"government": "despotic_monarchy",
+"primary_culture": "bengali",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"NPL": {
+"tag": "NPL",
+"name": "Nepal",
+"color": [
+137,
+183,
+124
+],
+"flag": "res://assets/flags/NPL.png",
+"capital": 557,
+"government": "despotic_monarchy",
+"primary_culture": "nepali",
+"religion": "hinduism",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 2,
+"serfdom_freesubjects": -2
+}
+},
+"ORI": {
+"tag": "ORI",
+"name": "Orissa",
+"color": [
+210,
+106,
+47
+],
+"flag": "res://assets/flags/ORI.png",
+"capital": 553,
+"government": "despotic_monarchy",
+"primary_culture": "oriya",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"ODH": {
+"tag": "ODH",
+"name": "Oudh",
+"color": [
+122,
+179,
+97
+],
+"flag": "res://assets/flags/ODH.png",
+"capital": 523,
+"government": "despotic_monarchy",
+"primary_culture": "avadhi",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"PUN": {
+"tag": "PUN",
+"name": "Punjab",
+"color": [
+187,
+79,
+86
+],
+"flag": "res://assets/flags/PUN.png",
+"capital": 507,
+"government": "despotic_monarchy",
+"primary_culture": "panjabi",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -1,
+"land_naval": -1,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"RAJ": {
+"tag": "RAJ",
+"name": "Rajputna",
+"color": [
+119,
+151,
+122
+],
+"flag": "res://assets/flags/RAJ.png",
+"capital": 519,
+"government": "despotic_monarchy",
+"primary_culture": "rajput",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"SND": {
+"tag": "SND",
+"name": "Sind",
+"color": [
+135,
+104,
+85
+],
+"flag": "res://assets/flags/SND.png",
+"capital": 504,
+"government": "despotic_monarchy",
+"primary_culture": "sindhi",
+"religion": "sunni",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": -4,
+"offensive_defensive": -2,
+"land_naval": -1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"TRV": {
+"tag": "TRV",
+"name": "Travanacore",
+"color": [
+134,
+166,
+117
+],
+"flag": "res://assets/flags/TRV.png",
+"capital": 535,
+"government": "despotic_monarchy",
+"primary_culture": "malayalam",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"VIJ": {
+"tag": "VIJ",
+"name": "Vijayanagar",
+"color": [
+166,
+189,
+199
+],
+"flag": "res://assets/flags/VIJ.png",
+"capital": 540,
+"government": "despotic_monarchy",
+"primary_culture": "kannada",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": 0,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+},
+"BAR": {
+"tag": "BAR",
+"name": "Bar",
+"color": [
+168,
+40,
+110
+],
+"flag": "res://assets/flags/BAR.png",
+"capital": 187,
+"government": "feudal_monarchy",
+"primary_culture": "burgundian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": -1,
+"centralization_decentralization": -4,
+"innovative_narrowminded": -1,
+"mercantilism_freetrade": 3,
+"offensive_defensive": 0,
+"land_naval": -1,
+"quality_quantity": 0,
+"serfdom_freesubjects": 2
+}
+},
+"HSA": {
+"tag": "HSA",
+"name": "La Hansa",
+"color": [
+156,
+179,
+189
+],
+"flag": "res://assets/flags/HSA.png",
+"capital": 45,
+"government": "merchant_republic",
+"primary_culture": "hannoverian",
+"religion": "catholic",
+"technology_group": "western",
+"policies": {
+"aristocracy_plutocracy": 3,
+"centralization_decentralization": 1,
+"innovative_narrowminded": -2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 3,
+"land_naval": 2,
+"quality_quantity": -2,
+"serfdom_freesubjects": 3
+}
+},
+"SMO": {
+"tag": "SMO",
+"name": "Smolensk",
+"color": [
+106,
+160,
+43
+],
+"flag": "res://assets/flags/SMO.png",
+"capital": 293,
+"government": "feudal_monarchy",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 2,
+"offensive_defensive": 3,
+"land_naval": -3,
+"quality_quantity": 0,
+"serfdom_freesubjects": -3
+}
+},
+"MUR": {
+"tag": "MUR",
+"name": "Murom",
+"color": [
+35,
+110,
+195
+],
+"flag": "res://assets/flags/MUR.png",
+"capital": 1754,
+"government": "despotic_monarchy",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"NZH": {
+"tag": "NZH",
+"name": "Nizhny Novgorod",
+"color": [
+176,
+72,
+77
+],
+"flag": "res://assets/flags/NZH.png",
+"capital": 306,
+"government": "despotic_monarchy",
+"primary_culture": "russian",
+"religion": "orthodox",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -5,
+"centralization_decentralization": 2,
+"innovative_narrowminded": 3,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 0,
+"land_naval": -3,
+"quality_quantity": 2,
+"serfdom_freesubjects": -5
+}
+},
+"KOJ": {
+"tag": "KOJ",
+"name": "Jerusalén",
+"color": [
+78,
+75,
+39
+],
+"flag": "res://assets/flags/KOJ.png",
+"capital": 379,
+"government": "feudal_monarchy",
+"primary_culture": "cosmopolitan_french",
+"religion": "catholic",
+"technology_group": "eastern",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 4,
+"innovative_narrowminded": 1,
+"mercantilism_freetrade": -3,
+"offensive_defensive": 1,
+"land_naval": 1,
+"quality_quantity": -1,
+"serfdom_freesubjects": -2
+}
+},
+"MSA": {
+"tag": "MSA",
+"name": "Malaya",
+"color": [
+165,
+80,
+10
+],
+"flag": "res://assets/flags/MSA.png",
+"capital": 596,
+"government": "despotic_monarchy",
+"primary_culture": "malayan",
+"religion": "sunni",
+"technology_group": "chinese",
+"policies": {
+"aristocracy_plutocracy": -3,
+"centralization_decentralization": 0,
+"innovative_narrowminded": 0,
+"mercantilism_freetrade": 2,
+"offensive_defensive": -2,
+"land_naval": 3,
+"quality_quantity": -1,
+"serfdom_freesubjects": -1
+}
+},
+"HIN": {
+"tag": "HIN",
+"name": "Indostán",
+"color": [
+80,
+165,
+10
+],
+"flag": "res://assets/flags/HIN.png",
+"capital": 540,
+"government": "despotic_monarchy",
+"primary_culture": "kannada",
+"religion": "hinduism",
+"technology_group": "indian",
+"policies": {
+"aristocracy_plutocracy": -2,
+"centralization_decentralization": 3,
+"innovative_narrowminded": 2,
+"mercantilism_freetrade": -4,
+"offensive_defensive": 0,
+"land_naval": -2,
+"quality_quantity": 3,
+"serfdom_freesubjects": -2
+}
+}
+}

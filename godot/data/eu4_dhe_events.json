@@ -1,0 +1,1637 @@
+{
+  "historical_flags_by_year": [
+    [14480316, "global", "", "maine_resolved"],
+    [14530529, "global", "", "byzantium_fallen"],
+    [14530529, "country", "TUR", "janissaries_founded"],
+    [14691019, "country", "CAS", "iberian_wedding"],
+    [14691019, "country", "SPA", "iberian_wedding"],
+    [14770105, "global", "", "burgundian_inheritance_done"],
+    [14850822, "country", "ENG", "war_of_roses_resolved"],
+    [14850822, "country", "GBR", "war_of_roses_resolved"],
+    [14920102, "country", "CAS", "reconquista_complete"],
+    [14920102, "country", "SPA", "reconquista_complete"],
+    [14921012, "country", "CAS", "columbus_sponsored"],
+    [14921012, "country", "SPA", "columbus_sponsored"],
+    [14921012, "global", "", "columbus_expedition_launched"],
+    [14921012, "global", "", "new_world_discovered"],
+    [14940607, "global", "", "tordesillas_signed"],
+    [14940902, "country", "FRA", "italian_wars_claimed"],
+    [14940902, "country", "HAB", "italian_wars_claimed"],
+    [14940902, "country", "SPA", "italian_wars_claimed"],
+    [14940902, "country", "VEN", "italian_wars_claimed"],
+    [15171031, "global", "", "reformation_started"],
+    [15230101, "country", "MOS", "third_rome_claimed"],
+    [15230101, "country", "RUS", "third_rome_claimed"],
+    [15341103, "country", "ENG", "anglican_question_settled"],
+    [15341103, "country", "GBR", "anglican_question_settled"],
+    [15360101, "global", "", "calvinism_started"],
+    [15451213, "global", "", "counter_reformation"],
+    [15550101, "global", "", "religious_leagues_formed"],
+    [15550101, "global", "", "dutch_revolt_fired"],
+    [15641018, "country", "CAS", "treasure_fleet_established"],
+    [15641018, "country", "SPA", "treasure_fleet_established"],
+    [15690701, "country", "POL", "union_of_lublin"],
+    [16001231, "country", "ENG", "east_india_company_founded"],
+    [16001231, "country", "GBR", "east_india_company_founded"],
+    [16020320, "country", "NED", "east_india_company_founded"],
+    [16280827, "country", "POR", "east_india_company_founded"],
+    [16481024, "global", "", "peace_of_westphalia"],
+    [16520309, "country", "POL", "liberum_veto_resolved"],
+    [16610309, "country", "FRA", "absolutism_established"],
+    [16640827, "country", "FRA", "east_india_company_founded"],
+    [17150101, "global", "", "enlightenment_started"],
+    [17850310, "country", "SPA", "east_india_company_founded"],
+    [17890714, "country", "FRA", "revolutionary_fervor_seen"],
+    [17890714, "country", "RFR", "revolutionary_fervor_seen"]
+  ],
+  "events": [
+    {
+      "id": 90001,
+      "key": "dhe_reconquista_end",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1444,
+      "max_year": 1525,
+      "tags": ["CAS", "SPA"],
+      "mtth_days": 900,
+      "title": "Fin de la Reconquista",
+      "desc": "Las llaves de la Alhambra han pasado a manos de la Corona. Las capitulaciones amparan las casas, las leyes y el culto de los granadinos. Mientras los mercaderes piden que se abran los caminos de la seda, el arzobispo solicita fondos para predicar en árabe.",
+      "trigger": [
+        {"op": "owns", "val": 223},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "reconquista_complete"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "war", "val": "no"}
+          ],
+          "factor": 0.4
+        },
+        {
+          "conditions": [
+            {"op": "year", "val": 1492}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Cumplamos las capitulaciones y abramos las alcaicerías.",
+          "ai_chance": 80,
+          "effects": [
+            {"op": "prestige", "val": 15},
+            {"op": "treasury", "val": 50},
+            {"op": "stability", "val": 1},
+            {"op": "set_country_flag", "val": "reconquista_complete"}
+          ]
+        },
+        {
+          "name": "Formemos predicadores que hablen la lengua de Granada.",
+          "ai_chance": 20,
+          "effects": [
+            {"op": "prestige", "val": 10},
+            {"op": "treasury", "val": -25},
+            {"op": "missionaries", "val": 2},
+            {"op": "set_country_flag", "val": "reconquista_complete"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90002,
+      "key": "dhe_iberian_wedding",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1450,
+      "max_year": 1530,
+      "tags": ["CAS"],
+      "mtth_days": 1800,
+      "title": "La Boda Ibérica",
+      "desc": "En Valladolid se negocian las capitulaciones de un enlace entre las casas de Castilla y Aragón. Sus juristas discuten quién podrá nombrar oficiales y convocar las Cortes. De una cláusula depende que las dos coronas compartan soberano o conserven líneas sucesorias separadas.",
+      "trigger": [
+        {"op": "exists", "val": "ARA"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "war_with", "val": "ARA"},
+            {"op": "senior_union_with", "val": "ARA"},
+            {"op": "junior_union_with", "val": "ARA"}
+          ]
+        },
+        {"op": "is_lesser_in_union", "val": "no"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "iberian_wedding"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "relation", "val": 50, "who": "ARA"}
+          ],
+          "factor": 0.5
+        },
+        {
+          "conditions": [
+            {"op": "marriage_with", "val": "ARA"}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Un soberano para ambas coronas, con sus propios fueros.",
+          "ai_chance": 85,
+          "effects": [
+            {"op": "create_union", "val": "ARA", "who": "ARA"},
+            {"op": "relation", "val": 75, "who": "ARA"},
+            {"op": "set_country_flag", "val": "iberian_wedding"}
+          ]
+        },
+        {
+          "name": "Limitemos el pacto al matrimonio y la defensa mutua.",
+          "ai_chance": 15,
+          "effects": [
+            {"op": "create_marriage", "val": "ARA", "who": "ARA"},
+            {"op": "create_alliance", "val": "ARA", "who": "ARA"},
+            {"op": "set_country_flag", "val": "iberian_wedding"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90003,
+      "key": "dhe_columbus",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1488,
+      "max_year": 1515,
+      "tags": ["CAS", "SPA", "POR"],
+      "mtth_days": 950,
+      "title": "Patrocinio de Cristóbal Colón",
+      "desc": "Cristóbal Colón ha extendido una carta del océano ante el consejo. Sostiene que, navegando hacia poniente, podrá llegar a las islas de Asia. Los cosmógrafos juzgan demasiado corta la distancia que ha calculado. Faltan cincuenta ducados para aparejar las naves.",
+      "trigger": [
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "columbus_sponsored"},
+            {"op": "has_global_flag", "val": "columbus_expedition_launched"},
+            {"op": "has_global_flag", "val": "new_world_discovered"}
+          ]
+        },
+        {"op": "treasury", "val": 50}
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "idea", "val": "quest_for_the_new_world"}
+          ],
+          "factor": 0.45
+        },
+        {
+          "conditions": [
+            {"op": "year", "val": 1492}
+          ],
+          "factor": 0.55
+        }
+      ],
+      "options": [
+        {
+          "name": "Adelantemos los cincuenta ducados para la expedición.",
+          "ai_chance": 85,
+          "effects": [
+            {"op": "treasury", "val": -50},
+            {"op": "set_country_flag", "val": "columbus_sponsored"},
+            {"op": "set_global_flag", "val": "columbus_expedition_launched"},
+            {"op": "trigger_event", "val": "dhe_new_world_discovery", "days": 180}
+          ]
+        },
+        {
+          "name": "Que busque el favor de otra corte.",
+          "ai_chance": 15,
+          "effects": [
+            {"op": "prestige", "val": -5}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90004,
+      "key": "dhe_new_world_discovery",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": true,
+      "min_year": 1488,
+      "max_year": 1516,
+      "tags": ["CAS", "SPA", "POR"],
+      "mtth_days": 1,
+      "title": "El Descubrimiento del Nuevo Mundo",
+      "desc": "Ha llegado el diario de la travesía. Sus páginas describen los bajíos de Guanahaní, las canoas que se acercaron a las naves y las palabras que los marineros aprendieron de los taínos. Los pilotos ya discuten cómo aprovechar los vientos de regreso.",
+      "trigger": [
+        {"op": "has_country_flag", "val": "columbus_sponsored"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "new_world_discovered"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [],
+      "options": [
+        {
+          "name": "Entreguemos las cartas de navegación a nuestros pilotos.",
+          "ai_chance": 100,
+          "effects": [
+            {"op": "discover_new_world", "val": true},
+            {"op": "colonists", "val": 2},
+            {"op": "navy_tradition", "val": 0.15},
+            {"op": "prestige", "val": 15},
+            {"op": "set_global_flag", "val": "new_world_discovered"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90005,
+      "key": "dhe_treaty_of_tordesillas",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1493,
+      "max_year": 1580,
+      "tags": ["CAS", "SPA", "POR"],
+      "mtth_days": 750,
+      "title": "El Tratado de Tordesillas",
+      "desc": "Los enviados de Castilla y Portugal proponen trazar una raya a trescientas setenta leguas al oeste de las islas de Cabo Verde. Roma espera que el acuerdo evite una guerra en el océano. Los pilotos advierten que dos cartas rara vez sitúan la raya en el mismo lugar.",
+      "trigger": [
+        {"op": "has_global_flag", "val": "new_world_discovered"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "tordesillas_signed"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "relation", "val": 50, "who": "PAP"}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Suscribamos el tratado y pidamos la confirmación pontificia.",
+          "ai_chance": 85,
+          "effects": [
+            {"op": "relation", "val": 35, "who": "PAP"},
+            {"op": "relation", "val": 40, "who": "POR"},
+            {"op": "relation", "val": 40, "who": "CAS"},
+            {"op": "relation", "val": 40, "who": "SPA"},
+            {"op": "colonists", "val": 2},
+            {"op": "set_global_flag", "val": "tordesillas_signed"}
+          ]
+        },
+        {
+          "name": "Defendamos la libertad de navegar en ambos hemisferios.",
+          "ai_chance": 15,
+          "effects": [
+            {"op": "relation", "val": -30, "who": "PAP"},
+            {"op": "relation", "val": -25, "who": "POR"},
+            {"op": "relation", "val": -25, "who": "CAS"},
+            {"op": "relation", "val": -25, "who": "SPA"},
+            {"op": "colonists", "val": 1},
+            {"op": "navy_tradition", "val": 0.1},
+            {"op": "set_global_flag", "val": "tordesillas_signed"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90006,
+      "key": "dhe_treasure_fleet",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1520,
+      "max_year": 1750,
+      "tags": ["SPA", "CAS"],
+      "mtth_days": 2400,
+      "title": "La Flota de Indias",
+      "desc": "Los cargadores de Sevilla ofrecen pagar una avería sobre cada fardo para sufragar la escolta de las naos. La Casa de la Contratación podría fijar dos salidas al año. Los mercaderes que ya tienen la plata comprometida prefieren que cada capitán zarpe en cuanto llene la bodega.",
+      "trigger": [
+        {
+          "op": "OR",
+          "children": [
+            {"op": "has_colonies", "val": "yes"},
+            {"op": "has_global_flag", "val": "new_world_discovered"}
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "treasure_fleet_established"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "num_of_ports", "val": 4}
+          ],
+          "factor": 0.6
+        }
+      ],
+      "options": [
+        {
+          "name": "Organicemos convoyes y reservemos fondos para los astilleros.",
+          "ai_chance": 75,
+          "effects": [
+            {"op": "years_of_income", "val": 1},
+            {"op": "naval_tech", "val": 250},
+            {"op": "trade_tech", "val": 150},
+            {"op": "inflation", "val": 0.5},
+            {"op": "set_country_flag", "val": "treasure_fleet_established"}
+          ]
+        },
+        {
+          "name": "Demos licencias de navegación a los cargadores particulares.",
+          "ai_chance": 25,
+          "effects": [
+            {"op": "years_of_income", "val": 2},
+            {"op": "trade_tech", "val": 100},
+            {"op": "inflation", "val": 2},
+            {"op": "set_country_flag", "val": "treasure_fleet_established"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90007,
+      "key": "dhe_surrender_of_maine",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1444,
+      "max_year": 1480,
+      "tags": ["ENG", "FRA"],
+      "mtth_days": 480,
+      "title": "La Rendición de Maine",
+      "desc": "Una cláusula de la tregua de Tours compromete a los ingleses a entregar Le Mans. Los capitanes de la plaza exigen sus pagas antes de evacuarla y los emisarios franceses se niegan a conceder otra prórroga. El plazo vence al alba.",
+      "trigger": [
+        {"op": "exists", "val": "ENG"},
+        {"op": "exists", "val": "FRA"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "war_with", "val": "ENG"},
+            {"op": "war_with", "val": "FRA"}
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "maine_resolved"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "year", "val": 1448}
+          ],
+          "factor": 0.4
+        }
+      ],
+      "options": [
+        {
+          "name": "Reconozcamos la cesión pactada en Tours.",
+          "ai_chance": 65,
+          "effects": [
+            {"op": "relation", "val": 45, "who": "ENG"},
+            {"op": "relation", "val": 45, "who": "FRA"},
+            {"op": "stability", "val": 1},
+            {"op": "prestige", "val": -5, "who": "ENG"},
+            {"op": "prestige", "val": 5, "who": "FRA"},
+            {"op": "set_global_flag", "val": "maine_resolved"}
+          ]
+        },
+        {
+          "name": "Hagamos valer por las armas nuestros derechos sobre Maine.",
+          "ai_chance": 35,
+          "effects": [
+            {"op": "casus_belli", "val": "FRA", "who": "FRA", "days": 1825, "reason": "Reclamación de Maine"},
+            {"op": "casus_belli", "val": "ENG", "who": "ENG", "days": 1825, "reason": "Reclamación de Maine"},
+            {"op": "war", "val": "FRA", "who": "FRA"},
+            {"op": "war", "val": "ENG", "who": "ENG"},
+            {"op": "prestige", "val": 8},
+            {"op": "set_global_flag", "val": "maine_resolved"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90008,
+      "key": "dhe_burgundian_inheritance",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1450,
+      "max_year": 1510,
+      "tags": ["FRA", "HAB", "CAS"],
+      "mtth_days": 2600,
+      "title": "La Herencia de Borgoña",
+      "desc": "La muerte de Carlos el Temerario ante Nancy ha dejado a María de Borgoña al frente de dominios sujetos a leyes distintas. Las ciudades flamencas ofrecerán crédito a quien confirme sus privilegios. En Dijon, los juristas de Francia invocan la reversión del ducado.",
+      "trigger": [
+        {
+          "op": "OR",
+          "children": [
+            {"op": "exists", "val": "BUR"},
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "year", "val": 1500}
+              ]
+            }
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "burgundian_inheritance_done"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "marriage_with", "val": "BUR"}
+          ],
+          "factor": 0.3
+        },
+        {
+          "conditions": [
+            {"op": "year", "val": 1477}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Aseguremos la sucesión de María mediante una unión dinástica.",
+          "ai_chance": 60,
+          "effects": [
+            {"op": "create_union", "val": "BUR", "who": "BUR"},
+            {"op": "relation", "val": 50, "who": "BUR"},
+            {"op": "prestige", "val": 15},
+            {"op": "set_global_flag", "val": "burgundian_inheritance_done"}
+          ]
+        },
+        {
+          "name": "Reclamemos la herencia por derecho de reversión.",
+          "ai_chance": 25,
+          "effects": [
+            {"op": "inherit", "val": "BUR", "who": "BUR"},
+            {"op": "badboy", "val": 4},
+            {"op": "prestige", "val": 10},
+            {"op": "set_global_flag", "val": "burgundian_inheritance_done"}
+          ]
+        },
+        {
+          "name": "Reconozcamos los privilegios de los Estados Generales.",
+          "ai_chance": 15,
+          "effects": [
+            {"op": "relation", "val": 75, "who": "BUR"},
+            {"op": "diplomats", "val": 2},
+            {"op": "prestige", "val": 5},
+            {"op": "set_global_flag", "val": "burgundian_inheritance_done"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90009,
+      "key": "dhe_italian_wars",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1494,
+      "max_year": 1559,
+      "tags": ["FRA", "HAB", "SPA", "VEN"],
+      "mtth_days": 1350,
+      "title": "Las Guerras de Italia",
+      "desc": "Una genealogía llegada de la corte de Anjou vuelve a poner en disputa la corona de Nápoles. En Lombardía, los rivales de los Sforza ofrecen alojamiento y víveres a un ejército que cruce los Alpes. Solo podemos sostener una de las dos empresas.",
+      "trigger": [
+        {
+          "op": "OR",
+          "children": [
+            {"op": "exists", "val": "NAP"},
+            {"op": "exists", "val": "MLO"}
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "italian_wars_claimed"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "war", "val": "yes"}
+          ],
+          "factor": 0.65
+        }
+      ],
+      "options": [
+        {
+          "name": "Sostengamos los derechos de nuestra casa en Nápoles.",
+          "ai_chance": 55,
+          "effects": [
+            {"op": "casus_belli", "val": "NAP", "who": "NAP", "days": 1825, "reason": "Derechos sucesorios sobre Nápoles"},
+            {"op": "army_tradition", "val": 0.12},
+            {"op": "prestige", "val": 5},
+            {"op": "set_country_flag", "val": "italian_wars_claimed"}
+          ]
+        },
+        {
+          "name": "Reivindiquemos el ducado de Milán.",
+          "ai_chance": 45,
+          "effects": [
+            {"op": "casus_belli", "val": "MLO", "who": "MLO", "days": 1825, "reason": "Reclamación del ducado de Milán"},
+            {"op": "army_tradition", "val": 0.08},
+            {"op": "land_tech", "val": 150},
+            {"op": "set_country_flag", "val": "italian_wars_claimed"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90010,
+      "key": "dhe_war_of_the_roses",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1450,
+      "max_year": 1490,
+      "tags": ["ENG"],
+      "mtth_days": 1600,
+      "title": "La Guerra de las Dos Rosas",
+      "desc": "Los partidarios de Lancaster y York exhiben árboles genealógicos que remontan sus derechos a Eduardo III. Por los condados cabalgan hombres con libreas de una u otra casa. El Parlamento ha pedido que se determine la sucesión antes de que esas mesnadas lleguen a Londres.",
+      "trigger": [
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "war_of_roses_resolved"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "legitimacy", "val": 65}
+              ]
+            }
+          ],
+          "factor": 0.4
+        },
+        {
+          "conditions": [
+            {"op": "regency", "val": "yes"}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Reunamos a las dos casas mediante un enlace.",
+          "ai_chance": 70,
+          "effects": [
+            {"op": "legitimacy", "val": 20},
+            {"op": "stability", "val": 1},
+            {"op": "years_of_income", "val": -0.5},
+            {"op": "set_country_flag", "val": "war_of_roses_resolved"}
+          ]
+        },
+        {
+          "name": "Proclamemos al pretendiente de York y depuremos la corte.",
+          "ai_chance": 30,
+          "effects": [
+            {"op": "legitimacy", "val": 30},
+            {"op": "stability", "val": -1},
+            {"op": "spawn_rebels", "val": 4},
+            {"op": "army_tradition", "val": 0.1},
+            {"op": "set_country_flag", "val": "war_of_roses_resolved"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90011,
+      "key": "dhe_anglican_reformation",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1529,
+      "max_year": 1650,
+      "tags": ["ENG", "GBR"],
+      "mtth_days": 1500,
+      "title": "El Acta de Supremacía y la Reforma Anglicana",
+      "desc": "La apelación de una causa matrimonial a Roma ha abierto una disputa sobre la autoridad de los tribunales eclesiásticos. El Parlamento ofrece reconocer a la Corona como cabeza de la Iglesia de Inglaterra. Sus procuradores ya han inventariado las rentas de los monasterios.",
+      "trigger": [
+        {"op": "has_global_flag", "val": "reformation_started"},
+        {"op": "religion", "val": "catholic"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "anglican_question_settled"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "relation", "val": 0, "who": "PAP"}
+              ]
+            }
+          ],
+          "factor": 0.6
+        }
+      ],
+      "options": [
+        {
+          "name": "Promulguemos el Acta de Supremacía.",
+          "ai_chance": 75,
+          "effects": [
+            {"op": "change_religion", "val": "protestant"},
+            {"op": "stability", "val": -1},
+            {"op": "prestige", "val": 10},
+            {"op": "treasury", "val": 150},
+            {"op": "relation", "val": -100, "who": "PAP"},
+            {"op": "set_country_flag", "val": "anglican_question_settled"}
+          ]
+        },
+        {
+          "name": "Conservemos la jurisdicción de Roma.",
+          "ai_chance": 25,
+          "effects": [
+            {"op": "stability", "val": 1},
+            {"op": "prestige", "val": 5},
+            {"op": "relation", "val": 50, "who": "PAP"},
+            {"op": "missionaries", "val": 1},
+            {"op": "set_country_flag", "val": "anglican_question_settled"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90012,
+      "key": "dhe_protestant_reformation",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1517,
+      "max_year": 1600,
+      "tags": ["SAX", "BRA", "HES", "PAL", "WUR", "BOH", "BAV", "HAB", "FRA", "ENG", "SWE", "DAN", "SWI"],
+      "mtth_days": 1250,
+      "title": "Las 95 Tesis y la Reforma Protestante",
+      "desc": "Desde Wittenberg circulan noventa y cinco tesis de Martín Lutero sobre las indulgencias. Un impresor ha vendido la tirada entera antes de que el obispo haya recibido su ejemplar. Las ciudades nos piden que resolvamos si sus púlpitos podrán acoger a los predicadores de la Reforma.",
+      "trigger": [
+        {"op": "religion", "val": "catholic"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "reformation_started"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "tag", "val": "SAX"}
+          ],
+          "factor": 0.18
+        },
+        {
+          "conditions": [
+            {"op": "idea", "val": "scientific_revolution"}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Amparemos a los predicadores y abramos las iglesias a la Reforma.",
+          "ai_chance": 65,
+          "effects": [
+            {"op": "change_religion", "val": "protestant"},
+            {"op": "reform_desire", "val": 0.1},
+            {"op": "missionaries", "val": 2},
+            {"op": "stability", "val": -1},
+            {"op": "set_global_flag", "val": "reformation_started"}
+          ]
+        },
+        {
+          "name": "Enviemos teólogos a debatir las tesis y corrijamos los abusos.",
+          "ai_chance": 35,
+          "effects": [
+            {"op": "reform_desire", "val": -0.05},
+            {"op": "missionaries", "val": 1},
+            {"op": "relation", "val": 30, "who": "PAP"},
+            {"op": "government_tech", "val": 100},
+            {"op": "set_global_flag", "val": "reformation_started"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90013,
+      "key": "dhe_calvinist_reformation",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1536,
+      "max_year": 1650,
+      "tags": ["SWI", "FRA", "NED", "SCO", "ENG", "PAL", "HES", "BOH", "HUN"],
+      "mtth_days": 1750,
+      "title": "La Reforma Calvinista",
+      "desc": "Un librero de Basilea nos envía la Institución de la religión cristiana de Juan Calvino. Las congregaciones que han leído la obra desean elegir ancianos para velar por la disciplina de los fieles y administrar la limosna. Los magistrados temen perder su autoridad sobre los hospitales.",
+      "trigger": [
+        {"op": "has_global_flag", "val": "reformation_started"},
+        {
+          "op": "OR",
+          "children": [
+            {"op": "religion", "val": "catholic"},
+            {"op": "religion", "val": "protestant"}
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "calvinism_started"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "tag", "val": "SWI"}
+          ],
+          "factor": 0.2
+        }
+      ],
+      "options": [
+        {
+          "name": "Confiemos a los consistorios el gobierno de las congregaciones.",
+          "ai_chance": 60,
+          "effects": [
+            {"op": "change_religion", "val": "reformed"},
+            {"op": "missionaries", "val": 2},
+            {"op": "stability", "val": -1},
+            {"op": "set_global_flag", "val": "calvinism_started"}
+          ]
+        },
+        {
+          "name": "Dejemos los hospitales en manos de los concejos.",
+          "ai_chance": 40,
+          "effects": [
+            {"op": "stability", "val": 1},
+            {"op": "years_of_income", "val": -0.25},
+            {"op": "government_tech", "val": 100},
+            {"op": "set_global_flag", "val": "calvinism_started"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90014,
+      "key": "dhe_counter_reformation",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1545,
+      "max_year": 1650,
+      "tags": [],
+      "mtth_days": 3500,
+      "title": "La Contrarreforma y el Concilio de Trento",
+      "desc": "Los obispos reunidos en Trento reclaman que los párrocos residan entre sus feligreses y sepan explicar la doctrina en la lengua del lugar. Para fundar seminarios habrá que emplear una parte de las rentas de los cabildos. Los canónigos ya han presentado sus objeciones.",
+      "trigger": [
+        {"op": "religion", "val": "catholic"},
+        {"op": "has_global_flag", "val": "reformation_started"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "counter_reformation"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "tag", "val": "PAP"}
+          ],
+          "factor": 0.08
+        },
+        {
+          "conditions": [
+            {"op": "idea", "val": "divine_supremacy"}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Destinemos una parte de los diezmos a los seminarios.",
+          "ai_chance": 80,
+          "effects": [
+            {"op": "missionaries", "val": 3},
+            {"op": "stability", "val": 1},
+            {"op": "years_of_income", "val": -0.3},
+            {"op": "set_global_flag", "val": "counter_reformation"}
+          ]
+        },
+        {
+          "name": "Encarguemos la instrucción a las órdenes que ya predican.",
+          "ai_chance": 20,
+          "effects": [
+            {"op": "missionaries", "val": 1},
+            {"op": "stability", "val": 1},
+            {"op": "relation", "val": -15, "who": "PAP"},
+            {"op": "set_global_flag", "val": "counter_reformation"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90015,
+      "key": "dhe_religious_leagues",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1550,
+      "max_year": 1620,
+      "tags": ["HAB", "BOH", "BRA", "SAX", "PAL", "BAV", "HES", "WUR"],
+      "mtth_days": 3600,
+      "title": "Las Ligas Religiosas del Sacro Imperio",
+      "desc": "La Dieta se ha dividido sobre los bienes de los obispados secularizados. Los príncipes de cada confesión intercambian cartas de socorro mutuo y solicitan contribuciones para una caja común. A los electores indecisos se les ofrece una última oportunidad de mediar.",
+      "trigger": [
+        {"op": "has_global_flag", "val": "reformation_started"},
+        {"op": "religion_group", "val": "christian"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "religious_leagues_formed"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "is_emperor", "val": "yes"}
+          ],
+          "factor": 0.4
+        },
+        {
+          "conditions": [
+            {"op": "year", "val": 1608}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Comprometamos un contingente en defensa de nuestra confesión.",
+          "ai_chance": 70,
+          "effects": [
+            {"op": "years_of_income", "val": -0.4},
+            {"op": "army_tradition", "val": 0.15},
+            {"op": "prestige", "val": 10},
+            {"op": "set_global_flag", "val": "religious_leagues_formed"}
+          ]
+        },
+        {
+          "name": "Ofrezcamos nuestra sede para las negociaciones.",
+          "ai_chance": 30,
+          "effects": [
+            {"op": "diplomats", "val": 2},
+            {"op": "badboy", "val": -2},
+            {"op": "government_tech", "val": 100},
+            {"op": "set_global_flag", "val": "religious_leagues_formed"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90016,
+      "key": "dhe_peace_of_westphalia",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1620,
+      "max_year": 1700,
+      "tags": ["HAB", "BOH", "BRA", "SAX", "PAL", "BAV", "HES", "WUR", "FRA", "SWE"],
+      "mtth_days": 5000,
+      "title": "La Paz de Westfalia",
+      "desc": "Los correos que viajan entre Münster y Osnabrück traen por fin dos tratados compatibles. Los negociadores han acordado una fecha de referencia para restituir los bienes eclesiásticos y han reconocido a los reformados. Falta decidir quién costeará la retirada de las tropas.",
+      "trigger": [
+        {"op": "has_global_flag", "val": "religious_leagues_formed"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "peace_of_westphalia"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "year", "val": 1648}
+          ],
+          "factor": 0.4
+        },
+        {
+          "conditions": [
+            {"op": "war_exhaustion", "val": 6}
+          ],
+          "factor": 0.45
+        }
+      ],
+      "options": [
+        {
+          "name": "Paguemos la desmovilización y ratifiquemos la paz.",
+          "ai_chance": 85,
+          "effects": [
+            {"op": "years_of_income", "val": -0.5},
+            {"op": "stability", "val": 2},
+            {"op": "prestige", "val": 15},
+            {"op": "war_exhaustion", "val": -5},
+            {"op": "set_global_flag", "val": "peace_of_westphalia"}
+          ]
+        },
+        {
+          "name": "Exijamos garantías a los demás firmantes.",
+          "ai_chance": 15,
+          "effects": [
+            {"op": "stability", "val": 1},
+            {"op": "prestige", "val": 10},
+            {"op": "diplomats", "val": 2},
+            {"op": "war_exhaustion", "val": -2},
+            {"op": "set_global_flag", "val": "peace_of_westphalia"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90017,
+      "key": "dhe_janissary_corps",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1444,
+      "max_year": 1600,
+      "tags": ["TUR"],
+      "mtth_days": 1100,
+      "title": "El Cuerpo de Jenízaros",
+      "desc": "Los registros del palacio distinguen a los jenízaros que cobran del tesoro de las tropas que sirven a cambio de rentas rurales. Los oficiales solicitan ampliar los cuarteles y regular la paga de los jóvenes separados de sus familias por el sistema de leva del sultán.",
+      "trigger": [
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "janissaries_founded"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "war", "val": "yes"}
+          ],
+          "factor": 0.6
+        }
+      ],
+      "options": [
+        {
+          "name": "Ampliemos el cuerpo y aseguremos la paga trimestral.",
+          "ai_chance": 80,
+          "effects": [
+            {"op": "treasury", "val": -75},
+            {"op": "army_tradition", "val": 0.2},
+            {"op": "land_tech", "val": 200},
+            {"op": "manpower", "val": 3},
+            {"op": "set_country_flag", "val": "janissaries_founded"}
+          ]
+        },
+        {
+          "name": "Demos prioridad a la instrucción de las compañías actuales.",
+          "ai_chance": 20,
+          "effects": [
+            {"op": "army_tradition", "val": 0.1},
+            {"op": "land_tech", "val": 300},
+            {"op": "manpower", "val": 1},
+            {"op": "set_country_flag", "val": "janissaries_founded"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90018,
+      "key": "dhe_janissary_decadence",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1600,
+      "max_year": 1820,
+      "tags": ["TUR"],
+      "mtth_days": 7200,
+      "title": "La Decadencia de los Jenízaros",
+      "desc": "En el último reparto de pagas se presentaron tenderos con certificados de jenízaros ausentes o muertos. El gran visir propone cotejar las listas de cada compañía con los hombres que acuden a revista. Los jefes de los cuarteles han volcado sus calderos en señal de protesta.",
+      "trigger": [
+        {"op": "has_country_flag", "val": "janissaries_founded"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "janissaries_reformed"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "year", "val": 1700}
+          ],
+          "factor": 0.5
+        },
+        {
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            }
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Anulemos los certificados falsos y rehagamos las listas.",
+          "ai_chance": 65,
+          "effects": [
+            {"op": "set_country_flag", "val": "janissaries_reformed"},
+            {"op": "stability", "val": -1},
+            {"op": "spawn_rebels", "val": 4},
+            {"op": "land_tech", "val": 400},
+            {"op": "army_tradition", "val": 0.15}
+          ]
+        },
+        {
+          "name": "Compremos los certificados a sus actuales tenedores.",
+          "ai_chance": 35,
+          "effects": [
+            {"op": "set_country_flag", "val": "janissaries_reformed"},
+            {"op": "years_of_income", "val": -1},
+            {"op": "stability", "val": 1},
+            {"op": "land_tech", "val": 120}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90019,
+      "key": "dhe_third_rome",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1453,
+      "max_year": 1650,
+      "tags": ["MOS", "RUS"],
+      "mtth_days": 4800,
+      "title": "Moscú, la Tercera Roma",
+      "desc": "Desde la caída de Constantinopla, monjes griegos y eslavos han traído a Moscú libros y sellos de la corte imperial. Una epístola sostiene que, tras la caída de dos Romas, corresponde a Moscú guardar la fe ortodoxa. Los boyardos desean que esa doctrina figure en el ceremonial de la corte.",
+      "trigger": [
+        {"op": "religion", "val": "orthodox"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "third_rome_claimed"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "has_global_flag", "val": "byzantium_fallen"}
+          ],
+          "factor": 0.5
+        },
+        {
+          "conditions": [
+            {"op": "year", "val": 1510}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Adoptemos el ceremonial de los emperadores de Oriente.",
+          "ai_chance": 70,
+          "effects": [
+            {"op": "prestige", "val": 20},
+            {"op": "legitimacy", "val": 15},
+            {"op": "missionaries", "val": 1},
+            {"op": "set_country_flag", "val": "third_rome_claimed"}
+          ]
+        },
+        {
+          "name": "Encomendemos a los monasterios la custodia de los manuscritos.",
+          "ai_chance": 30,
+          "effects": [
+            {"op": "prestige", "val": 10},
+            {"op": "legitimacy", "val": 5},
+            {"op": "missionaries", "val": 2},
+            {"op": "government_tech", "val": 120},
+            {"op": "set_country_flag", "val": "third_rome_claimed"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90020,
+      "key": "dhe_union_of_lublin",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1550,
+      "max_year": 1620,
+      "tags": ["POL"],
+      "mtth_days": 2400,
+      "title": "La Unión de Lublin",
+      "desc": "Los diputados de Polonia y Lituania llevan meses reunidos en Lublin. Aceptarían elegir juntos al soberano y compartir una dieta si cada territorio conserva sus tribunales y su tesoro. Los enviados de las provincias fronterizas exigen que se repartan también los gastos de defensa.",
+      "trigger": [
+        {"op": "exists", "val": "LIT"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "war_with", "val": "LIT"}
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "union_of_lublin"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "senior_union_with", "val": "LIT"}
+          ],
+          "factor": 0.35
+        },
+        {
+          "conditions": [
+            {"op": "year", "val": 1569}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Sellemos la unión con una dieta común.",
+          "ai_chance": 85,
+          "effects": [
+            {"op": "create_union", "val": "LIT", "who": "LIT"},
+            {"op": "relation", "val": 75, "who": "LIT"},
+            {"op": "stability", "val": 1},
+            {"op": "base_tax", "val": 1},
+            {"op": "set_country_flag", "val": "union_of_lublin"}
+          ]
+        },
+        {
+          "name": "Pactemos la defensa común y mantengamos las dos dietas.",
+          "ai_chance": 15,
+          "effects": [
+            {"op": "create_alliance", "val": "LIT", "who": "LIT"},
+            {"op": "stability", "val": 1},
+            {"op": "years_of_income", "val": 0.4},
+            {"op": "centralization_decentralization", "val": 1},
+            {"op": "set_country_flag", "val": "union_of_lublin"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90021,
+      "key": "dhe_liberum_veto",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1640,
+      "max_year": 1791,
+      "tags": ["POL"],
+      "mtth_days": 3000,
+      "title": "El Liberum Veto",
+      "desc": "Un diputado ha abandonado la dieta tras oponerse a prorrogar la sesión. Sus partidarios afirman que basta una sola protesta para anular todos los acuerdos, incluido el impuesto que sostiene al ejército. El mariscal espera nuestra interpretación del reglamento.",
+      "trigger": [
+        {"op": "has_country_flag", "val": "union_of_lublin"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "liberum_veto_resolved"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "centralization_decentralization", "val": 2}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Respetemos el derecho de veto de cada noble.",
+          "ai_chance": 60,
+          "effects": [
+            {"op": "aristocracy_plutocracy", "val": -1},
+            {"op": "centralization_decentralization", "val": 1},
+            {"op": "stability", "val": 1},
+            {"op": "years_of_income", "val": -0.25},
+            {"op": "set_country_flag", "val": "liberum_veto_resolved"}
+          ]
+        },
+        {
+          "name": "Que las decisiones fiscales se tomen por mayoría.",
+          "ai_chance": 40,
+          "effects": [
+            {"op": "aristocracy_plutocracy", "val": 1},
+            {"op": "centralization_decentralization", "val": -1},
+            {"op": "stability", "val": -1},
+            {"op": "government_tech", "val": 250},
+            {"op": "set_country_flag", "val": "liberum_veto_resolved"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90022,
+      "key": "dhe_dutch_revolt",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1550,
+      "max_year": 1648,
+      "tags": ["SPA", "HAB", "BUR", "NED"],
+      "mtth_days": 2700,
+      "title": "La Revuelta Holandesa",
+      "desc": "En los Países Bajos, los gremios se niegan a cobrar los nuevos impuestos y varias ciudades han cerrado sus puertas a las guarniciones. Los Estados provinciales reclaman libertad de culto y el control de sus rentas. Los delegados aún pueden volver a la mesa de negociación.",
+      "trigger": [
+        {
+          "op": "OR",
+          "children": [
+            {"op": "tag", "val": "NED"},
+            {"op": "owns", "val": 97},
+            {"op": "owns", "val": 98},
+            {"op": "owns", "val": 99},
+            {"op": "owns", "val": 95},
+            {"op": "owns", "val": 96}
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "dutch_revolt_fired"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "year", "val": 1568}
+          ],
+          "factor": 0.5
+        },
+        {
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            }
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Reconozcamos la autonomía fiscal de las provincias.",
+          "ai_chance": 55,
+          "effects": [
+            {"op": "centralization_decentralization", "val": 1},
+            {"op": "years_of_income", "val": -0.5},
+            {"op": "revolt_risk", "val": -3},
+            {"op": "stability", "val": 1},
+            {"op": "set_global_flag", "val": "dutch_revolt_fired"}
+          ]
+        },
+        {
+          "name": "Rompamos las negociaciones y movilicemos a las milicias.",
+          "ai_chance": 45,
+          "effects": [
+            {"op": "revolt_risk", "val": 5},
+            {"op": "spawn_rebels", "val": 4},
+            {"op": "war", "val": "NED", "who": "NED"},
+            {"op": "army_tradition", "val": 0.12},
+            {"op": "set_global_flag", "val": "dutch_revolt_fired"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90023,
+      "key": "dhe_east_india_company",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1600,
+      "max_year": 1800,
+      "tags": ["ENG", "GBR", "NED", "POR", "FRA", "SPA"],
+      "mtth_days": 2200,
+      "title": "La Compañía de las Indias Orientales",
+      "desc": "Varios armadores quieren reunir el capital de muchas travesías en una sola compañía. Si una nave se pierde, la venta de especias de las demás cubrirá parte de la pérdida. A cambio de adelantar el dinero, los socios piden el monopolio del comercio al este del cabo de Buena Esperanza.",
+      "trigger": [
+        {"op": "num_of_ports", "val": 1},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "east_india_company_founded"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "idea", "val": "merchant_adventures"}
+          ],
+          "factor": 0.55
+        },
+        {
+          "conditions": [
+            {"op": "num_of_ports", "val": 5}
+          ],
+          "factor": 0.7
+        }
+      ],
+      "options": [
+        {
+          "name": "Otorguemos una carta de monopolio a cambio de un canon.",
+          "ai_chance": 65,
+          "effects": [
+            {"op": "merchants", "val": 2},
+            {"op": "trade_tech", "val": 250},
+            {"op": "years_of_income", "val": 0.75},
+            {"op": "mercantilism_freetrade", "val": -1},
+            {"op": "set_country_flag", "val": "east_india_company_founded"}
+          ]
+        },
+        {
+          "name": "Abramos la ruta a todos los armadores del país.",
+          "ai_chance": 35,
+          "effects": [
+            {"op": "merchants", "val": 3},
+            {"op": "trade_tech", "val": 150},
+            {"op": "years_of_income", "val": 0.25},
+            {"op": "mercantilism_freetrade", "val": 1},
+            {"op": "set_country_flag", "val": "east_india_company_founded"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90024,
+      "key": "dhe_age_of_absolutism",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1610,
+      "max_year": 1750,
+      "tags": [],
+      "mtth_days": 5500,
+      "title": "El Triunfo del Absolutismo",
+      "desc": "Las provincias presentan sus cuentas en monedas distintas y responden a tribunales que venden sus cargos. El consejo propone enviar intendentes revocables que rindan cuentas directamente a la Corona. Los titulares de los antiguos oficios exigen una indemnización.",
+      "trigger": [
+        {"op": "is_monarchy", "val": "yes"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "absolutism_established"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "adm", "val": 7}
+          ],
+          "factor": 0.5
+        }
+      ],
+      "options": [
+        {
+          "name": "Rescatemos los oficios y nombremos intendentes reales.",
+          "ai_chance": 75,
+          "effects": [
+            {"op": "centralization_decentralization", "val": -2},
+            {"op": "legitimacy", "val": 10},
+            {"op": "government_tech", "val": 300},
+            {"op": "years_of_income", "val": -0.6},
+            {"op": "set_country_flag", "val": "absolutism_established"}
+          ]
+        },
+        {
+          "name": "Conservemos los oficios a cambio de una rendición anual de cuentas.",
+          "ai_chance": 25,
+          "effects": [
+            {"op": "centralization_decentralization", "val": -1},
+            {"op": "legitimacy", "val": 5},
+            {"op": "government_tech", "val": 150},
+            {"op": "stability", "val": 1},
+            {"op": "set_country_flag", "val": "absolutism_established"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90025,
+      "key": "dhe_enlightenment",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1700,
+      "max_year": 1800,
+      "tags": [],
+      "mtth_days": 8000,
+      "title": "El Siglo de las Luces y la Enciclopedia",
+      "desc": "En el taller de un grabador se amontonan láminas de telares, prensas y molinos. Los editores de una enciclopedia desean publicar junto a los artículos de filosofía los secretos de los mejores artesanos. Varios gremios han pedido al censor que retire los dibujos.",
+      "trigger": [
+        {"op": "num_of_cities", "val": 2},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_global_flag", "val": "enlightenment_started"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "tag", "val": "FRA"}
+          ],
+          "factor": 0.15
+        },
+        {
+          "conditions": [
+            {"op": "idea", "val": "scientific_revolution"}
+          ],
+          "factor": 0.45
+        }
+      ],
+      "options": [
+        {
+          "name": "Financiemos la edición completa por suscripción.",
+          "ai_chance": 80,
+          "effects": [
+            {"op": "innovative_narrowminded", "val": -1},
+            {"op": "production_tech", "val": 350},
+            {"op": "government_tech", "val": 300},
+            {"op": "years_of_income", "val": -0.3},
+            {"op": "set_global_flag", "val": "enlightenment_started"}
+          ]
+        },
+        {
+          "name": "Depositemos las láminas en las academias de oficios.",
+          "ai_chance": 20,
+          "effects": [
+            {"op": "production_tech", "val": 250},
+            {"op": "government_tech", "val": 100},
+            {"op": "stability", "val": 1},
+            {"op": "set_global_flag", "val": "enlightenment_started"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90026,
+      "key": "dhe_revolutionary_fervor",
+      "category": "dhe",
+      "type": "country",
+      "fire_only_once": true,
+      "is_triggered_only": false,
+      "min_year": 1775,
+      "max_year": 1820,
+      "tags": [],
+      "mtth_days": 3500,
+      "title": "Ecos de la Revolución",
+      "desc": "En los cafés se lee en voz alta una declaración que hace depender los impuestos del consentimiento de los gobernados. Los veteranos han llevado copias a sus pueblos. Una delegación de contribuyentes acaba de pedir asiento y voto en la próxima asamblea.",
+      "trigger": [
+        {"op": "has_global_flag", "val": "enlightenment_started"},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "has_country_flag", "val": "revolutionary_fervor_seen"}
+          ]
+        }
+      ],
+      "mtth_modifiers": [
+        {
+          "conditions": [
+            {"op": "war_exhaustion", "val": 5}
+          ],
+          "factor": 0.45
+        },
+        {
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            }
+          ],
+          "factor": 0.6
+        }
+      ],
+      "options": [
+        {
+          "name": "Convoquemos una asamblea de representantes.",
+          "ai_chance": 55,
+          "effects": [
+            {"op": "stability", "val": 1},
+            {"op": "war_exhaustion", "val": -2},
+            {"op": "prestige", "val": -5},
+            {"op": "serfdom_freesubjects", "val": 1},
+            {"op": "set_country_flag", "val": "revolutionary_fervor_seen"}
+          ]
+        },
+        {
+          "name": "Disolvamos los clubes y defendamos las prerrogativas del gobierno.",
+          "ai_chance": 45,
+          "effects": [
+            {"op": "stability", "val": -1},
+            {"op": "war_exhaustion", "val": 1},
+            {"op": "prestige", "val": 10},
+            {"op": "revolt_risk", "val": 4},
+            {"op": "set_country_flag", "val": "revolutionary_fervor_seen"}
+          ]
+        }
+      ]
+    }
+  ]
+}

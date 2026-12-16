@@ -1,0 +1,228 @@
+{
+"alliances": [
+{
+"first": "LUX",
+"second": "BRA"
+},
+{
+"first": "POL",
+"second": "MOL"
+},
+{
+"first": "POL",
+"second": "LIT"
+},
+{
+"first": "ENG",
+"second": "POR"
+},
+{
+"first": "BUR",
+"second": "BRI"
+},
+{
+"first": "HSA",
+"second": "RIG"
+},
+{
+"first": "HSA",
+"second": "OLD"
+},
+{
+"first": "HSA",
+"second": "MAG"
+},
+{
+"first": "HSA",
+"second": "LUN"
+},
+{
+"first": "HSA",
+"second": "BRE"
+},
+{
+"first": "ARA",
+"second": "SIC"
+},
+{
+"first": "FER",
+"second": "MOD"
+},
+{
+"first": "NAP",
+"second": "PRO"
+},
+{
+"first": "HAI",
+"second": "HOL"
+},
+{
+"first": "MOR",
+"second": "GRA"
+},
+{
+"first": "DAN",
+"second": "SWE"
+},
+{
+"first": "DAN",
+"second": "NOR"
+},
+{
+"first": "TUR",
+"second": "SER"
+},
+{
+"first": "TUR",
+"second": "BOS"
+},
+{
+"first": "VEN",
+"second": "CEP"
+},
+{
+"first": "VEN",
+"second": "NAX"
+}
+],
+"vassals": [
+{
+"first": "BOH",
+"second": "SIL"
+},
+{
+"first": "HUN",
+"second": "TRA"
+},
+{
+"first": "POL",
+"second": "MAZ"
+},
+{
+"first": "POL",
+"second": "MOL"
+},
+{
+"first": "FRA",
+"second": "FOI"
+},
+{
+"first": "FRA",
+"second": "ORL"
+},
+{
+"first": "FRA",
+"second": "ALE"
+},
+{
+"first": "FRA",
+"second": "AMG"
+},
+{
+"first": "FRA",
+"second": "AUV"
+},
+{
+"first": "FRA",
+"second": "BOU"
+},
+{
+"first": "FRA",
+"second": "BER"
+},
+{
+"first": "VIJ",
+"second": "MYS"
+},
+{
+"first": "VIJ",
+"second": "TRV"
+},
+{
+"first": "DAN",
+"second": "SHL"
+},
+{
+"first": "TUR",
+"second": "SER"
+},
+{
+"first": "TUR",
+"second": "BOS"
+},
+{
+"first": "VEN",
+"second": "CEP"
+},
+{
+"first": "VEN",
+"second": "NAX"
+}
+],
+"royal_marriages": [
+{
+"first": "POR",
+"second": "ENG"
+},
+{
+"first": "SIC",
+"second": "ARA"
+}
+],
+"guarantees": [
+{
+"first": "FRA",
+"second": "SCO"
+},
+{
+"first": "FRA",
+"second": "CYP"
+},
+{
+"first": "FRA",
+"second": "KNI"
+},
+{
+"first": "FRA",
+"second": "AVI"
+},
+{
+"first": "CAS",
+"second": "KNI"
+},
+{
+"first": "ARA",
+"second": "KNI"
+},
+{
+"first": "NAP",
+"second": "EPI"
+},
+{
+"first": "VEN",
+"second": "ACH"
+},
+{
+"first": "VEN",
+"second": "CYP"
+},
+{
+"first": "VEN",
+"second": "KNI"
+}
+],
+"defines": {
+"truce_years": 5,
+"badboy_limit": 25.0,
+"gift_cost_base": 25.0,
+"vassal_tribute_rate": 0.5,
+"peace_cost_annul": 10,
+"peace_cost_release_vassal": 5,
+"peace_cost_gold_step": 1,
+"gold_step_ducats": 25.0,
+"po_province_badboy": 4.0,
+"po_vassal_badboy": 4.0,
+"po_province_prestige": 5.0,
+"po_vassal_prestige": 10.0
+}
+}

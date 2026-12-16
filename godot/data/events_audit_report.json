@@ -1,0 +1,17 @@
+{
+  "event_files_scanned": 93,
+  "total_in_events_dir": 937,
+  "raw_country_events": 710,
+  "raw_province_events": 227,
+  "excluded_dlc_file": 161,
+  "excluded_dlc_poison": 13,
+  "base_game_candidates": 763,
+  "loaded_functional_total": 763,
+  "loaded_country_events": 549,
+  "loaded_province_events": 214,
+  "base_coverage_pct": 100.0,
+  "spanish_native_pct": 100.0,
+  "raw_key_hits": 0,
+  "corrupt_utf8_hits": 0,
+  "loc_es_keys_total": 18171
+}

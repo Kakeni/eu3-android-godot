@@ -1,0 +1,259 @@
+[gd_scene load_steps=28 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/map_view.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/map_camera.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/province_panel.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/army_layer.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/top_hud.gd" id="7"]
+[ext_resource type="Script" path="res://scripts/battle_panel.gd" id="8"]
+[ext_resource type="Script" path="res://scripts/siege_panel.gd" id="9"]
+[ext_resource type="Script" path="res://scripts/fleet_panel.gd" id="10"]
+[ext_resource type="Script" path="res://scripts/diplomacy_panel.gd" id="11"]
+[ext_resource type="Script" path="res://scripts/war_peace_panel.gd" id="12"]
+[ext_resource type="Script" path="res://scripts/country_panel.gd" id="13"]
+[ext_resource type="Script" path="res://scripts/trade_panel.gd" id="14"]
+[ext_resource type="Script" path="res://scripts/event_popup.gd" id="15"]
+[ext_resource type="Script" path="res://scripts/menu_save_panel.gd" id="16"]
+[ext_resource type="Script" path="res://scripts/map_mode_bar.gd" id="17"]
+[ext_resource type="Script" path="res://scripts/minimap_panel.gd" id="18"]
+[ext_resource type="Script" path="res://scripts/alert_bar.gd" id="19"]
+[ext_resource type="Script" path="res://scripts/outliner_panel.gd" id="20"]
+[ext_resource type="Script" path="res://scripts/event_log_panel.gd" id="21"]
+[ext_resource type="Script" path="res://scripts/hre_panel.gd" id="22"]
+[ext_resource type="Script" path="res://scripts/papacy_panel.gd" id="23"]
+[ext_resource type="Script" path="res://scripts/ledger_panel.gd" id="24"]
+[ext_resource type="Script" path="res://scripts/iconic_notice_panel.gd" id="25"]
+[ext_resource type="Script" path="res://scripts/loading_screen_overlay.gd" id="26"]
+
+[sub_resource type="Environment" id="Environment_map3d"]
+background_mode = 1
+background_color = Color(0.065, 0.165, 0.285, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.84, 0.88, 0.96, 1)
+ambient_light_energy = 0.52
+tonemap_mode = 2
+tonemap_exposure = 1.08
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_map3d")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.795575, -0.491085, 0.354819, 0.0, 0.585654, 0.810561, -0.605855, -0.644862, 0.465932, 0, 120, 0)
+light_color = Color(1, 0.945, 0.845, 1)
+light_energy = 1.28
+shadow_enabled = false
+
+[node name="Map" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+fov = 40.0
+near = 0.5
+far = 2000.0
+script = ExtResource("3")
+
+[node name="MapOverlay" type="CanvasLayer" parent="."]
+layer = 0
+
+[node name="ArmyLayer" type="Node2D" parent="MapOverlay"]
+script = ExtResource("6")
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 1
+
+[node name="TopHUD" type="PanelContainer" parent="UI"]
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+script = ExtResource("7")
+
+[node name="AlertBar" type="Control" parent="UI"]
+anchors_preset = 0
+script = ExtResource("19")
+
+[node name="MapModeBar" type="PanelContainer" parent="UI"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+grow_horizontal = 0
+script = ExtResource("17")
+
+[node name="OutlinerPanel" type="PanelContainer" parent="UI"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+grow_horizontal = 0
+script = ExtResource("20")
+
+[node name="MinimapPanel" type="PanelContainer" parent="UI"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("18")
+
+[node name="EventLogPanel" type="PanelContainer" parent="UI"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+grow_vertical = 0
+script = ExtResource("21")
+
+[node name="ProvincePanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("4")
+
+[node name="BattlePanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("8")
+
+[node name="SiegePanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("9")
+
+[node name="FleetPanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("10")
+
+[node name="DiplomacyPanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("11")
+
+[node name="WarPeacePanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("12")
+
+[node name="CountryPanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("13")
+
+[node name="TradePanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("14")
+
+[node name="HREPanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("22")
+
+[node name="PapacyPanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("23")
+
+[node name="LedgerPanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("24")
+
+[node name="IconicNoticePanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+script = ExtResource("25")
+
+[node name="EventPopup" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("15")
+
+[node name="MenuSavePanel" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("16")
+
+[node name="LoadingScreen" type="Control" parent="UI"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("26")

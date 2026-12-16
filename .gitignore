@@ -1,0 +1,31 @@
+# Godot caches and local overrides
+.godot/
+godot/override.cfg
+
+# Local tools, binaries, keystores, and build artifacts
+.tools/
+build/
+tools/out/
+.codex/
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+
+# Secrets, signing keys, and compiled/media outputs
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+*.apk
+*.aab
+*.idsig
+*.exe
+*.dll
+*.log
+*.tmp
+*.mp4

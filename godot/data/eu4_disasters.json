@@ -1,0 +1,1057 @@
+{
+  "disasters": [
+    {
+      "key": "peasants_war",
+      "name": "Guerra Campesina",
+      "potential": [
+        {"op": "num_of_cities", "val": 1},
+        {"op": "is_monarchy", "val": "yes"}
+      ],
+      "can_start": [
+        {"op": "war", "val": "no"},
+        {
+          "op": "OR",
+          "children": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "manpower_percentage", "val": 0.25}
+              ]
+            },
+            {"op": "war_exhaustion", "val": 6},
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            }
+          ]
+        }
+      ],
+      "progress_rules": [
+        {
+          "label": "Reservas de soldados por debajo del 25 %",
+          "monthly_delta": 1,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "manpower_percentage", "val": 0.25}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Fatiga bélica de al menos 6 puntos",
+          "monthly_delta": 2,
+          "conditions": [
+            {"op": "war_exhaustion", "val": 6}
+          ]
+        },
+        {
+          "label": "Estabilidad negativa",
+          "monthly_delta": 1,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Las aldeas recuperan sus brazos y cesan las requisas",
+          "monthly_delta": -3,
+          "apply_when_blocked": true,
+          "conditions": [
+            {"op": "manpower_percentage", "val": 0.25},
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "war_exhaustion", "val": 6}
+              ]
+            },
+            {"op": "stability", "val": 0}
+          ]
+        }
+      ],
+      "can_end": [
+        {"op": "stability", "val": 1},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "war_exhaustion", "val": "2.0000000000000004"}
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "num_of_revolts", "val": 1}
+          ]
+        }
+      ],
+      "active_modifiers": {
+        "global_revolt_risk": 6,
+        "stability_cost_modifier": 0.25,
+        "global_tax_modifier": -0.15
+      },
+      "start_event": {
+        "id": 93001,
+        "key": "peasants_war_start",
+        "type": "country",
+        "title": "Las aldeas tocan a rebato",
+        "desc": "Han llegado a la capital delegados de doce aldeas con un haz de hoces y una lista de agravios. Denuncian que, después de entregar a sus hijos para la leva, aún deben cultivar las tierras del señor. Las primeras partidas de campesinos han ocupado los molinos.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Suspendamos las prestaciones personales durante la cosecha.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "years_of_income", "val": -0.5},
+              {"op": "serfdom_freesubjects", "val": 1},
+              {"op": "stability", "val": -1},
+              {"op": "war_exhaustion", "val": -1}
+            ]
+          },
+          {
+            "name": "Enviemos a los alguaciles a recuperar los molinos.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "spawn_rebels", "val": 4},
+              {"op": "manpower", "val": -1},
+              {"op": "revolt_risk", "val": 2},
+              {"op": "prestige", "val": -5}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      },
+      "pulse_events": [
+        {
+          "id": 93002,
+          "key": "peasants_war_commons",
+          "type": "country",
+          "title": "Los cercados del común",
+          "desc": "Durante la noche han desaparecido las cercas que separaban los pastos comunales de las tierras del señor. Los pastores muestran un deslinde antiguo que les da la razón. El administrador de la finca exige que la Corona responda por el ganado perdido.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Reconozcamos el deslinde y compensemos al propietario.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "years_of_income", "val": -0.3},
+                {"op": "revolt_risk", "val": -2},
+                {"op": "stability", "val": 1}
+              ]
+            },
+            {
+              "name": "Obliguemos a los pastores a levantar de nuevo las cercas.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "spawn_rebels", "val": 2},
+                {"op": "serfdom_freesubjects", "val": -1},
+                {"op": "years_of_income", "val": 0.15}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        },
+        {
+          "id": 93003,
+          "key": "peasants_war_grain",
+          "type": "country",
+          "title": "Los carros del diezmo",
+          "desc": "Los carros cargados de trigo para el recaudador han quedado detenidos en un puente. Las familias de los reclutas exigen un saco por hogar antes de dejar pasar el convoy. Los carreteros llevan dos días alimentando a las mulas con parte de la carga.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Entreguemos el grano contra recibos de las aldeas.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "years_of_income", "val": -0.25},
+                {"op": "war_exhaustion", "val": -2},
+                {"op": "revolt_risk", "val": -1}
+              ]
+            },
+            {
+              "name": "Requisemos otros carros para rodear el puente.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "manpower", "val": -1},
+                {"op": "war_exhaustion", "val": 1},
+                {"op": "spawn_rebels", "val": 2}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        }
+      ],
+      "end_event": {
+        "id": 93004,
+        "key": "peasants_war_end",
+        "type": "country",
+        "title": "Vuelven los arados",
+        "desc": "Las últimas partidas han depuesto las armas y los molinos vuelven a cobrar la molienda ordinaria. En la plaza se han leído los acuerdos sobre pastos y jornales. Por primera vez desde la revuelta, las aldeas han enviado carros de grano sin escolta.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Inscribamos los acuerdos en los fueros de las aldeas.",
+            "ai_chance": 70,
+            "effects": [
+              {"op": "stability", "val": 1},
+              {"op": "revolt_risk", "val": -3},
+              {"op": "serfdom_freesubjects", "val": 1}
+            ]
+          },
+          {
+            "name": "Concedamos simiente y animales de labor a los retornados.",
+            "ai_chance": 30,
+            "effects": [
+              {"op": "years_of_income", "val": -0.2},
+              {"op": "manpower", "val": 2},
+              {"op": "production_tech", "val": 180}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      }
+    },
+    {
+      "key": "internal_conflicts",
+      "name": "Conflictos Internos",
+      "potential": [
+        {"op": "num_of_cities", "val": 1}
+      ],
+      "can_start": [
+        {
+          "op": "OR",
+          "children": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            },
+            {"op": "war_exhaustion", "val": 8}
+          ]
+        }
+      ],
+      "progress_rules": [
+        {
+          "label": "Estabilidad de −1 o inferior",
+          "monthly_delta": 1,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Estabilidad de −2 o inferior",
+          "monthly_delta": 2,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": -1}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Fatiga bélica de al menos 8 puntos",
+          "monthly_delta": 2,
+          "conditions": [
+            {"op": "war_exhaustion", "val": 8}
+          ]
+        },
+        {
+          "label": "Las instituciones recuperan su autoridad",
+          "monthly_delta": -2,
+          "conditions": [
+            {"op": "stability", "val": 0},
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "war_exhaustion", "val": 8}
+              ]
+            }
+          ]
+        }
+      ],
+      "can_end": [
+        {"op": "stability", "val": 1},
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "num_of_revolts", "val": 1}
+          ]
+        }
+      ],
+      "active_modifiers": {
+        "global_revolt_risk": 5,
+        "stability_cost_modifier": 0.3,
+        "global_tax_modifier": -0.2
+      },
+      "start_event": {
+        "id": 93005,
+        "key": "internal_conflicts_start",
+        "type": "country",
+        "title": "Dos consejos, dos decretos",
+        "desc": "En las puertas de la capital se han clavado dos decretos con el mismo sello. Uno destituye al gobernador y el otro ordena detener a quien lo sustituya. Las ciudades han empezado a retener los impuestos hasta saber a quién obedecer.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Reunamos a las facciones bajo garantía de salvoconducto.",
+            "ai_chance": 55,
+            "effects": [
+              {"op": "prestige", "val": -10},
+              {"op": "years_of_income", "val": -0.35},
+              {"op": "diplomats", "val": -1},
+              {"op": "war_exhaustion", "val": -1}
+            ]
+          },
+          {
+            "name": "Reconozcamos al gobernador y detengamos al consejo rival.",
+            "ai_chance": 45,
+            "effects": [
+              {"op": "stability", "val": -1},
+              {"op": "spawn_rebels", "val": 3},
+              {"op": "revolt_risk", "val": 2}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      },
+      "pulse_events": [
+        {
+          "id": 93006,
+          "key": "internal_conflicts_bridge",
+          "type": "country",
+          "title": "El peaje de las dos orillas",
+          "desc": "Los guardias de cada extremo del puente obedecen a gobernadores distintos. Cada viajero paga dos veces y recibe dos recibos con el mismo número. Los mercaderes han dejado de cruzar y la harina escasea en los barrios del río.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Compremos ambos derechos de paso y levantemos las barreras.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "treasury", "val": -55},
+                {"op": "stability", "val": 1},
+                {"op": "merchants", "val": 1}
+              ]
+            },
+            {
+              "name": "Entreguemos el puente al concejo de la ribera.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "centralization_decentralization", "val": 1},
+                {"op": "revolt_risk", "val": -2},
+                {"op": "prestige", "val": -5}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        },
+        {
+          "id": 93007,
+          "key": "internal_conflicts_judges",
+          "type": "country",
+          "title": "Magistrados en el exilio",
+          "desc": "Una sala entera del tribunal se ha refugiado en una ciudad vecina. Desde allí sigue dictando sentencias que contradicen a los jueces de la capital. Las cárceles se llenan de presos que otra autoridad ya ha puesto en libertad.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Convoquemos una revisión conjunta de las sentencias.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "years_of_income", "val": -0.25},
+                {"op": "war_exhaustion", "val": -2},
+                {"op": "government_tech", "val": 100}
+              ]
+            },
+            {
+              "name": "Anulemos los fallos de los magistrados ausentes.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "prestige", "val": 5},
+                {"op": "spawn_rebels", "val": 3},
+                {"op": "stability", "val": -1}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        }
+      ],
+      "end_event": {
+        "id": 93008,
+        "key": "internal_conflicts_end",
+        "type": "country",
+        "title": "Un solo sello en la cancillería",
+        "desc": "El consejo rival ha entregado su sello y los gobernadores han jurado respetar el mismo registro de decretos. Los recaudadores vuelven a las plazas y los jueces han reabierto las causas que quedaron suspendidas durante los disturbios.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Ofrezcamos una amnistía para cerrar los pleitos pendientes.",
+            "ai_chance": 65,
+            "effects": [
+              {"op": "stability", "val": 1},
+              {"op": "war_exhaustion", "val": -2},
+              {"op": "revolt_risk", "val": -2}
+            ]
+          },
+          {
+            "name": "Recuperemos los tributos retenidos y paguemos a los jueces.",
+            "ai_chance": 35,
+            "effects": [
+              {"op": "years_of_income", "val": 0.5},
+              {"op": "government_tech", "val": 150},
+              {"op": "prestige", "val": 5}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      }
+    },
+    {
+      "key": "religious_turmoil",
+      "name": "Agitación Religiosa",
+      "potential": [
+        {
+          "op": "OR",
+          "children": [
+            {"op": "has_global_flag", "val": "reformation_started"},
+            {"op": "year", "val": 1517}
+          ]
+        }
+      ],
+      "can_start": [
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "religious_unity", "val": 0.75}
+          ]
+        },
+        {
+          "op": "NOT",
+          "children": [
+            {"op": "stability", "val": 1}
+          ]
+        }
+      ],
+      "progress_rules": [
+        {
+          "label": "Unidad religiosa inferior al 75 %",
+          "monthly_delta": 2,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "religious_unity", "val": 0.75}
+              ]
+            },
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 1}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Unidad religiosa inferior al 50 %",
+          "monthly_delta": 2,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "religious_unity", "val": 0.5}
+              ]
+            },
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 1}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Estabilidad negativa y división confesional",
+          "monthly_delta": 2,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            },
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "religious_unity", "val": 0.75}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mejora la convivencia entre confesiones",
+          "monthly_delta": -3,
+          "conditions": [
+            {
+              "op": "OR",
+              "children": [
+                {"op": "religious_unity", "val": 0.75},
+                {"op": "stability", "val": 1}
+              ]
+            }
+          ]
+        }
+      ],
+      "can_end": [
+        {
+          "op": "OR",
+          "children": [
+            {"op": "religious_unity", "val": 0.85},
+            {"op": "stability", "val": 2}
+          ]
+        }
+      ],
+      "active_modifiers": {
+        "global_revolt_risk": 5,
+        "stability_cost_modifier": 0.4,
+        "global_tax_modifier": -0.1
+      },
+      "start_event": {
+        "id": 93009,
+        "key": "religious_turmoil_start",
+        "type": "country",
+        "title": "Campanas en disputa",
+        "desc": "Dos congregaciones han convocado sus oficios en el mismo templo a la misma hora. Los magistrados que intentaron separar a la multitud fueron acusados de favorecer a una de las partes. Por los caminos circulan hojas que llaman a imitar la protesta.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Habilitemos otro lugar de culto y garanticemos el acceso a ambos.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "years_of_income", "val": -0.4},
+              {"op": "prestige", "val": -8},
+              {"op": "innovative_narrowminded", "val": -1}
+            ]
+          },
+          {
+            "name": "Reservemos el templo para la confesión oficial.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "missionaries", "val": 2},
+              {"op": "spawn_rebels", "val": 3},
+              {"op": "stability", "val": -1}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      },
+      "pulse_events": [
+        {
+          "id": 93010,
+          "key": "religious_turmoil_printing",
+          "type": "country",
+          "title": "Los pliegos del impresor",
+          "desc": "Un impresor ha vendido en una sola mañana dos relatos incompatibles del mismo tumulto. Cada uno atribuye el primer golpe a una confesión distinta. Los aprendices han entregado al juez la declaración de un testigo que vio los hechos desde la ventana.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Publiquemos el testimonio y paguemos una tirada gratuita.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "treasury", "val": -35},
+                {"op": "stability", "val": 1},
+                {"op": "revolt_risk", "val": -2}
+              ]
+            },
+            {
+              "name": "Cerremos el taller y confiemos la respuesta a los predicadores.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "missionaries", "val": 2},
+                {"op": "revolt_risk", "val": 2},
+                {"op": "prestige", "val": -4}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        },
+        {
+          "id": 93011,
+          "key": "religious_turmoil_burials",
+          "type": "country",
+          "title": "El muro del cementerio",
+          "desc": "Una familia lleva dos días sin poder enterrar a uno de los suyos. Los guardianes del cementerio le niegan el paso por su confesión. El concejo ofrece un terreno contiguo si alguien paga el muro y el salario de un segundo sepulturero.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Sufraguemos el nuevo recinto y protejamos el cortejo.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "treasury", "val": -30},
+                {"op": "stability", "val": 1},
+                {"op": "war_exhaustion", "val": -1}
+              ]
+            },
+            {
+              "name": "Pidamos a los ministros del culto que medien ante las familias.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "missionaries", "val": -1},
+                {"op": "revolt_risk", "val": -2},
+                {"op": "prestige", "val": 4}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        }
+      ],
+      "end_event": {
+        "id": 93012,
+        "key": "religious_turmoil_end",
+        "type": "country",
+        "title": "El acuerdo de las congregaciones",
+        "desc": "Los delegados han firmado un calendario de culto y un reglamento común para las obras de caridad. Las campanas han vuelto a sonar a las horas acordadas. Los vecinos que custodiaban las puertas de los templos han regresado a sus oficios.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Guardemos una copia del acuerdo en cada concejo.",
+            "ai_chance": 75,
+            "effects": [
+              {"op": "stability", "val": 1},
+              {"op": "revolt_risk", "val": -3},
+              {"op": "prestige", "val": 8}
+            ]
+          },
+          {
+            "name": "Fundemos escuelas para mantener abierto el diálogo.",
+            "ai_chance": 25,
+            "effects": [
+              {"op": "government_tech", "val": 180},
+              {"op": "missionaries", "val": 1},
+              {"op": "war_exhaustion", "val": -1}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      }
+    },
+    {
+      "key": "civil_war",
+      "name": "Guerra Civil",
+      "potential": [
+        {"op": "num_of_cities", "val": 1}
+      ],
+      "can_start": [
+        {
+          "op": "OR",
+          "children": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "legitimacy", "val": 60}
+              ]
+            },
+            {"op": "overextension", "val": 0.5}
+          ]
+        }
+      ],
+      "progress_rules": [
+        {
+          "label": "Legitimidad inferior a 60",
+          "monthly_delta": 3,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "legitimacy", "val": 60}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Sobreextensión de al menos el 50 %",
+          "monthly_delta": 2,
+          "conditions": [
+            {"op": "overextension", "val": 0.5}
+          ]
+        },
+        {
+          "label": "Los gobernadores renuevan su juramento",
+          "monthly_delta": -3,
+          "conditions": [
+            {"op": "legitimacy", "val": 60},
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "overextension", "val": 0.5}
+              ]
+            }
+          ]
+        }
+      ],
+      "can_end": [
+        {"op": "legitimacy", "val": 75},
+        {"op": "stability", "val": 1}
+      ],
+      "active_modifiers": {
+        "global_revolt_risk": 7,
+        "stability_cost_modifier": 0.25,
+        "global_tax_modifier": -0.25
+      },
+      "start_event": {
+        "id": 93013,
+        "key": "civil_war_start",
+        "type": "country",
+        "title": "Dos pretendientes al trono",
+        "desc": "Un pariente de la casa reinante ha sido proclamado soberano en las provincias fronterizas. Sus emisarios presentan un testamento que creíamos destruido y varias guarniciones han cambiado de bandera. Los grandes del reino esperan que se les convoque para examinar los sellos.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Convoquemos a los grandes y sometamos el documento a examen.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "years_of_income", "val": -0.5},
+              {"op": "legitimacy", "val": 10},
+              {"op": "stability", "val": -1},
+              {"op": "spawn_rebels", "val": 2}
+            ]
+          },
+          {
+            "name": "Exijamos un juramento inmediato a todas las guarniciones.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "spawn_rebels", "val": 5},
+              {"op": "army_tradition", "val": 0.1},
+              {"op": "war_exhaustion", "val": 2}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      },
+      "pulse_events": [
+        {
+          "id": 93014,
+          "key": "civil_war_royal_mint",
+          "type": "country",
+          "title": "Las monedas del pretendiente",
+          "desc": "La ceca de una provincia sublevada ha acuñado moneda con la efigie del pretendiente. Las piezas contienen tanta plata como las nuestras y ya circulan en la capital. Los tenderos se niegan a perder el importe de las que recibieron ayer.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Canjeemos las monedas y acuñémoslas con nuestro sello.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "years_of_income", "val": -0.4},
+                {"op": "legitimacy", "val": 15},
+                {"op": "stability", "val": 1}
+              ]
+            },
+            {
+              "name": "Aceptemos la plata al peso hasta recuperar la ceca.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "legitimacy", "val": -5},
+                {"op": "inflation", "val": 0.5},
+                {"op": "years_of_income", "val": 0.25}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        },
+        {
+          "id": 93015,
+          "key": "civil_war_defection",
+          "type": "country",
+          "title": "La oferta del gobernador",
+          "desc": "Un gobernador que se pasó al pretendiente ofrece abrir las puertas de su ciudad si se le confirma en el cargo. Ha enviado como prueba el libro de pagas de la guarnición. Los leales que perdieron sus casas en la revuelta reclaman justicia.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Aceptemos su juramento y compensemos a las familias.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "years_of_income", "val": -0.35},
+                {"op": "legitimacy", "val": 20},
+                {"op": "war_exhaustion", "val": -2}
+              ]
+            },
+            {
+              "name": "Confiemos el gobierno de la ciudad a quienes nos fueron leales.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "legitimacy", "val": 10},
+                {"op": "stability", "val": 1},
+                {"op": "spawn_rebels", "val": 2}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        }
+      ],
+      "end_event": {
+        "id": 93016,
+        "key": "civil_war_end",
+        "type": "country",
+        "title": "El juramento de reconciliación",
+        "desc": "El pretendiente ha renunciado a sus títulos ante los representantes del reino. Las ciudades han enviado sus llaves y en la ceca se funden los últimos cuños rivales. Los heraldos esperan el texto del perdón que leerán en las plazas.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Restituyamos los bienes de quienes acepten la reconciliación.",
+            "ai_chance": 70,
+            "effects": [
+              {"op": "legitimacy", "val": 10},
+              {"op": "stability", "val": 1},
+              {"op": "war_exhaustion", "val": -3}
+            ]
+          },
+          {
+            "name": "Recompensemos a las ciudades que sostuvieron nuestra causa.",
+            "ai_chance": 30,
+            "effects": [
+              {"op": "prestige", "val": 15},
+              {"op": "revolt_risk", "val": -3},
+              {"op": "government_tech", "val": 150}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      }
+    },
+    {
+      "key": "revolution",
+      "name": "La Revolución",
+      "potential": [
+        {
+          "op": "OR",
+          "children": [
+            {"op": "year", "val": 1700},
+            {"op": "has_global_flag", "val": "enlightenment_started"}
+          ]
+        }
+      ],
+      "can_start": [
+        {
+          "op": "OR",
+          "children": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            },
+            {"op": "inflation", "val": 5},
+            {"op": "war_exhaustion", "val": 8}
+          ]
+        }
+      ],
+      "progress_rules": [
+        {
+          "label": "Estabilidad negativa",
+          "monthly_delta": 2,
+          "conditions": [
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "stability", "val": 0}
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Inflación de al menos el 5 %",
+          "monthly_delta": 2,
+          "conditions": [
+            {"op": "inflation", "val": 5}
+          ]
+        },
+        {
+          "label": "Fatiga bélica de al menos 8 puntos",
+          "monthly_delta": 3,
+          "conditions": [
+            {"op": "war_exhaustion", "val": 8}
+          ]
+        },
+        {
+          "label": "Se estabilizan los precios y vuelve la calma",
+          "monthly_delta": -3,
+          "conditions": [
+            {"op": "stability", "val": 0},
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "inflation", "val": 5}
+              ]
+            },
+            {
+              "op": "NOT",
+              "children": [
+                {"op": "war_exhaustion", "val": 8}
+              ]
+            }
+          ]
+        }
+      ],
+      "can_end": [
+        {"op": "stability", "val": 1}
+      ],
+      "active_modifiers": {
+        "global_revolt_risk": 8,
+        "stability_cost_modifier": 0.35,
+        "global_tax_modifier": -0.2
+      },
+      "start_event": {
+        "id": 93017,
+        "key": "revolution_start",
+        "type": "country",
+        "title": "La asamblea se declara soberana",
+        "desc": "Los diputados convocados para aprobar un empréstito han jurado permanecer reunidos hasta redactar una constitución. En las galerías se reparten escarapelas y en los barrios se eligen delegados. La guardia de la capital se ha negado a cerrar el recinto.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Reconozcamos la asamblea y abolamos los privilegios fiscales.",
+            "ai_chance": 60,
+            "effects": [
+              {"op": "change_government", "val": "revolutionary_republic"},
+              {"op": "stability", "val": -1},
+              {"op": "serfdom_freesubjects", "val": 2},
+              {"op": "inflation", "val": -1}
+            ]
+          },
+          {
+            "name": "Declaremos ilegales los acuerdos de los diputados.",
+            "ai_chance": 40,
+            "effects": [
+              {"op": "spawn_rebels", "val": 6},
+              {"op": "stability", "val": -2},
+              {"op": "legitimacy", "val": 10},
+              {"op": "war_exhaustion", "val": 2}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      },
+      "pulse_events": [
+        {
+          "id": 93018,
+          "key": "revolution_bread",
+          "type": "country",
+          "title": "El precio del pan",
+          "desc": "Una multitud ha llevado hasta la sala de sesiones una hogaza de la semana pasada y otra de hoy, que pesa la mitad y cuesta lo mismo. Los panaderos entregan las facturas de la harina y piden crédito para volver a encender los hornos.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Compremos grano y publiquemos el peso de la ración.",
+              "ai_chance": 70,
+              "effects": [
+                {"op": "years_of_income", "val": -0.5},
+                {"op": "stability", "val": 1},
+                {"op": "revolt_risk", "val": -2}
+              ]
+            },
+            {
+              "name": "Fijemos un precio máximo y requisemos las existencias.",
+              "ai_chance": 30,
+              "effects": [
+                {"op": "inflation", "val": -1},
+                {"op": "war_exhaustion", "val": 1},
+                {"op": "spawn_rebels", "val": 2}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        },
+        {
+          "id": 93019,
+          "key": "revolution_print",
+          "type": "country",
+          "title": "La constitución en la plaza",
+          "desc": "Los impresores han puesto a la venta el proyecto de constitución antes de su aprobación. En los márgenes quedan espacios para anotar enmiendas. Los barrios devuelven los pliegos cubiertos de firmas y exigen que se lean en sesión pública.",
+          "trigger": [],
+          "options": [
+            {
+              "name": "Dediquemos una sesión semanal a las peticiones de los barrios.",
+              "ai_chance": 65,
+              "effects": [
+                {"op": "stability", "val": 1},
+                {"op": "war_exhaustion", "val": -2},
+                {"op": "government_tech", "val": 150}
+              ]
+            },
+            {
+              "name": "Entreguemos los pliegos a una comisión de juristas.",
+              "ai_chance": 35,
+              "effects": [
+                {"op": "government_tech", "val": 250},
+                {"op": "revolt_risk", "val": 1},
+                {"op": "centralization_decentralization", "val": -1}
+              ]
+            }
+          ],
+          "category": "disaster",
+          "is_triggered_only": true
+        }
+      ],
+      "end_event": {
+        "id": 93020,
+        "key": "revolution_end",
+        "type": "country",
+        "title": "La promulgación de la carta política",
+        "desc": "Los magistrados han jurado la nueva carta y las juntas de barrio han entregado sus registros al gobierno civil. La primera sesión ordinaria se ha celebrado con las puertas abiertas. En el orden del día figura por fin el presupuesto que desencadenó la crisis.",
+        "trigger": [],
+        "options": [
+          {
+            "name": "Publiquemos las cuentas y sometamos los impuestos a votación.",
+            "ai_chance": 70,
+            "effects": [
+              {"op": "stability", "val": 1},
+              {"op": "inflation", "val": -1},
+              {"op": "revolt_risk", "val": -3},
+              {"op": "prestige", "val": 10}
+            ]
+          },
+          {
+            "name": "Demos prioridad a la reconstrucción de las provincias.",
+            "ai_chance": 30,
+            "effects": [
+              {"op": "years_of_income", "val": -0.4},
+              {"op": "production_tech", "val": 300},
+              {"op": "war_exhaustion", "val": -3},
+              {"op": "manpower", "val": 2}
+            ]
+          }
+        ],
+        "category": "disaster",
+        "is_triggered_only": true
+      }
+    }
+  ]
+}

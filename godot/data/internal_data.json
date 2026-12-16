@@ -1,0 +1,6230 @@
+{
+"tech_groups": {
+"nomad_group": {
+"id": "nomad_group",
+"name": "Grupo nómada",
+"modifier": 0.1,
+"start_level": 3,
+"slow_limit": 6
+},
+"western": {
+"id": "western",
+"name": "Oeste",
+"modifier": 1.0,
+"start_level": 3,
+"slow_limit": 0
+},
+"eastern": {
+"id": "eastern",
+"name": "Culto oriental",
+"modifier": 0.85,
+"start_level": 3,
+"slow_limit": 6
+},
+"ottoman": {
+"id": "ottoman",
+"name": "Otomano",
+"modifier": 0.8,
+"start_level": 5,
+"slow_limit": 0
+},
+"muslim": {
+"id": "muslim",
+"name": "Islamismo",
+"modifier": 0.75,
+"start_level": 5,
+"slow_limit": 0
+},
+"indian": {
+"id": "indian",
+"name": "India",
+"modifier": 0.5,
+"start_level": 3,
+"slow_limit": 7
+},
+"chinese": {
+"id": "chinese",
+"name": "China",
+"modifier": 0.4,
+"start_level": 3,
+"slow_limit": 7
+},
+"sub_saharan": {
+"id": "sub_saharan",
+"name": "Subsahariano",
+"modifier": 0.2,
+"start_level": 1,
+"slow_limit": 4
+},
+"new_world": {
+"id": "new_world",
+"name": "nuevo mundo",
+"modifier": 0.1,
+"start_level": 0,
+"slow_limit": 3
+}
+},
+"technologies": {
+"government": [
+{
+"id": 0,
+"average_year": 1300,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 1,
+"average_year": 1360,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 2,
+"average_year": 1380,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 3,
+"average_year": 1400,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 4,
+"average_year": 1410,
+"unlock_buildings": [
+"temple"
+],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 1.0
+}
+},
+{
+"id": 5,
+"average_year": 1420,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 6,
+"average_year": 1430,
+"unlock_buildings": [
+"embassy"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 7,
+"average_year": 1440,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 8,
+"average_year": 1450,
+"unlock_buildings": [
+"courthouse"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 9,
+"average_year": 1455,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 2.0
+}
+},
+{
+"id": 10,
+"average_year": 1470,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 11,
+"average_year": 1485,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 3.0
+}
+},
+{
+"id": 12,
+"average_year": 1495,
+"unlock_buildings": [
+"spy_agency"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 13,
+"average_year": 1497,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 14,
+"average_year": 1498,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 15,
+"average_year": 1502,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 16,
+"average_year": 1508,
+"unlock_buildings": [
+"university"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 17,
+"average_year": 1518,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 4.0
+}
+},
+{
+"id": 18,
+"average_year": 1530,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 19,
+"average_year": 1540,
+"unlock_buildings": [
+"town_hall"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 20,
+"average_year": 1545,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 21,
+"average_year": 1550,
+"unlock_buildings": [
+"fine_arts_academy"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 22,
+"average_year": 1565,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 5.0
+}
+},
+{
+"id": 23,
+"average_year": 1585,
+"unlock_buildings": [
+"college"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 24,
+"average_year": 1600,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 25,
+"average_year": 1610,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 6.0
+}
+},
+{
+"id": 26,
+"average_year": 1620,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 27,
+"average_year": 1625,
+"unlock_buildings": [
+"cathedral",
+"glorious_monument"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 28,
+"average_year": 1636,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 29,
+"average_year": 1644,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 30,
+"average_year": 1655,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 7.0
+}
+},
+{
+"id": 31,
+"average_year": 1660,
+"unlock_buildings": [
+"tax_assessor"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 32,
+"average_year": 1675,
+"unlock_buildings": [
+"royal_palace"
+],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 33,
+"average_year": 1690,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 8.0
+}
+},
+{
+"id": 34,
+"average_year": 1700,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 35,
+"average_year": 1709,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 36,
+"average_year": 1714,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 37,
+"average_year": 1719,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 38,
+"average_year": 1723,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 39,
+"average_year": 1725,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 40,
+"average_year": 1727,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 41,
+"average_year": 1730,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 9.0
+}
+},
+{
+"id": 42,
+"average_year": 1732,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 43,
+"average_year": 1735,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 44,
+"average_year": 1737,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 45,
+"average_year": 1743,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 46,
+"average_year": 1747,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 47,
+"average_year": 1750,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 48,
+"average_year": 1755,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 49,
+"average_year": 1760,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 50,
+"average_year": 1765,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 10.0
+}
+},
+{
+"id": 51,
+"average_year": 1770,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 52,
+"average_year": 1775,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 53,
+"average_year": 1780,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 54,
+"average_year": 1785,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 55,
+"average_year": 1790,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 56,
+"average_year": 1791,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 57,
+"average_year": 1792,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 58,
+"average_year": 1795,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 59,
+"average_year": 1798,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 60,
+"average_year": 1801,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 61,
+"average_year": 1803,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 11.0
+}
+},
+{
+"id": 62,
+"average_year": 1805,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 63,
+"average_year": 1807,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 64,
+"average_year": 1809,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 65,
+"average_year": 1811,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"allowed_ideas": 12.0
+}
+},
+{
+"id": 66,
+"average_year": 1813,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 67,
+"average_year": 1815,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 68,
+"average_year": 1820,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 69,
+"average_year": 1830,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 70,
+"average_year": 1840,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 71,
+"average_year": 1850,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+},
+{
+"id": 72,
+"average_year": 1880,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {}
+}
+],
+"production": [
+{
+"id": 0,
+"average_year": 1300,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.1
+}
+},
+{
+"id": 1,
+"average_year": 1360,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.2
+}
+},
+{
+"id": 2,
+"average_year": 1380,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.25
+}
+},
+{
+"id": 3,
+"average_year": 1400,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.26
+}
+},
+{
+"id": 4,
+"average_year": 1410,
+"unlock_buildings": [
+"constable"
+],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.27
+}
+},
+{
+"id": 5,
+"average_year": 1420,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.28
+}
+},
+{
+"id": 6,
+"average_year": 1430,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.29
+}
+},
+{
+"id": 7,
+"average_year": 1440,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.3
+}
+},
+{
+"id": 8,
+"average_year": 1450,
+"unlock_buildings": [
+"workshop"
+],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.31
+}
+},
+{
+"id": 9,
+"average_year": 1465,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.32
+}
+},
+{
+"id": 10,
+"average_year": 1475,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.34
+}
+},
+{
+"id": 11,
+"average_year": 1485,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.36
+}
+},
+{
+"id": 12,
+"average_year": 1495,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.38
+}
+},
+{
+"id": 13,
+"average_year": 1497,
+"unlock_buildings": [
+"counting_house"
+],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.4
+}
+},
+{
+"id": 14,
+"average_year": 1498,
+"unlock_buildings": [
+"textile"
+],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.42
+}
+},
+{
+"id": 15,
+"average_year": 1502,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.44
+}
+},
+{
+"id": 16,
+"average_year": 1508,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.46
+}
+},
+{
+"id": 17,
+"average_year": 1518,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.48
+}
+},
+{
+"id": 18,
+"average_year": 1530,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.5
+}
+},
+{
+"id": 19,
+"average_year": 1540,
+"unlock_buildings": [
+"treasury_office"
+],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.51
+}
+},
+{
+"id": 20,
+"average_year": 1545,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.52
+}
+},
+{
+"id": 21,
+"average_year": 1550,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.53
+}
+},
+{
+"id": 22,
+"average_year": 1565,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.54
+}
+},
+{
+"id": 23,
+"average_year": 1585,
+"unlock_buildings": [
+"mint"
+],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.55
+}
+},
+{
+"id": 24,
+"average_year": 1600,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.56
+}
+},
+{
+"id": 25,
+"average_year": 1610,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.57
+}
+},
+{
+"id": 26,
+"average_year": 1620,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.58
+}
+},
+{
+"id": 27,
+"average_year": 1625,
+"unlock_buildings": [
+"stock_exchange"
+],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.59
+}
+},
+{
+"id": 28,
+"average_year": 1636,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.6
+}
+},
+{
+"id": 29,
+"average_year": 1644,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.61
+}
+},
+{
+"id": 30,
+"average_year": 1655,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.62
+}
+},
+{
+"id": 31,
+"average_year": 1660,
+"unlock_buildings": [
+"grain_depot"
+],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.63
+}
+},
+{
+"id": 32,
+"average_year": 1675,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.64
+}
+},
+{
+"id": 33,
+"average_year": 1690,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.65
+}
+},
+{
+"id": 34,
+"average_year": 1700,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.66
+}
+},
+{
+"id": 35,
+"average_year": 1709,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.67
+}
+},
+{
+"id": 36,
+"average_year": 1714,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.68
+}
+},
+{
+"id": 37,
+"average_year": 1719,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.69
+}
+},
+{
+"id": 38,
+"average_year": 1723,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.7
+}
+},
+{
+"id": 39,
+"average_year": 1725,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.71
+}
+},
+{
+"id": 40,
+"average_year": 1727,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.72
+}
+},
+{
+"id": 41,
+"average_year": 1730,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.73
+}
+},
+{
+"id": 42,
+"average_year": 1732,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.74
+}
+},
+{
+"id": 43,
+"average_year": 1735,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.75
+}
+},
+{
+"id": 44,
+"average_year": 1737,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.76
+}
+},
+{
+"id": 45,
+"average_year": 1743,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.77
+}
+},
+{
+"id": 46,
+"average_year": 1747,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.78
+}
+},
+{
+"id": 47,
+"average_year": 1750,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.79
+}
+},
+{
+"id": 48,
+"average_year": 1755,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.8
+}
+},
+{
+"id": 49,
+"average_year": 1760,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.81
+}
+},
+{
+"id": 50,
+"average_year": 1765,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.82
+}
+},
+{
+"id": 51,
+"average_year": 1770,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.83
+}
+},
+{
+"id": 52,
+"average_year": 1775,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.84
+}
+},
+{
+"id": 53,
+"average_year": 1780,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.85
+}
+},
+{
+"id": 54,
+"average_year": 1785,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.86
+}
+},
+{
+"id": 55,
+"average_year": 1790,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.87
+}
+},
+{
+"id": 56,
+"average_year": 1791,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.88
+}
+},
+{
+"id": 57,
+"average_year": 1792,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.89
+}
+},
+{
+"id": 58,
+"average_year": 1795,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.9
+}
+},
+{
+"id": 59,
+"average_year": 1798,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.91
+}
+},
+{
+"id": 60,
+"average_year": 1801,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.92
+}
+},
+{
+"id": 61,
+"average_year": 1803,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.93
+}
+},
+{
+"id": 62,
+"average_year": 1805,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.94
+}
+},
+{
+"id": 63,
+"average_year": 1807,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.95
+}
+},
+{
+"id": 64,
+"average_year": 1809,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.96
+}
+},
+{
+"id": 65,
+"average_year": 1811,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.97
+}
+},
+{
+"id": 66,
+"average_year": 1813,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.98
+}
+},
+{
+"id": 67,
+"average_year": 1815,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 0.99
+}
+},
+{
+"id": 68,
+"average_year": 1820,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 1.0
+}
+},
+{
+"id": 69,
+"average_year": 1830,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 1.01
+}
+},
+{
+"id": 70,
+"average_year": 1840,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 1.02
+}
+},
+{
+"id": 71,
+"average_year": 1850,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 1.03
+}
+},
+{
+"id": 72,
+"average_year": 1880,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"production_efficiency": 1.04
+}
+}
+],
+"trade": [
+{
+"id": 0,
+"average_year": 1300,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 100.0,
+"trade_efficiency": 0.1
+}
+},
+{
+"id": 1,
+"average_year": 1360,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 105.0,
+"trade_efficiency": 0.2
+}
+},
+{
+"id": 2,
+"average_year": 1380,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 110.0,
+"trade_efficiency": 0.25
+}
+},
+{
+"id": 3,
+"average_year": 1400,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 140.0,
+"trade_efficiency": 0.26
+}
+},
+{
+"id": 4,
+"average_year": 1410,
+"unlock_buildings": [
+"marketplace"
+],
+"unlock_units": [],
+"stats": {
+"trade_range": 170.0,
+"trade_efficiency": 0.27
+}
+},
+{
+"id": 5,
+"average_year": 1420,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 200.0,
+"trade_efficiency": 0.28
+}
+},
+{
+"id": 6,
+"average_year": 1430,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 230.0,
+"trade_efficiency": 0.29
+}
+},
+{
+"id": 7,
+"average_year": 1440,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 260.0,
+"trade_efficiency": 0.3
+}
+},
+{
+"id": 8,
+"average_year": 1450,
+"unlock_buildings": [
+"trade_depot"
+],
+"unlock_units": [],
+"stats": {
+"trade_range": 290.0,
+"trade_efficiency": 0.31
+}
+},
+{
+"id": 9,
+"average_year": 1455,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 320.0,
+"trade_efficiency": 0.32
+}
+},
+{
+"id": 10,
+"average_year": 1460,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 350.0,
+"trade_efficiency": 0.34
+}
+},
+{
+"id": 11,
+"average_year": 1470,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 380.0,
+"trade_efficiency": 0.36
+}
+},
+{
+"id": 12,
+"average_year": 1480,
+"unlock_buildings": [
+"canal"
+],
+"unlock_units": [],
+"stats": {
+"trade_range": 410.0,
+"trade_efficiency": 0.38
+}
+},
+{
+"id": 13,
+"average_year": 1490,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 440.0,
+"trade_efficiency": 0.4
+}
+},
+{
+"id": 14,
+"average_year": 1495,
+"unlock_buildings": [
+"refinery"
+],
+"unlock_units": [],
+"stats": {
+"trade_range": 470.0,
+"trade_efficiency": 0.42
+}
+},
+{
+"id": 15,
+"average_year": 1500,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 500.0,
+"trade_efficiency": 0.44
+}
+},
+{
+"id": 16,
+"average_year": 1510,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 530.0,
+"trade_efficiency": 0.46
+}
+},
+{
+"id": 17,
+"average_year": 1520,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 560.0,
+"trade_efficiency": 0.48
+}
+},
+{
+"id": 18,
+"average_year": 1530,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 590.0,
+"trade_efficiency": 0.5
+}
+},
+{
+"id": 19,
+"average_year": 1540,
+"unlock_buildings": [
+"road_network"
+],
+"unlock_units": [],
+"stats": {
+"trade_range": 620.0,
+"trade_efficiency": 0.51
+}
+},
+{
+"id": 20,
+"average_year": 1545,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 650.0,
+"trade_efficiency": 0.52
+}
+},
+{
+"id": 21,
+"average_year": 1550,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 680.0,
+"trade_efficiency": 0.53
+}
+},
+{
+"id": 22,
+"average_year": 1565,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 710.0,
+"trade_efficiency": 0.54
+}
+},
+{
+"id": 23,
+"average_year": 1585,
+"unlock_buildings": [
+"post_office"
+],
+"unlock_units": [],
+"stats": {
+"trade_range": 740.0,
+"trade_efficiency": 0.55
+}
+},
+{
+"id": 24,
+"average_year": 1600,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 770.0,
+"trade_efficiency": 0.56
+}
+},
+{
+"id": 25,
+"average_year": 1610,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 800.0,
+"trade_efficiency": 0.57
+}
+},
+{
+"id": 26,
+"average_year": 1620,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 830.0,
+"trade_efficiency": 0.58
+}
+},
+{
+"id": 27,
+"average_year": 1625,
+"unlock_buildings": [
+"customs_house"
+],
+"unlock_units": [],
+"stats": {
+"trade_range": 860.0,
+"trade_efficiency": 0.59
+}
+},
+{
+"id": 28,
+"average_year": 1636,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 890.0,
+"trade_efficiency": 0.6
+}
+},
+{
+"id": 29,
+"average_year": 1644,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 920.0,
+"trade_efficiency": 0.61
+}
+},
+{
+"id": 30,
+"average_year": 1655,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 950.0,
+"trade_efficiency": 0.62
+}
+},
+{
+"id": 31,
+"average_year": 1660,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 980.0,
+"trade_efficiency": 0.63
+}
+},
+{
+"id": 32,
+"average_year": 1675,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1010.0,
+"trade_efficiency": 0.64
+}
+},
+{
+"id": 33,
+"average_year": 1690,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1040.0,
+"trade_efficiency": 0.65
+}
+},
+{
+"id": 34,
+"average_year": 1700,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1070.0,
+"trade_efficiency": 0.66
+}
+},
+{
+"id": 35,
+"average_year": 1709,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1100.0,
+"trade_efficiency": 0.67
+}
+},
+{
+"id": 36,
+"average_year": 1714,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1130.0,
+"trade_efficiency": 0.68
+}
+},
+{
+"id": 37,
+"average_year": 1719,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1160.0,
+"trade_efficiency": 0.69
+}
+},
+{
+"id": 38,
+"average_year": 1723,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1190.0,
+"trade_efficiency": 0.7
+}
+},
+{
+"id": 39,
+"average_year": 1725,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1220.0,
+"trade_efficiency": 0.71
+}
+},
+{
+"id": 40,
+"average_year": 1727,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1250.0,
+"trade_efficiency": 0.72
+}
+},
+{
+"id": 41,
+"average_year": 1730,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1280.0,
+"trade_efficiency": 0.73
+}
+},
+{
+"id": 42,
+"average_year": 1732,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1310.0,
+"trade_efficiency": 0.74
+}
+},
+{
+"id": 43,
+"average_year": 1735,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1340.0,
+"trade_efficiency": 0.75
+}
+},
+{
+"id": 44,
+"average_year": 1737,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1370.0,
+"trade_efficiency": 0.76
+}
+},
+{
+"id": 45,
+"average_year": 1743,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1400.0,
+"trade_efficiency": 0.77
+}
+},
+{
+"id": 46,
+"average_year": 1747,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1430.0,
+"trade_efficiency": 0.78
+}
+},
+{
+"id": 47,
+"average_year": 1750,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1460.0,
+"trade_efficiency": 0.79
+}
+},
+{
+"id": 48,
+"average_year": 1755,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1490.0,
+"trade_efficiency": 0.8
+}
+},
+{
+"id": 49,
+"average_year": 1760,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1520.0,
+"trade_efficiency": 0.81
+}
+},
+{
+"id": 50,
+"average_year": 1765,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1550.0,
+"trade_efficiency": 0.82
+}
+},
+{
+"id": 51,
+"average_year": 1770,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1580.0,
+"trade_efficiency": 0.83
+}
+},
+{
+"id": 52,
+"average_year": 1775,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1610.0,
+"trade_efficiency": 0.84
+}
+},
+{
+"id": 53,
+"average_year": 1780,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1640.0,
+"trade_efficiency": 0.85
+}
+},
+{
+"id": 54,
+"average_year": 1785,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1670.0,
+"trade_efficiency": 0.86
+}
+},
+{
+"id": 55,
+"average_year": 1790,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1700.0,
+"trade_efficiency": 0.87
+}
+},
+{
+"id": 56,
+"average_year": 1791,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1730.0,
+"trade_efficiency": 0.88
+}
+},
+{
+"id": 57,
+"average_year": 1792,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1760.0,
+"trade_efficiency": 0.89
+}
+},
+{
+"id": 58,
+"average_year": 1795,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1790.0,
+"trade_efficiency": 0.9
+}
+},
+{
+"id": 59,
+"average_year": 1798,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1820.0,
+"trade_efficiency": 0.91
+}
+},
+{
+"id": 60,
+"average_year": 1801,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1850.0,
+"trade_efficiency": 0.92
+}
+},
+{
+"id": 61,
+"average_year": 1803,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1880.0,
+"trade_efficiency": 0.93
+}
+},
+{
+"id": 62,
+"average_year": 1805,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1910.0,
+"trade_efficiency": 0.94
+}
+},
+{
+"id": 63,
+"average_year": 1807,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1940.0,
+"trade_efficiency": 0.95
+}
+},
+{
+"id": 64,
+"average_year": 1809,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 1970.0,
+"trade_efficiency": 0.96
+}
+},
+{
+"id": 65,
+"average_year": 1811,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 2000.0,
+"trade_efficiency": 0.97
+}
+},
+{
+"id": 66,
+"average_year": 1813,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 2030.0,
+"trade_efficiency": 0.98
+}
+},
+{
+"id": 67,
+"average_year": 1815,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 2060.0,
+"trade_efficiency": 0.99
+}
+},
+{
+"id": 68,
+"average_year": 1820,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 2090.0,
+"trade_efficiency": 1.0
+}
+},
+{
+"id": 69,
+"average_year": 1830,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 2120.0,
+"trade_efficiency": 1.01
+}
+},
+{
+"id": 70,
+"average_year": 1840,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 2150.0,
+"trade_efficiency": 1.02
+}
+},
+{
+"id": 71,
+"average_year": 1850,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 2180.0,
+"trade_efficiency": 1.03
+}
+},
+{
+"id": 72,
+"average_year": 1880,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"trade_range": 2210.0,
+"trade_efficiency": 1.04
+}
+}
+],
+"naval": [
+{
+"id": 0,
+"average_year": 1300,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 100.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 1,
+"average_year": 1360,
+"unlock_buildings": [],
+"unlock_units": [
+"cog"
+],
+"stats": {
+"range": 105.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 2,
+"average_year": 1380,
+"unlock_buildings": [],
+"unlock_units": [
+"galley"
+],
+"stats": {
+"range": 110.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 3,
+"average_year": 1400,
+"unlock_buildings": [],
+"unlock_units": [
+"carrack"
+],
+"stats": {
+"range": 115.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 4,
+"average_year": 1410,
+"unlock_buildings": [
+"dock"
+],
+"unlock_units": [],
+"stats": {
+"range": 120.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 5,
+"average_year": 1420,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 125.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 6,
+"average_year": 1430,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 130.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 7,
+"average_year": 1440,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 135.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 8,
+"average_year": 1450,
+"unlock_buildings": [
+"drydock"
+],
+"unlock_units": [],
+"stats": {
+"range": 140.0,
+"naval_morale": 0.0
+}
+},
+{
+"id": 9,
+"average_year": 1465,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 145.0,
+"naval_morale": 0.1
+}
+},
+{
+"id": 10,
+"average_year": 1475,
+"unlock_buildings": [],
+"unlock_units": [
+"barque"
+],
+"stats": {
+"range": 150.0,
+"naval_morale": 0.15
+}
+},
+{
+"id": 11,
+"average_year": 1485,
+"unlock_buildings": [],
+"unlock_units": [
+"caravel"
+],
+"stats": {
+"range": 160.0,
+"naval_morale": 0.2
+}
+},
+{
+"id": 12,
+"average_year": 1495,
+"unlock_buildings": [
+"shipyard"
+],
+"unlock_units": [],
+"stats": {
+"range": 170.0,
+"naval_morale": 0.2
+}
+},
+{
+"id": 13,
+"average_year": 1497,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 180.0,
+"naval_morale": 0.2
+}
+},
+{
+"id": 14,
+"average_year": 1498,
+"unlock_buildings": [],
+"unlock_units": [
+"flute"
+],
+"stats": {
+"range": 190.0,
+"naval_morale": 0.2
+}
+},
+{
+"id": 15,
+"average_year": 1502,
+"unlock_buildings": [
+"wharf"
+],
+"unlock_units": [],
+"stats": {
+"range": 210.0,
+"naval_morale": 0.25
+}
+},
+{
+"id": 16,
+"average_year": 1508,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 230.0,
+"naval_morale": 0.25
+}
+},
+{
+"id": 17,
+"average_year": 1518,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 250.0,
+"naval_morale": 0.75
+}
+},
+{
+"id": 18,
+"average_year": 1530,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 270.0,
+"naval_morale": 0.75
+}
+},
+{
+"id": 19,
+"average_year": 1540,
+"unlock_buildings": [
+"grand_shipyard"
+],
+"unlock_units": [],
+"stats": {
+"range": 290.0,
+"naval_morale": 1.0
+}
+},
+{
+"id": 20,
+"average_year": 1545,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 310.0,
+"naval_morale": 1.0
+}
+},
+{
+"id": 21,
+"average_year": 1550,
+"unlock_buildings": [],
+"unlock_units": [
+"galleass"
+],
+"stats": {
+"range": 330.0,
+"naval_morale": 1.0
+}
+},
+{
+"id": 22,
+"average_year": 1565,
+"unlock_buildings": [],
+"unlock_units": [
+"galleon"
+],
+"stats": {
+"range": 340.0,
+"naval_morale": 1.5
+}
+},
+{
+"id": 23,
+"average_year": 1585,
+"unlock_buildings": [
+"naval_arsenal"
+],
+"unlock_units": [
+"early_frigate"
+],
+"stats": {
+"range": 350.0,
+"naval_morale": 1.5
+}
+},
+{
+"id": 24,
+"average_year": 1600,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 360.0,
+"naval_morale": 1.5
+}
+},
+{
+"id": 25,
+"average_year": 1610,
+"unlock_buildings": [],
+"unlock_units": [
+"merchantman"
+],
+"stats": {
+"range": 370.0,
+"naval_morale": 1.5
+}
+},
+{
+"id": 26,
+"average_year": 1620,
+"unlock_buildings": [],
+"unlock_units": [
+"wargalleon"
+],
+"stats": {
+"range": 380.0,
+"naval_morale": 1.75
+}
+},
+{
+"id": 27,
+"average_year": 1625,
+"unlock_buildings": [
+"naval_base"
+],
+"unlock_units": [
+"frigate"
+],
+"stats": {
+"range": 390.0,
+"naval_morale": 1.75
+}
+},
+{
+"id": 28,
+"average_year": 1636,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 400.0,
+"naval_morale": 1.75
+}
+},
+{
+"id": 29,
+"average_year": 1644,
+"unlock_buildings": [
+"admiralty"
+],
+"unlock_units": [],
+"stats": {
+"range": 410.0,
+"naval_morale": 2.0
+}
+},
+{
+"id": 30,
+"average_year": 1655,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 420.0,
+"naval_morale": 2.0
+}
+},
+{
+"id": 31,
+"average_year": 1660,
+"unlock_buildings": [],
+"unlock_units": [
+"chebeck"
+],
+"stats": {
+"range": 430.0,
+"naval_morale": 2.0
+}
+},
+{
+"id": 32,
+"average_year": 1675,
+"unlock_buildings": [],
+"unlock_units": [
+"twodecker"
+],
+"stats": {
+"range": 440.0,
+"naval_morale": 2.0
+}
+},
+{
+"id": 33,
+"average_year": 1690,
+"unlock_buildings": [],
+"unlock_units": [
+"heavy_frigate"
+],
+"stats": {
+"range": 450.0,
+"naval_morale": 2.0
+}
+},
+{
+"id": 34,
+"average_year": 1700,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 460.0,
+"naval_morale": 2.1
+}
+},
+{
+"id": 35,
+"average_year": 1709,
+"unlock_buildings": [],
+"unlock_units": [
+"eastindiaman"
+],
+"stats": {
+"range": 470.0,
+"naval_morale": 2.1
+}
+},
+{
+"id": 36,
+"average_year": 1714,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 480.0,
+"naval_morale": 2.1
+}
+},
+{
+"id": 37,
+"average_year": 1719,
+"unlock_buildings": [],
+"unlock_units": [
+"archipelago_frigate"
+],
+"stats": {
+"range": 490.0,
+"naval_morale": 2.1
+}
+},
+{
+"id": 38,
+"average_year": 1723,
+"unlock_buildings": [],
+"unlock_units": [
+"threedecker"
+],
+"stats": {
+"range": 500.0,
+"naval_morale": 2.1
+}
+},
+{
+"id": 39,
+"average_year": 1725,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 510.0,
+"naval_morale": 2.25
+}
+},
+{
+"id": 40,
+"average_year": 1727,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 520.0,
+"naval_morale": 2.25
+}
+},
+{
+"id": 41,
+"average_year": 1730,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 530.0,
+"naval_morale": 2.25
+}
+},
+{
+"id": 42,
+"average_year": 1732,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 540.0,
+"naval_morale": 2.25
+}
+},
+{
+"id": 43,
+"average_year": 1735,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 550.0,
+"naval_morale": 2.5
+}
+},
+{
+"id": 44,
+"average_year": 1737,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 560.0,
+"naval_morale": 2.5
+}
+},
+{
+"id": 45,
+"average_year": 1743,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 570.0,
+"naval_morale": 2.5
+}
+},
+{
+"id": 46,
+"average_year": 1747,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 580.0,
+"naval_morale": 2.5
+}
+},
+{
+"id": 47,
+"average_year": 1750,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 590.0,
+"naval_morale": 2.5
+}
+},
+{
+"id": 48,
+"average_year": 1755,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 600.0,
+"naval_morale": 2.5
+}
+},
+{
+"id": 49,
+"average_year": 1760,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 610.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 50,
+"average_year": 1765,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 620.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 51,
+"average_year": 1770,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 630.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 52,
+"average_year": 1775,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 640.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 53,
+"average_year": 1780,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 650.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 54,
+"average_year": 1785,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 660.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 55,
+"average_year": 1790,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 670.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 56,
+"average_year": 1791,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 680.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 57,
+"average_year": 1792,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 690.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 58,
+"average_year": 1795,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 700.0,
+"naval_morale": 3.0
+}
+},
+{
+"id": 59,
+"average_year": 1798,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 710.0,
+"naval_morale": 3.5
+}
+},
+{
+"id": 60,
+"average_year": 1801,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 720.0,
+"naval_morale": 3.5
+}
+},
+{
+"id": 61,
+"average_year": 1803,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 730.0,
+"naval_morale": 3.5
+}
+},
+{
+"id": 62,
+"average_year": 1805,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 740.0,
+"naval_morale": 3.5
+}
+},
+{
+"id": 63,
+"average_year": 1807,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 750.0,
+"naval_morale": 3.5
+}
+},
+{
+"id": 64,
+"average_year": 1809,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 760.0,
+"naval_morale": 3.5
+}
+},
+{
+"id": 65,
+"average_year": 1811,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 770.0,
+"naval_morale": 4.0
+}
+},
+{
+"id": 66,
+"average_year": 1813,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 780.0,
+"naval_morale": 4.0
+}
+},
+{
+"id": 67,
+"average_year": 1815,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 790.0,
+"naval_morale": 4.0
+}
+},
+{
+"id": 68,
+"average_year": 1820,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 800.0,
+"naval_morale": 4.0
+}
+},
+{
+"id": 69,
+"average_year": 1830,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 810.0,
+"naval_morale": 4.0
+}
+},
+{
+"id": 70,
+"average_year": 1840,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 820.0,
+"naval_morale": 4.0
+}
+},
+{
+"id": 71,
+"average_year": 1850,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 830.0,
+"naval_morale": 4.0
+}
+},
+{
+"id": 72,
+"average_year": 1880,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"range": 840.0,
+"naval_morale": 4.0
+}
+}
+],
+"land": [
+{
+"id": 0,
+"average_year": 1300,
+"unlock_buildings": [],
+"unlock_units": [
+"south_american_spearmen",
+"native_indian_archer",
+"native_clubmen",
+"african_spearmen",
+"african_clubmen",
+"indian_archers"
+],
+"stats": {
+"military_tactics": 0.5,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.25,
+"cavalry_shock": 0.8,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 1,
+"average_year": 1360,
+"unlock_buildings": [],
+"unlock_units": [
+"halberd_infantry",
+"chevauchee",
+"western_medieval_knights",
+"bardiche_infantry",
+"muslim_cavalry_archers",
+"western_medieval_infantry",
+"eastern_medieval_infantry",
+"ottoman_yaya",
+"chinese_longspear",
+"japanese_archer",
+"persian_footsoldier",
+"east_asian_spearmen",
+"mongolian_bow",
+"indian_footsoldier",
+"rajput_hill_fighters",
+"eastern_bow",
+"persian_cavalry_charge"
+],
+"stats": {
+"military_tactics": 0.5,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.3,
+"cavalry_shock": 0.8,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 2,
+"average_year": 1380,
+"unlock_buildings": [],
+"unlock_units": [
+"eastern_knights",
+"druzhina_cavalry",
+"ottoman_musellem",
+"mamluk_archer",
+"mamluk_cavalry_charge",
+"mongol_swarm"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.35,
+"cavalry_shock": 0.8,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 3,
+"average_year": 1400,
+"unlock_buildings": [
+"fort1"
+],
+"unlock_units": [
+"mongol_bow"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.4,
+"cavalry_shock": 0.8,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 4,
+"average_year": 1410,
+"unlock_buildings": [
+"armory"
+],
+"unlock_units": [
+"mongol_steppe"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.42,
+"cavalry_shock": 0.8,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 5,
+"average_year": 1420,
+"unlock_buildings": [],
+"unlock_units": [
+"western_men_at_arms",
+"western_longbow",
+"south_american_warfare",
+"aztec_tribal_warfare",
+"maya_tribal_warfare",
+"zapotec_tribal_warfare",
+"songhai_tribal_warfare",
+"niger_kongolese_tribal_warfare",
+"bantu_tribal_warfare",
+"mali_tribal_warfare",
+"pueblo_ambush",
+"native_indian_tribal_warfare",
+"indian_arquebusier"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.44,
+"cavalry_shock": 0.9,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 6,
+"average_year": 1430,
+"unlock_buildings": [],
+"unlock_units": [
+"ottoman_azab"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.46,
+"cavalry_shock": 0.95,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 7,
+"average_year": 1440,
+"unlock_buildings": [],
+"unlock_units": [
+"chinese_footsoldier",
+"japanese_footsoldier"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.48,
+"cavalry_shock": 1.0,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 8,
+"average_year": 1450,
+"unlock_buildings": [
+"training_fields"
+],
+"unlock_units": [],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.0,
+"land_morale": 0.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.5,
+"cavalry_shock": 1.1,
+"artillery_shock": 0.044
+}
+},
+{
+"id": 9,
+"average_year": 1465,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.05,
+"land_morale": 0.05,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.5,
+"cavalry_shock": 1.2,
+"artillery_shock": 0.045
+}
+},
+{
+"id": 10,
+"average_year": 1475,
+"unlock_buildings": [
+"march"
+],
+"unlock_units": [
+"slavic_stradioti",
+"ottoman_timariot"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.1,
+"land_morale": 0.1,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.7,
+"cavalry_shock": 1.4,
+"artillery_shock": 0.046
+}
+},
+{
+"id": 11,
+"average_year": 1485,
+"unlock_buildings": [],
+"unlock_units": [
+"gaelic_galloglaigh",
+"eastern_militia",
+"shaybani",
+"mamluk_duel",
+"chinese_steppe",
+"japanese_samurai"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.15,
+"land_morale": 0.15,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.8,
+"cavalry_shock": 1.6,
+"artillery_shock": 0.048
+}
+},
+{
+"id": 12,
+"average_year": 1495,
+"unlock_buildings": [
+"barracks"
+],
+"unlock_units": [
+"large_cast_bronze_mortar",
+"houfnice"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.2,
+"land_morale": 0.2,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.9,
+"cavalry_shock": 1.8,
+"artillery_shock": 0.05
+}
+},
+{
+"id": 13,
+"average_year": 1497,
+"unlock_buildings": [],
+"unlock_units": [
+"italian_condotta",
+"swiss_landsknechten",
+"gaelic_mercenary",
+"ottoman_janissary",
+"hungarian_hussar",
+"ottoman_spahi",
+"persian_shamshir",
+"inca_mountain_warfare",
+"aztec_hill_warfare",
+"maya_forest_warfare",
+"zapotec_plains_warfare",
+"bantu_plains_warfare",
+"niger_kongolese_forest_warfare",
+"african_hill_warfare",
+"ethiopian_mountain_warfare",
+"algonkin_tomahawk_charge",
+"native_indian_horsemen",
+"culverin",
+"pedrero",
+"germanized_pike"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.25,
+"land_morale": 0.2,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 0.9,
+"cavalry_shock": 1.8,
+"artillery_shock": 0.05
+}
+},
+{
+"id": 14,
+"average_year": 1498,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.3,
+"land_morale": 0.2,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.05,
+"infantry_shock": 1.0,
+"cavalry_shock": 2.0,
+"artillery_shock": 0.05
+}
+},
+{
+"id": 15,
+"average_year": 1502,
+"unlock_buildings": [
+"weapons"
+],
+"unlock_units": [
+"qizilbash_cavalry",
+"small_cast_iron_bombard",
+"large_cast_iron_bombard",
+"mughal_musketeer",
+"south_american_gunpowder_warfare",
+"aztec_gunpowder_warfare",
+"maya_gunpowder_warfare",
+"zapotec_gunpowder_warfare",
+"bantu_gunpowder_warfare",
+"niger_kongolese_gunpowder_warfare",
+"adal_gunpowder_warfare",
+"ethiopian_gunpowder_warfare",
+"huron_arquebusier",
+"creek_arquebusier",
+"tofongchis_musketeer",
+"south_indian_musketeer",
+"zulu_chest_and_horns"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.35,
+"land_morale": 0.25,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.1,
+"infantry_shock": 1.0,
+"cavalry_shock": 2.0,
+"artillery_shock": 0.05
+}
+},
+{
+"id": 16,
+"average_year": 1508,
+"unlock_buildings": [
+"fort2"
+],
+"unlock_units": [
+"east_mongolian_steppe"
+],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.4,
+"land_morale": 0.5,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.0,
+"artillery_fire": 0.2,
+"infantry_shock": 1.0,
+"cavalry_shock": 2.0,
+"artillery_shock": 0.05
+}
+},
+{
+"id": 17,
+"average_year": 1518,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 1.0,
+"supply_limit": 0.45,
+"land_morale": 0.75,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.01,
+"artillery_fire": 0.5,
+"infantry_shock": 1.0,
+"cavalry_shock": 2.0,
+"artillery_shock": 0.1
+}
+},
+{
+"id": 18,
+"average_year": 1530,
+"unlock_buildings": [],
+"unlock_units": [
+"rajput_musketeer",
+"spanish_tercio",
+"dutch_maurician",
+"gaelic_free_shooter",
+"asian_arquebusier",
+"ottoman_sekban",
+"han_banner",
+"reformed_mughal_musketeer",
+"native_indian_mountain_warfare",
+"asian_mass_infantry",
+"polish_musketeer",
+"muscovite_musketeer"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.5,
+"land_morale": 0.75,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.02,
+"artillery_fire": 1.0,
+"infantry_shock": 1.0,
+"cavalry_shock": 2.1,
+"artillery_shock": 0.15
+}
+},
+{
+"id": 19,
+"average_year": 1540,
+"unlock_buildings": [
+"regimental_camp"
+],
+"unlock_units": [],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.55,
+"land_morale": 1.0,
+"infantry_fire": 0.05,
+"cavalry_fire": 0.05,
+"artillery_fire": 1.0,
+"infantry_shock": 1.0,
+"cavalry_shock": 2.1,
+"artillery_shock": 0.15
+}
+},
+{
+"id": 20,
+"average_year": 1545,
+"unlock_buildings": [],
+"unlock_units": [
+"mughal_mansabdar",
+"westernized_south_american",
+"westernized_aztec",
+"westernized_mayan",
+"westernized_zapotec",
+"westernized_bantu",
+"westernized_niger_kongolese",
+"westernized_adal",
+"westernized_ethiopian",
+"iroquis_rifle_scout"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.6,
+"land_morale": 1.0,
+"infantry_fire": 0.1,
+"cavalry_fire": 0.1,
+"artillery_fire": 1.0,
+"infantry_shock": 1.0,
+"cavalry_shock": 2.2,
+"artillery_shock": 0.15
+}
+},
+{
+"id": 21,
+"average_year": 1550,
+"unlock_buildings": [],
+"unlock_units": [
+"chambered_demi_cannon"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.65,
+"land_morale": 1.0,
+"infantry_fire": 0.2,
+"cavalry_fire": 0.2,
+"artillery_fire": 1.0,
+"infantry_shock": 1.0,
+"cavalry_shock": 2.5,
+"artillery_shock": 0.15
+}
+},
+{
+"id": 22,
+"average_year": 1565,
+"unlock_buildings": [],
+"unlock_units": [
+"french_caracolle"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.7,
+"land_morale": 1.5,
+"infantry_fire": 0.5,
+"cavalry_fire": 0.2,
+"artillery_fire": 1.0,
+"infantry_shock": 1.0,
+"cavalry_shock": 3.0,
+"artillery_shock": 0.15
+}
+},
+{
+"id": 23,
+"average_year": 1585,
+"unlock_buildings": [
+"arsenal"
+],
+"unlock_units": [
+"topchis_artillery",
+"indian_elephant",
+"asian_charge_cavalry",
+"irish_charge"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.75,
+"land_morale": 1.5,
+"infantry_fire": 0.6,
+"cavalry_fire": 0.2,
+"artillery_fire": 1.0,
+"infantry_shock": 1.0,
+"cavalry_shock": 3.2,
+"artillery_shock": 0.15
+}
+},
+{
+"id": 24,
+"average_year": 1600,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.8,
+"land_morale": 1.5,
+"infantry_fire": 0.75,
+"cavalry_fire": 0.3,
+"artillery_fire": 1.0,
+"infantry_shock": 1.0,
+"cavalry_shock": 3.5,
+"artillery_shock": 0.15
+}
+},
+{
+"id": 25,
+"average_year": 1610,
+"unlock_buildings": [
+"fort3"
+],
+"unlock_units": [],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.85,
+"land_morale": 1.5,
+"infantry_fire": 0.8,
+"cavalry_fire": 0.3,
+"artillery_fire": 1.0,
+"infantry_shock": 1.0,
+"cavalry_shock": 3.6,
+"artillery_shock": 0.15
+}
+},
+{
+"id": 26,
+"average_year": 1620,
+"unlock_buildings": [],
+"unlock_units": [
+"polish_hussar",
+"muscovite_caracolle",
+"zaporoghian_cossack",
+"leather_cannon"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.9,
+"land_morale": 1.75,
+"infantry_fire": 0.9,
+"cavalry_fire": 0.3,
+"artillery_fire": 1.25,
+"infantry_shock": 1.0,
+"cavalry_shock": 3.8,
+"artillery_shock": 0.175
+}
+},
+{
+"id": 27,
+"average_year": 1625,
+"unlock_buildings": [
+"conscription_center"
+],
+"unlock_units": [
+"swedish_galoop",
+"muscovite_soldaty",
+"polish_tercio",
+"asian_musketeer"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 0.95,
+"land_morale": 1.75,
+"infantry_fire": 1.0,
+"cavalry_fire": 0.3,
+"artillery_fire": 1.25,
+"infantry_shock": 1.0,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.175
+}
+},
+{
+"id": 28,
+"average_year": 1636,
+"unlock_buildings": [],
+"unlock_units": [
+"austrian_tercio",
+"swedish_gustavian",
+"ottoman_reformed_spahi",
+"scottish_highlander",
+"ottoman_reformed_janissary",
+"russian_petrine",
+"saxon_infantry",
+"sikh_hit_and_run"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 1.0,
+"land_morale": 1.75,
+"infantry_fire": 1.0,
+"cavalry_fire": 0.3,
+"artillery_fire": 1.25,
+"infantry_shock": 1.0,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.175
+}
+},
+{
+"id": 29,
+"average_year": 1644,
+"unlock_buildings": [
+"war_college"
+],
+"unlock_units": [
+"manchu_banner",
+"peruvian_guerilla_warfare",
+"mexican_guerilla_warfare",
+"maya_guerilla_warfare",
+"american_western_franchise_warfare",
+"african_western_franchise_warfare",
+"niger_kongolese_guerilla_warfare",
+"adal_guerilla_warfare",
+"ethiopian_guerilla_warfare",
+"apache_guerilla"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 1.05,
+"land_morale": 2.0,
+"infantry_fire": 1.1,
+"cavalry_fire": 0.35,
+"artillery_fire": 1.5,
+"infantry_shock": 1.1,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.2
+}
+},
+{
+"id": 30,
+"average_year": 1655,
+"unlock_buildings": [],
+"unlock_units": [
+"indian_shock_cavalry",
+"reformed_mughal_mansabdar",
+"swivel_cannon",
+"bhonsle_infantry",
+"afsharid_reformed_infantry"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 1.1,
+"land_morale": 2.0,
+"infantry_fire": 1.1,
+"cavalry_fire": 0.35,
+"artillery_fire": 1.5,
+"infantry_shock": 1.1,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.2
+}
+},
+{
+"id": 31,
+"average_year": 1660,
+"unlock_buildings": [
+"fort4"
+],
+"unlock_units": [],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 1.15,
+"land_morale": 2.0,
+"infantry_fire": 1.1,
+"cavalry_fire": 0.35,
+"artillery_fire": 1.75,
+"infantry_shock": 1.1,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.225
+}
+},
+{
+"id": 32,
+"average_year": 1675,
+"unlock_buildings": [],
+"unlock_units": [
+"polish_winged_hussar",
+"muscovite_cossack"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 1.2,
+"land_morale": 2.0,
+"infantry_fire": 1.1,
+"cavalry_fire": 0.35,
+"artillery_fire": 1.75,
+"infantry_shock": 1.1,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.25
+}
+},
+{
+"id": 33,
+"average_year": 1690,
+"unlock_buildings": [],
+"unlock_units": [
+"maharathan_guerilla_warfare",
+"maharathan_cavalry",
+"coehorn_mortar"
+],
+"stats": {
+"military_tactics": 2.0,
+"supply_limit": 1.25,
+"land_morale": 2.0,
+"infantry_fire": 1.1,
+"cavalry_fire": 0.35,
+"artillery_fire": 2.0,
+"infantry_shock": 1.1,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.3
+}
+},
+{
+"id": 34,
+"average_year": 1700,
+"unlock_buildings": [],
+"unlock_units": [
+"austrian_grenzer",
+"swedish_caroline",
+"anglofrench_line",
+"commanche_swarm",
+"mamluk_musket_charge",
+"reformed_asian_musketeer",
+"muslim_mass_infantry",
+"indian_rifle"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.3,
+"land_morale": 2.1,
+"infantry_fire": 1.2,
+"cavalry_fire": 0.4,
+"artillery_fire": 2.5,
+"infantry_shock": 1.25,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.35
+}
+},
+{
+"id": 35,
+"average_year": 1709,
+"unlock_buildings": [],
+"unlock_units": [
+"chinese_dragoon"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.35,
+"land_morale": 2.1,
+"infantry_fire": 1.2,
+"cavalry_fire": 0.4,
+"artillery_fire": 3.0,
+"infantry_shock": 1.25,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.35
+}
+},
+{
+"id": 36,
+"average_year": 1714,
+"unlock_buildings": [],
+"unlock_units": [
+"swedish_arme_blanche",
+"french_dragoon",
+"austrian_hussar",
+"ottoman_toprakli_hit_and_run",
+"durrani_rifled_musketeer",
+"ottoman_nizami_cedid"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.4,
+"land_morale": 2.1,
+"infantry_fire": 1.25,
+"cavalry_fire": 0.4,
+"artillery_fire": 3.0,
+"infantry_shock": 1.25,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.375
+}
+},
+{
+"id": 37,
+"average_year": 1719,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.45,
+"land_morale": 2.1,
+"infantry_fire": 1.25,
+"cavalry_fire": 0.4,
+"artillery_fire": 3.5,
+"infantry_shock": 1.25,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.4
+}
+},
+{
+"id": 38,
+"average_year": 1723,
+"unlock_buildings": [],
+"unlock_units": [
+"bhonsle_cavalry",
+"reformed_asian_cavalry"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.5,
+"land_morale": 2.1,
+"infantry_fire": 1.25,
+"cavalry_fire": 0.4,
+"artillery_fire": 3.5,
+"infantry_shock": 1.25,
+"cavalry_shock": 4.0,
+"artillery_shock": 0.4
+}
+},
+{
+"id": 39,
+"average_year": 1725,
+"unlock_buildings": [],
+"unlock_units": [
+"russian_lancer",
+"tartar_cossack"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.55,
+"land_morale": 2.25,
+"infantry_fire": 1.25,
+"cavalry_fire": 0.4,
+"artillery_fire": 4.0,
+"infantry_shock": 1.3,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.45
+}
+},
+{
+"id": 40,
+"average_year": 1727,
+"unlock_buildings": [
+"fort5"
+],
+"unlock_units": [],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.6,
+"land_morale": 2.25,
+"infantry_fire": 1.25,
+"cavalry_fire": 0.4,
+"artillery_fire": 4.0,
+"infantry_shock": 1.3,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.45
+}
+},
+{
+"id": 41,
+"average_year": 1730,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.65,
+"land_morale": 2.25,
+"infantry_fire": 1.25,
+"cavalry_fire": 0.4,
+"artillery_fire": 4.0,
+"infantry_shock": 1.3,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.45
+}
+},
+{
+"id": 42,
+"average_year": 1732,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.7,
+"land_morale": 2.25,
+"infantry_fire": 1.25,
+"cavalry_fire": 0.4,
+"artillery_fire": 4.0,
+"infantry_shock": 1.3,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.45
+}
+},
+{
+"id": 43,
+"average_year": 1735,
+"unlock_buildings": [],
+"unlock_units": [
+"austrian_white_coat",
+"french_bluecoat",
+"british_redcoat",
+"prussian_frederickian",
+"russian_green_coat",
+"persian_rifle",
+"ali_bey_reformed_infantry",
+"eastern_carabinier",
+"ottoman_eastern_carabinier",
+"ottoman_new_model"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.75,
+"land_morale": 2.5,
+"infantry_fire": 1.3,
+"cavalry_fire": 0.45,
+"artillery_fire": 4.0,
+"infantry_shock": 1.4,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.475
+}
+},
+{
+"id": 44,
+"average_year": 1737,
+"unlock_buildings": [],
+"unlock_units": [
+"afsharid_reformed"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.8,
+"land_morale": 2.5,
+"infantry_fire": 1.3,
+"cavalry_fire": 0.45,
+"artillery_fire": 4.0,
+"infantry_shock": 1.4,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.475
+}
+},
+{
+"id": 45,
+"average_year": 1743,
+"unlock_buildings": [],
+"unlock_units": [
+"muslim_dragoon"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.85,
+"land_morale": 2.5,
+"infantry_fire": 1.3,
+"cavalry_fire": 0.45,
+"artillery_fire": 4.0,
+"infantry_shock": 1.4,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.475
+}
+},
+{
+"id": 46,
+"average_year": 1747,
+"unlock_buildings": [],
+"unlock_units": [
+"ottoman_toprakli_dragoon",
+"sikh_rifle"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.9,
+"land_morale": 2.5,
+"infantry_fire": 1.3,
+"cavalry_fire": 0.45,
+"artillery_fire": 4.0,
+"infantry_shock": 1.4,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.475
+}
+},
+{
+"id": 47,
+"average_year": 1750,
+"unlock_buildings": [],
+"unlock_units": [
+"durrani_swivel",
+"royal_mortar"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 1.95,
+"land_morale": 2.5,
+"infantry_fire": 1.4,
+"cavalry_fire": 0.45,
+"artillery_fire": 4.0,
+"infantry_shock": 1.4,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.475
+}
+},
+{
+"id": 48,
+"average_year": 1755,
+"unlock_buildings": [],
+"unlock_units": [
+"russian_cuirassier",
+"russian_cossack"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.0,
+"land_morale": 2.5,
+"infantry_fire": 1.4,
+"cavalry_fire": 0.45,
+"artillery_fire": 4.5,
+"infantry_shock": 1.4,
+"cavalry_shock": 4.2,
+"artillery_shock": 0.525
+}
+},
+{
+"id": 49,
+"average_year": 1760,
+"unlock_buildings": [],
+"unlock_units": [
+"sioux_dragoon"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.05,
+"land_morale": 3.0,
+"infantry_fire": 1.45,
+"cavalry_fire": 0.5,
+"artillery_fire": 4.5,
+"infantry_shock": 1.45,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.525
+}
+},
+{
+"id": 50,
+"average_year": 1765,
+"unlock_buildings": [
+"fort6"
+],
+"unlock_units": [
+"eastern_skirmisher",
+"ottoman_eastern_skirmisher",
+"eastern_uhlan",
+"ottoman_eastern_uhlan",
+"ottoman_lancer",
+"reformed_manchu_rifle"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.1,
+"land_morale": 3.0,
+"infantry_fire": 1.45,
+"cavalry_fire": 0.5,
+"artillery_fire": 4.5,
+"infantry_shock": 1.45,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.525
+}
+},
+{
+"id": 51,
+"average_year": 1770,
+"unlock_buildings": [],
+"unlock_units": [
+"tipu_sultan_rocket"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.15,
+"land_morale": 3.0,
+"infantry_fire": 1.45,
+"cavalry_fire": 0.5,
+"artillery_fire": 4.5,
+"infantry_shock": 1.5,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.525
+}
+},
+{
+"id": 52,
+"average_year": 1775,
+"unlock_buildings": [],
+"unlock_units": [
+"french_cuirassier",
+"durrani_dragoon"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.2,
+"land_morale": 3.0,
+"infantry_fire": 1.45,
+"cavalry_fire": 0.5,
+"artillery_fire": 5.0,
+"infantry_shock": 1.5,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.575
+}
+},
+{
+"id": 53,
+"average_year": 1780,
+"unlock_buildings": [],
+"unlock_units": [
+"french_carabinier",
+"prussian_uhlan",
+"british_hussar",
+"flying_battery"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.25,
+"land_morale": 3.0,
+"infantry_fire": 1.5,
+"cavalry_fire": 0.5,
+"artillery_fire": 5.5,
+"infantry_shock": 1.5,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.625
+}
+},
+{
+"id": 54,
+"average_year": 1785,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.3,
+"land_morale": 3.0,
+"infantry_fire": 1.5,
+"cavalry_fire": 0.5,
+"artillery_fire": 5.5,
+"infantry_shock": 1.5,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.625
+}
+},
+{
+"id": 55,
+"average_year": 1790,
+"unlock_buildings": [],
+"unlock_units": [
+"french_impulse",
+"british_square"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.35,
+"land_morale": 3.0,
+"infantry_fire": 1.5,
+"cavalry_fire": 0.5,
+"artillery_fire": 5.5,
+"infantry_shock": 1.5,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.625
+}
+},
+{
+"id": 56,
+"average_year": 1791,
+"unlock_buildings": [],
+"unlock_units": [
+"prussian_drill",
+"austrian_jaeger"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.4,
+"land_morale": 3.0,
+"infantry_fire": 1.5,
+"cavalry_fire": 0.5,
+"artillery_fire": 5.5,
+"infantry_shock": 1.75,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.625
+}
+},
+{
+"id": 57,
+"average_year": 1792,
+"unlock_buildings": [],
+"unlock_units": [
+"russian_mass"
+],
+"stats": {
+"military_tactics": 3.0,
+"supply_limit": 2.45,
+"land_morale": 3.0,
+"infantry_fire": 1.75,
+"cavalry_fire": 0.5,
+"artillery_fire": 5.5,
+"infantry_shock": 1.75,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.65
+}
+},
+{
+"id": 58,
+"average_year": 1795,
+"unlock_buildings": [],
+"unlock_units": [
+"mixed_order_infantry",
+"open_order_cavalry"
+],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.5,
+"land_morale": 3.0,
+"infantry_fire": 1.9,
+"cavalry_fire": 0.55,
+"artillery_fire": 5.5,
+"infantry_shock": 1.75,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.65
+}
+},
+{
+"id": 59,
+"average_year": 1798,
+"unlock_buildings": [],
+"unlock_units": [
+"napoleonic_lancers",
+"napoleonic_square"
+],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.55,
+"land_morale": 3.5,
+"infantry_fire": 2.0,
+"cavalry_fire": 0.55,
+"artillery_fire": 6.0,
+"infantry_shock": 1.75,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.65
+}
+},
+{
+"id": 60,
+"average_year": 1801,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.6,
+"land_morale": 3.5,
+"infantry_fire": 2.0,
+"cavalry_fire": 0.55,
+"artillery_fire": 6.0,
+"infantry_shock": 1.9,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.65
+}
+},
+{
+"id": 61,
+"average_year": 1803,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.65,
+"land_morale": 3.5,
+"infantry_fire": 2.25,
+"cavalry_fire": 0.55,
+"artillery_fire": 8.0,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.675
+}
+},
+{
+"id": 62,
+"average_year": 1805,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.7,
+"land_morale": 3.5,
+"infantry_fire": 2.25,
+"cavalry_fire": 0.55,
+"artillery_fire": 8.0,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.675
+}
+},
+{
+"id": 63,
+"average_year": 1807,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.75,
+"land_morale": 3.5,
+"infantry_fire": 2.5,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.0,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.675
+}
+},
+{
+"id": 64,
+"average_year": 1809,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.8,
+"land_morale": 3.5,
+"infantry_fire": 2.5,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.0,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.7
+}
+},
+{
+"id": 65,
+"average_year": 1811,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.85,
+"land_morale": 3.5,
+"infantry_fire": 2.5,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.0,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.9
+}
+},
+{
+"id": 66,
+"average_year": 1813,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.9,
+"land_morale": 4.0,
+"infantry_fire": 2.5,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.1,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.925
+}
+},
+{
+"id": 67,
+"average_year": 1815,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 2.95,
+"land_morale": 4.0,
+"infantry_fire": 2.75,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.2,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.95
+}
+},
+{
+"id": 68,
+"average_year": 1820,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 3.0,
+"land_morale": 4.0,
+"infantry_fire": 2.75,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.3,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 0.975
+}
+},
+{
+"id": 69,
+"average_year": 1830,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 3.05,
+"land_morale": 4.0,
+"infantry_fire": 2.75,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.4,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 1.0
+}
+},
+{
+"id": 70,
+"average_year": 1840,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 3.1,
+"land_morale": 4.0,
+"infantry_fire": 2.75,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.5,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 1.1
+}
+},
+{
+"id": 71,
+"average_year": 1850,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 3.15,
+"land_morale": 4.0,
+"infantry_fire": 2.75,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.6,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 1.2
+}
+},
+{
+"id": 72,
+"average_year": 1880,
+"unlock_buildings": [],
+"unlock_units": [],
+"stats": {
+"military_tactics": 4.0,
+"supply_limit": 3.2,
+"land_morale": 4.0,
+"infantry_fire": 2.75,
+"cavalry_fire": 0.6,
+"artillery_fire": 8.7,
+"infantry_shock": 2.0,
+"cavalry_shock": 4.5,
+"artillery_shock": 1.2
+}
+}
+]
+},
+"ideas": {
+"press_gangs": {
+"id": "press_gangs",
+"name": "Bandas de reclutadores",
+"group": "naval_ideas",
+"trigger": {},
+"modifiers": {
+"global_ship_cost": -0.5
+}
+},
+"grand_navy": {
+"id": "grand_navy",
+"name": "Gran armada",
+"group": "naval_ideas",
+"trigger": {},
+"modifiers": {
+"naval_forcelimit_modifier": 1.0
+}
+},
+"sea_hawks": {
+"id": "sea_hawks",
+"name": "Lobos de mar",
+"group": "naval_ideas",
+"trigger": {},
+"modifiers": {
+"navy_tradition": 0.01
+}
+},
+"superior_seamanship": {
+"id": "superior_seamanship",
+"name": "Náutica superior",
+"group": "naval_ideas",
+"trigger": {},
+"modifiers": {
+"naval_morale": 1.0
+}
+},
+"naval_glory": {
+"id": "naval_glory",
+"name": "Gloria naval",
+"group": "naval_ideas",
+"trigger": {},
+"modifiers": {
+"prestige_from_naval": 1.0
+}
+},
+"excellent_shipwrights": {
+"id": "excellent_shipwrights",
+"name": "Armadores excelentes",
+"group": "naval_ideas",
+"trigger": {
+"naval_tech": 7
+},
+"modifiers": {
+"leader_naval_manuever": 2.0
+}
+},
+"naval_fighting_instruction": {
+"id": "naval_fighting_instruction",
+"name": "Instrucción en combate naval",
+"group": "naval_ideas",
+"trigger": {
+"naval_tech": 30
+},
+"modifiers": {
+"blockade_efficiency": 0.5
+}
+},
+"naval_provisioning": {
+"id": "naval_provisioning",
+"name": "Desgaste naval",
+"group": "naval_ideas",
+"trigger": {
+"naval_tech": 53
+},
+"modifiers": {
+"sea_repair": 1.0
+}
+},
+"grand_army": {
+"id": "grand_army",
+"name": "Gran ejército",
+"group": "land_ideas",
+"trigger": {},
+"modifiers": {
+"land_forcelimit_modifier": 0.33
+}
+},
+"military_drill": {
+"id": "military_drill",
+"name": "Instrucción militar",
+"group": "land_ideas",
+"trigger": {},
+"modifiers": {
+"land_morale": 1.0
+}
+},
+"engineer_corps": {
+"id": "engineer_corps",
+"name": "Cuerpo de ingenieros",
+"group": "land_ideas",
+"trigger": {},
+"modifiers": {
+"leader_siege": 1.0,
+"defensiveness": 0.25
+}
+},
+"battlefield_commisions": {
+"id": "battlefield_commisions",
+"name": "Méritos en combate",
+"group": "land_ideas",
+"trigger": {},
+"modifiers": {
+"army_tradition": 0.01
+}
+},
+"glorious_arms": {
+"id": "glorious_arms",
+"name": "Fuerzas gloriosas",
+"group": "land_ideas",
+"trigger": {},
+"modifiers": {
+"prestige_from_land": 1.0
+}
+},
+"national_conscripts": {
+"id": "national_conscripts",
+"name": "Levas nacionales",
+"group": "land_ideas",
+"trigger": {
+"land_tech": 7
+},
+"modifiers": {
+"global_manpower_modifier": 0.5
+}
+},
+"regimental_system": {
+"id": "regimental_system",
+"name": "Sistema regimental",
+"group": "land_ideas",
+"trigger": {
+"land_tech": 30
+},
+"modifiers": {
+"land_maintenance_modifier": -0.2
+}
+},
+"napoleonic_warfare": {
+"id": "napoleonic_warfare",
+"name": "Aprovechando los avances en la medicina y en la conservación de alimentos, ya podemos proporcionar a nuestros barcos provisiones que, además de durar más, previenen enfermedades como el escorbuto.",
+"group": "land_ideas",
+"trigger": {
+"land_tech": 53
+},
+"modifiers": {
+"discipline": 0.25
+}
+},
+"land_of_opportunity": {
+"id": "land_of_opportunity",
+"name": "Tierra de oportunidades",
+"group": "exploration_ideas",
+"trigger": {},
+"modifiers": {
+"global_colonial_growth": 0.33
+}
+},
+"merchant_adventures": {
+"id": "merchant_adventures",
+"name": "Aventuras comerciales",
+"group": "exploration_ideas",
+"trigger": {},
+"modifiers": {
+"merchant_cost": -0.33
+}
+},
+"colonial_ventures": {
+"id": "colonial_ventures",
+"name": "Aventuras coloniales",
+"group": "exploration_ideas",
+"trigger": {},
+"modifiers": {
+"colonists": 1.0
+}
+},
+"shrewd_commerce_practise": {
+"id": "shrewd_commerce_practise",
+"name": "Prácticas de comercio astuto",
+"group": "exploration_ideas",
+"trigger": {},
+"modifiers": {
+"merchant_compete_chance": 0.1
+}
+},
+"vice_roys": {
+"id": "vice_roys",
+"name": "Virreyes",
+"group": "exploration_ideas",
+"trigger": {},
+"modifiers": {
+"global_tariffs": 0.33
+}
+},
+"quest_for_the_new_world": {
+"id": "quest_for_the_new_world",
+"name": "En busca del Nuevo Mundo",
+"group": "exploration_ideas",
+"trigger": {
+"trade_tech": 7
+},
+"modifiers": {
+"may_explore": 1.0,
+"range": 0.5
+}
+},
+"scientific_revolution": {
+"id": "scientific_revolution",
+"name": "Revolución científica",
+"group": "exploration_ideas",
+"trigger": {
+"trade_tech": 30
+},
+"modifiers": {
+"technology_cost": -0.1
+}
+},
+"improved_foraging": {
+"id": "improved_foraging",
+"name": "Los ejércitos tradicionales han confiado en una rigurosa disciplina para mantener el orden en sus filas. Sin embargo, apelando al orgullo de la unidad se obtienen niveles aún más altos de disciplina.",
+"group": "exploration_ideas",
+"trigger": {
+"trade_tech": 53
+},
+"modifiers": {
+"land_attrition": -0.5
+}
+},
+"vetting": {
+"id": "vetting",
+"name": "Examen previo",
+"group": "state_business_ideas",
+"trigger": {},
+"modifiers": {
+"global_spy_defence": 0.3
+}
+},
+"bureaucracy": {
+"id": "bureaucracy",
+"name": "Burocracia",
+"group": "state_business_ideas",
+"trigger": {},
+"modifiers": {
+"global_tax_modifier": 0.1
+}
+},
+"national_bank": {
+"id": "national_bank",
+"name": "Banco nacional",
+"group": "state_business_ideas",
+"trigger": {},
+"modifiers": {
+"inflation_reduction": 0.1
+}
+},
+"national_trade_policy": {
+"id": "national_trade_policy",
+"name": "Política comercial nacional",
+"group": "state_business_ideas",
+"trigger": {},
+"modifiers": {
+"trade_efficiency": 0.1
+}
+},
+"espionage": {
+"id": "espionage",
+"name": "Espionaje",
+"group": "state_business_ideas",
+"trigger": {},
+"modifiers": {
+"spies": 1.0,
+"spy_efficiency": 0.1
+}
+},
+"bill_of_rights": {
+"id": "bill_of_rights",
+"name": "Carta de derechos",
+"group": "state_business_ideas",
+"trigger": {
+"production_tech": 7
+},
+"modifiers": {
+"global_revolt_risk": -2.0
+}
+},
+"smithian_economics": {
+"id": "smithian_economics",
+"name": "Economía de Adam Smith",
+"group": "state_business_ideas",
+"trigger": {
+"production_tech": 30
+},
+"modifiers": {
+"production_efficiency": 0.2
+}
+},
+"liberty_egalite_fraternity": {
+"id": "liberty_egalite_fraternity",
+"name": "Liberté, égalité, fraternité",
+"group": "state_business_ideas",
+"trigger": {
+"production_tech": 53
+},
+"modifiers": {
+"tolerance_heathen": 3.0,
+"tolerance_heretic": 3.0
+}
+},
+"ecumenism": {
+"id": "ecumenism",
+"name": "Ecumenismo",
+"group": "culture_ideas",
+"trigger": {},
+"modifiers": {
+"tolerance_heretic": 4.0
+}
+},
+"church_attendance_duty": {
+"id": "church_attendance_duty",
+"name": "Oficios religiosos obligatorios",
+"group": "culture_ideas",
+"trigger": {},
+"modifiers": {
+"stability_cost_modifier": -0.33
+}
+},
+"divine_supremacy": {
+"id": "divine_supremacy",
+"name": "Supremacía divina",
+"group": "culture_ideas",
+"trigger": {},
+"modifiers": {
+"missionaries": 0.5
+}
+},
+"patron_of_art": {
+"id": "patron_of_art",
+"name": "Mecenas de las artes",
+"group": "culture_ideas",
+"trigger": {},
+"modifiers": {}
+},
+"deus_vult": {
+"id": "deus_vult",
+"name": "Unam Sanctam",
+"group": "culture_ideas",
+"trigger": {},
+"modifiers": {
+"cb_on_religious_enemies": 1.0
+}
+},
+"humanist_tolerance": {
+"id": "humanist_tolerance",
+"name": "Tolerancia humanista",
+"group": "culture_ideas",
+"trigger": {
+"government_tech": 7
+},
+"modifiers": {
+"tolerance_heathen": 2.0
+}
+},
+"cabinet": {
+"id": "cabinet",
+"name": "Consejo de ministros",
+"group": "culture_ideas",
+"trigger": {
+"government_tech": 30
+},
+"modifiers": {
+"badboy": -1.0
+}
+},
+"revolution_and_counter": {
+"id": "revolution_and_counter",
+"name": "Tradicionalmente, no hemos podido combatir con eficacia en territorios que no dispusieran de un buen suministro de comida. Sin embargo, nuestras tropas han mejorado en lo que respecta a la recolección de comida, lo que permite el despliegue de ejércitos mayores.",
+"group": "culture_ideas",
+"trigger": {
+"government_tech": 53
+},
+"modifiers": {
+"cb_on_government_enemies": 1.0
+}
+}
+},
+"buildings": {
+"temple": {
+"id": "temple",
+"name": "Templo",
+"cost": 50.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 4,
+"modifiers": {
+"stability_cost": -4.0
+}
+},
+"courthouse": {
+"id": "courthouse",
+"name": "Palacio de justicia",
+"cost": 75.0,
+"time_days": 360,
+"previous": "temple",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 8,
+"modifiers": {
+"local_revolt_risk": -1.0
+}
+},
+"spy_agency": {
+"id": "spy_agency",
+"name": "Agencia de espionaje",
+"cost": 100.0,
+"time_days": 360,
+"previous": "courthouse",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 12,
+"modifiers": {
+"local_spy_defence": 0.5,
+"stability_cost": -2.0
+}
+},
+"town_hall": {
+"id": "town_hall",
+"name": "Ayuntamiento",
+"cost": 150.0,
+"time_days": 360,
+"previous": "spy_agency",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 19,
+"modifiers": {
+"local_tax_modifier": 0.25
+}
+},
+"college": {
+"id": "college",
+"name": "Facultad",
+"cost": 200.0,
+"time_days": 720,
+"previous": "town_hall",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 23,
+"modifiers": {
+"local_spy_defence": 0.25,
+"spies": 0.05
+}
+},
+"cathedral": {
+"id": "cathedral",
+"name": "Catedral",
+"cost": 300.0,
+"time_days": 720,
+"previous": "college",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 27,
+"modifiers": {
+"stability_investment": 10.0,
+"local_spy_defence": 0.25,
+"local_missionary_placement_chance": 0.01,
+"missionaries": 0.05
+}
+},
+"armory": {
+"id": "armory",
+"name": "Armería",
+"cost": 50.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 4,
+"modifiers": {
+"regiment_recruit_speed": -0.1,
+"local_regiment_cost": -0.05,
+"local_manpower": 0.05
+}
+},
+"training_fields": {
+"id": "training_fields",
+"name": "Campos de entrenamiento",
+"cost": 75.0,
+"time_days": 360,
+"previous": "armory",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 8,
+"modifiers": {
+"regiment_recruit_speed": -0.1,
+"local_regiment_cost": -0.05,
+"local_manpower": 0.05
+}
+},
+"barracks": {
+"id": "barracks",
+"name": "Cuartel",
+"cost": 100.0,
+"time_days": 360,
+"previous": "training_fields",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 12,
+"modifiers": {
+"local_regiment_cost": -0.1,
+"local_manpower": 0.25
+}
+},
+"regimental_camp": {
+"id": "regimental_camp",
+"name": "Campo del regimiento",
+"cost": 150.0,
+"time_days": 360,
+"previous": "barracks",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 19,
+"modifiers": {
+"local_manpower_modifier": 0.2
+}
+},
+"arsenal": {
+"id": "arsenal",
+"name": "Arsenal",
+"cost": 200.0,
+"time_days": 720,
+"previous": "regimental_camp",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 23,
+"modifiers": {
+"regiment_recruit_speed": -0.3,
+"local_manpower_modifier": 0.25
+}
+},
+"conscription_center": {
+"id": "conscription_center",
+"name": "Centro de conscripción",
+"cost": 300.0,
+"time_days": 720,
+"previous": "arsenal",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 27,
+"modifiers": {
+"local_manpower_modifier": 0.25,
+"land_forcelimit": 2.0
+}
+},
+"dock": {
+"id": "dock",
+"name": "Muelle",
+"cost": 50.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": true,
+"tech_branch": "naval",
+"tech_level": 4,
+"modifiers": {
+"local_ship_repair": 0.25,
+"local_production_efficiency": 0.25
+}
+},
+"drydock": {
+"id": "drydock",
+"name": "Dársena",
+"cost": 75.0,
+"time_days": 360,
+"previous": "dock",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": true,
+"tech_branch": "naval",
+"tech_level": 8,
+"modifiers": {
+"ship_recruit_speed": -0.1,
+"naval_forcelimit": 1.0
+}
+},
+"shipyard": {
+"id": "shipyard",
+"name": "Astillero",
+"cost": 100.0,
+"time_days": 360,
+"previous": "drydock",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": true,
+"tech_branch": "naval",
+"tech_level": 12,
+"modifiers": {
+"local_ship_cost": -0.1,
+"naval_forcelimit": 1.0
+}
+},
+"grand_shipyard": {
+"id": "grand_shipyard",
+"name": "Astillero mayor",
+"cost": 150.0,
+"time_days": 360,
+"previous": "shipyard",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": true,
+"tech_branch": "naval",
+"tech_level": 19,
+"modifiers": {
+"local_ship_cost": -0.1,
+"ship_recruit_speed": -0.1
+}
+},
+"naval_arsenal": {
+"id": "naval_arsenal",
+"name": "Arsenal naval",
+"cost": 200.0,
+"time_days": 720,
+"previous": "grand_shipyard",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": true,
+"tech_branch": "naval",
+"tech_level": 23,
+"modifiers": {
+"local_ship_cost": -0.2,
+"ship_recruit_speed": -0.2,
+"naval_forcelimit": 2.0
+}
+},
+"naval_base": {
+"id": "naval_base",
+"name": "Base naval",
+"cost": 300.0,
+"time_days": 720,
+"previous": "naval_arsenal",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": true,
+"tech_branch": "naval",
+"tech_level": 27,
+"modifiers": {
+"local_ship_cost": -0.2,
+"ship_recruit_speed": -0.2,
+"naval_forcelimit": 2.0
+}
+},
+"constable": {
+"id": "constable",
+"name": "Policía",
+"cost": 50.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "production",
+"tech_level": 4,
+"modifiers": {
+"direct_tax_percentage": 0.25
+}
+},
+"workshop": {
+"id": "workshop",
+"name": "Taller",
+"cost": 75.0,
+"time_days": 360,
+"previous": "constable",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "production",
+"tech_level": 8,
+"modifiers": {
+"tax_income": 1.0
+}
+},
+"counting_house": {
+"id": "counting_house",
+"name": "Contaduría",
+"cost": 100.0,
+"time_days": 360,
+"previous": "workshop",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "production",
+"tech_level": 13,
+"modifiers": {
+"local_production_efficiency": 0.25
+}
+},
+"treasury_office": {
+"id": "treasury_office",
+"name": "Tesorería",
+"cost": 150.0,
+"time_days": 360,
+"previous": "counting_house",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "production",
+"tech_level": 19,
+"modifiers": {
+"direct_tax_percentage": 0.25
+}
+},
+"mint": {
+"id": "mint",
+"name": "Ceca",
+"cost": 200.0,
+"time_days": 720,
+"previous": "treasury_office",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "production",
+"tech_level": 23,
+"modifiers": {
+"local_tax_modifier": 0.5
+}
+},
+"stock_exchange": {
+"id": "stock_exchange",
+"name": "Bolsa",
+"cost": 300.0,
+"time_days": 720,
+"previous": "mint",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "production",
+"tech_level": 27,
+"modifiers": {
+"tax_income": 5.0
+}
+},
+"marketplace": {
+"id": "marketplace",
+"name": "Mercado",
+"cost": 50.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "trade",
+"tech_level": 4,
+"modifiers": {
+"local_trade_income_modifier": 0.1
+}
+},
+"trade_depot": {
+"id": "trade_depot",
+"name": "Almacén comercial",
+"cost": 75.0,
+"time_days": 360,
+"previous": "marketplace",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "trade",
+"tech_level": 8,
+"modifiers": {
+"trade_income": 1.0
+}
+},
+"canal": {
+"id": "canal",
+"name": "Canal",
+"cost": 100.0,
+"time_days": 360,
+"previous": "trade_depot",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "trade",
+"tech_level": 12,
+"modifiers": {
+"local_trade_income_modifier": 0.1
+}
+},
+"road_network": {
+"id": "road_network",
+"name": "Red de carreteras",
+"cost": 150.0,
+"time_days": 360,
+"previous": "canal",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "trade",
+"tech_level": 19,
+"modifiers": {
+"trade_income": 1.0,
+"local_movement_speed": 0.1
+}
+},
+"post_office": {
+"id": "post_office",
+"name": "Oficina posta",
+"cost": 200.0,
+"time_days": 720,
+"previous": "road_network",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "trade",
+"tech_level": 23,
+"modifiers": {
+"global_trade_income_modifier": 0.01
+}
+},
+"customs_house": {
+"id": "customs_house",
+"name": "Aduana",
+"cost": 300.0,
+"time_days": 720,
+"previous": "post_office",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "trade",
+"tech_level": 27,
+"modifiers": {
+"trade_efficiency": 0.01
+}
+},
+"fort1": {
+"id": "fort1",
+"name": "Fuerte 1",
+"cost": 50.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 1,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 3,
+"modifiers": {
+"fort_level": 1.0,
+"local_missionary_placement_chance": 0.004,
+"supply_limit": 0.5
+}
+},
+"fort2": {
+"id": "fort2",
+"name": "Fuerte 2",
+"cost": 75.0,
+"time_days": 360,
+"previous": "fort1",
+"fort_level": 2,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 16,
+"modifiers": {
+"fort_level": 1.0,
+"local_missionary_placement_chance": 0.007,
+"supply_limit": 0.5
+}
+},
+"fort3": {
+"id": "fort3",
+"name": "Fuerte 3",
+"cost": 100.0,
+"time_days": 360,
+"previous": "fort2",
+"fort_level": 3,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 25,
+"modifiers": {
+"fort_level": 1.0,
+"local_missionary_placement_chance": 0.01,
+"supply_limit": 0.5
+}
+},
+"fort4": {
+"id": "fort4",
+"name": "Fuerte 4",
+"cost": 150.0,
+"time_days": 360,
+"previous": "fort3",
+"fort_level": 4,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 31,
+"modifiers": {
+"fort_level": 1.0,
+"local_missionary_placement_chance": 0.014,
+"supply_limit": 0.5
+}
+},
+"fort5": {
+"id": "fort5",
+"name": "Fuerte 5",
+"cost": 200.0,
+"time_days": 720,
+"previous": "fort4",
+"fort_level": 5,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 40,
+"modifiers": {
+"fort_level": 1.0,
+"local_defensiveness": 1.0,
+"local_missionary_placement_chance": 0.017,
+"supply_limit": 1.0
+}
+},
+"fort6": {
+"id": "fort6",
+"name": "Fuerte 6",
+"cost": 300.0,
+"time_days": 720,
+"previous": "fort5",
+"fort_level": 6,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 50,
+"modifiers": {
+"fort_level": 1.0,
+"local_defensiveness": 1.0,
+"local_missionary_placement_chance": 0.02,
+"supply_limit": 1.0
+}
+},
+"tax_assessor": {
+"id": "tax_assessor",
+"name": "Tasador de Hacienda",
+"cost": 1000.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": true,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 31,
+"modifiers": {
+"inflation_reduction": 0.05
+}
+},
+"embassy": {
+"id": "embassy",
+"name": "Embajada",
+"cost": 500.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": true,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 6,
+"modifiers": {
+"diplomats": 1.0,
+"badboy": -0.4
+}
+},
+"glorious_monument": {
+"id": "glorious_monument",
+"name": "Monumento glorioso",
+"cost": 1000.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": true,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 27,
+"modifiers": {}
+},
+"march": {
+"id": "march",
+"name": "Marca",
+"cost": 500.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": true,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 10,
+"modifiers": {
+"local_defensiveness": 2.0,
+"local_manpower": 0.5
+}
+},
+"grain_depot": {
+"id": "grain_depot",
+"name": "Almacén de grano",
+"cost": 1000.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": true,
+"coastal_only": false,
+"tech_branch": "production",
+"tech_level": 31,
+"modifiers": {
+"land_forcelimit_modifier": 0.2,
+"land_maintenance_modifier": -0.2
+}
+},
+"royal_palace": {
+"id": "royal_palace",
+"name": "Palacio real",
+"cost": 1000.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": true,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 32,
+"modifiers": {}
+},
+"war_college": {
+"id": "war_college",
+"name": "Escuela de guerra",
+"cost": 1000.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": true,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 29,
+"modifiers": {
+"army_tradition": 0.01
+}
+},
+"admiralty": {
+"id": "admiralty",
+"name": "Almirantazgo",
+"cost": 1000.0,
+"time_days": 360,
+"previous": "",
+"fort_level": 0,
+"one_per_country": true,
+"coastal_only": false,
+"tech_branch": "naval",
+"tech_level": 29,
+"modifiers": {
+"navy_tradition": 0.01
+}
+},
+"refinery": {
+"id": "refinery",
+"name": "Refinería",
+"cost": 1000.0,
+"time_days": 1800,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "trade",
+"tech_level": 14,
+"modifiers": {
+"trade_tech_investment": 5.0,
+"population_growth": 0.01
+}
+},
+"wharf": {
+"id": "wharf",
+"name": "Fábrica de suministros navales",
+"cost": 1000.0,
+"time_days": 1800,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": true,
+"tech_branch": "naval",
+"tech_level": 15,
+"modifiers": {
+"naval_tech_investment": 5.0,
+"population_growth": 0.01
+}
+},
+"weapons": {
+"id": "weapons",
+"name": "Fábrica de armas",
+"cost": 1000.0,
+"time_days": 1800,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "land",
+"tech_level": 15,
+"modifiers": {
+"land_tech_investment": 5.0,
+"population_growth": 0.01
+}
+},
+"textile": {
+"id": "textile",
+"name": "Fábrica textil",
+"cost": 1000.0,
+"time_days": 1800,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "production",
+"tech_level": 14,
+"modifiers": {
+"production_tech_investment": 5.0,
+"population_growth": 0.01
+}
+},
+"fine_arts_academy": {
+"id": "fine_arts_academy",
+"name": "Academia de bellas artes",
+"cost": 1000.0,
+"time_days": 1800,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 21,
+"modifiers": {
+"stability_investment": 5.0,
+"population_growth": 0.01
+}
+},
+"university": {
+"id": "university",
+"name": "Universidad",
+"cost": 1000.0,
+"time_days": 1800,
+"previous": "",
+"fort_level": 0,
+"one_per_country": false,
+"coastal_only": false,
+"tech_branch": "government",
+"tech_level": 16,
+"modifiers": {
+"government_tech_investment": 5.0,
+"population_growth": 0.01
+}
+}
+},
+"religions": {
+"catholic": {
+"id": "catholic",
+"name": "Catolicismo",
+"group": "christian",
+"color": [
+204,
+204,
+0
+],
+"stability_cost": 20.0,
+"country_modifiers": {
+"colonists": 1.0,
+"colonist_placement_chance": 0.2,
+"diplomats": 2.0,
+"missionaries": 0.25,
+"missionary_placement_chance": 0.05,
+"tolerance_heretic": -1.0
+},
+"allowed_conversion": [
+"reformed",
+"protestant"
+]
+},
+"protestant": {
+"id": "protestant",
+"name": "Protestantismo",
+"group": "christian",
+"color": [
+0,
+0,
+178
+],
+"stability_cost": 30.0,
+"country_modifiers": {
+"production_efficiency": 0.1,
+"global_tax_modifier": 0.1,
+"colonists": 0.5,
+"diplomats": 1.0,
+"missionaries": 0.2,
+"missionary_placement_chance": 0.05,
+"tolerance_heretic": 1.0
+},
+"allowed_conversion": [
+"reformed",
+"catholic"
+]
+},
+"reformed": {
+"id": "reformed",
+"name": "Reformismo",
+"group": "christian",
+"color": [
+76,
+76,
+229
+],
+"stability_cost": 30.0,
+"country_modifiers": {
+"trade_efficiency": 0.1,
+"global_tax_modifier": -0.1,
+"colonists": 1.0,
+"global_colonial_growth": 0.1,
+"diplomats": 1.0,
+"missionaries": 0.2,
+"missionary_placement_chance": 0.045,
+"tolerance_heretic": 1.0
+},
+"allowed_conversion": [
+"protestant",
+"catholic"
+]
+},
+"orthodox": {
+"id": "orthodox",
+"name": "Crist. ortodoxo",
+"group": "christian",
+"color": [
+178,
+127,
+0
+],
+"stability_cost": 15.0,
+"country_modifiers": {
+"colonists": 1.0,
+"missionaries": 0.25,
+"missionary_placement_chance": 0.05
+},
+"allowed_conversion": []
+},
+"sunni": {
+"id": "sunni",
+"name": "Islamismo suní",
+"group": "muslim",
+"color": [
+0,
+153,
+0
+],
+"stability_cost": 20.0,
+"country_modifiers": {
+"missionaries": 0.25,
+"missionary_placement_chance": 0.05
+},
+"allowed_conversion": []
+},
+"shiite": {
+"id": "shiite",
+"name": "Chiísmo",
+"group": "muslim",
+"color": [
+0,
+204,
+0
+],
+"stability_cost": 20.0,
+"country_modifiers": {
+"global_tax_modifier": -0.2,
+"land_morale": 0.5,
+"missionaries": 0.25,
+"missionary_placement_chance": 0.045,
+"tolerance_heathen": -1.0
+},
+"allowed_conversion": []
+},
+"buddhism": {
+"id": "buddhism",
+"name": "Budismo",
+"group": "eastern",
+"color": [
+204,
+76,
+0
+],
+"stability_cost": 15.0,
+"country_modifiers": {
+"missionaries": 0.2,
+"missionary_placement_chance": 0.05,
+"tolerance_heretic": 2.0,
+"tolerance_heathen": 1.0
+},
+"allowed_conversion": []
+},
+"hinduism": {
+"id": "hinduism",
+"name": "Hinduismo",
+"group": "eastern",
+"color": [
+0,
+204,
+204
+],
+"stability_cost": 25.0,
+"country_modifiers": {
+"global_tax_modifier": 0.05,
+"missionaries": 0.2,
+"missionary_placement_chance": 0.059,
+"tolerance_heretic": 1.0
+},
+"allowed_conversion": []
+},
+"confucianism": {
+"id": "confucianism",
+"name": "Confucianismo",
+"group": "eastern",
+"color": [
+204,
+0,
+204
+],
+"stability_cost": 15.0,
+"country_modifiers": {
+"missionaries": 0.15,
+"missionary_placement_chance": 0.034,
+"tolerance_heretic": 2.0,
+"tolerance_heathen": 1.0
+},
+"allowed_conversion": []
+},
+"shinto": {
+"id": "shinto",
+"name": "Sintoísmo",
+"group": "eastern",
+"color": [
+204,
+0,
+0
+],
+"stability_cost": 15.0,
+"country_modifiers": {
+"land_morale": 0.5,
+"global_tax_modifier": -0.2,
+"missionaries": 0.2,
+"missionary_placement_chance": 0.034,
+"tolerance_heathen": -1.0
+},
+"allowed_conversion": []
+},
+"animism": {
+"id": "animism",
+"name": "Animismo",
+"group": "pagan",
+"color": [
+127,
+0,
+0
+],
+"stability_cost": 10.0,
+"country_modifiers": {
+"missionary_placement_chance": 0.084,
+"tolerance_heretic": 2.0
+},
+"allowed_conversion": []
+},
+"shamanism": {
+"id": "shamanism",
+"name": "Chamanismo",
+"group": "pagan",
+"color": [
+127,
+76,
+76
+],
+"stability_cost": 10.0,
+"country_modifiers": {
+"missionary_placement_chance": 0.084,
+"tolerance_heretic": 2.0
+},
+"allowed_conversion": []
+}
+},
+"policies": [
+{
+"id": "centralization_decentralization",
+"left_name": "Centralización",
+"right_name": "Descentralización",
+"linear": {
+"max_war_exhaustion": -0.4,
+"global_tax_modifier": -0.04,
+"production_efficiency": -0.03,
+"spy_efficiency": -0.05,
+"global_spy_defence": -0.01
+},
+"left_specific": {
+"inflation_reduction": 0.01
+},
+"right_specific": {}
+},
+{
+"id": "aristocracy_plutocracy",
+"left_name": "Aristocracia",
+"right_name": "Plutocracia",
+"linear": {
+"cavalry_cost": 0.05
+},
+"left_specific": {
+"diplomats": 0.6,
+"leader_shock": 0.2,
+"global_regiment_cost": -0.01
+},
+"right_specific": {
+"spies": 0.4,
+"merchants": 0.2,
+"trade_efficiency": 0.01,
+"merchant_placement_chance": 0.04
+}
+},
+{
+"id": "serfdom_freesubjects",
+"left_name": "Servidumbre",
+"right_name": "Súbditos Libres",
+"linear": {
+"infantry_cost": 0.06,
+"land_morale": 0.04,
+"global_spy_defence": 0.025,
+"government_tech_cost_modifier": -0.04,
+"production_tech_cost_modifier": -0.04,
+"trade_tech_cost_modifier": -0.04,
+"naval_tech_cost_modifier": -0.04,
+"land_tech_cost_modifier": -0.04,
+"stability_cost_modifier": 0.05,
+"galley_cost": 0.025
+},
+"left_specific": {},
+"right_specific": {}
+},
+{
+"id": "innovative_narrowminded",
+"left_name": "Innovación",
+"right_name": "Estrechez de Miras",
+"linear": {
+"stability_cost_modifier": -0.05,
+"max_war_exhaustion": -0.4,
+"technology_cost": 0.03,
+"missionaries": 0.2
+},
+"left_specific": {},
+"right_specific": {
+"global_colonial_growth": 0.05,
+"global_spy_defence": 0.02
+}
+},
+{
+"id": "mercantilism_freetrade",
+"left_name": "Mercantilismo",
+"right_name": "Libre Comercio",
+"linear": {
+"global_spy_defence": -0.04,
+"merchant_cost": -0.05
+},
+"left_specific": {
+"spies": 0.2,
+"merchant_compete_chance": -0.05,
+"modifier_province_owner_trade_chance": 0.25,
+"trade_range_modifier": -0.04
+},
+"right_specific": {
+"merchant_compete_chance": 0.05,
+"modifier_province_owner_trade_chance": -0.06,
+"trade_range_modifier": 0.04,
+"trade_efficiency": 0.01,
+"merchants": 0.4
+}
+},
+{
+"id": "offensive_defensive",
+"left_name": "Ofensiva",
+"right_name": "Defensiva",
+"linear": {
+"artillery_cost": -0.05,
+"land_morale": -0.02,
+"defensiveness": 0.05
+},
+"left_specific": {
+"leader_shock": 0.25
+},
+"right_specific": {
+"leader_siege": 0.25
+}
+},
+{
+"id": "land_naval",
+"left_name": "Tierra",
+"right_name": "Armada",
+"linear": {
+"infantry_cost": 0.05,
+"cavalry_cost": 0.05,
+"bigship_cost": -0.05,
+"galley_cost": -0.025,
+"lightship_cost": -0.05,
+"global_tariffs": 0.05,
+"global_manpower_modifier": -0.05,
+"colonist_cost": -0.05
+},
+"left_specific": {
+"land_morale": 0.02,
+"land_forcelimit_modifier": 0.05
+},
+"right_specific": {
+"naval_morale": 0.02,
+"naval_forcelimit_modifier": 0.05
+}
+},
+{
+"id": "quality_quantity",
+"left_name": "Calidad",
+"right_name": "Cantidad",
+"linear": {
+"infantry_cost": -0.025,
+"discipline": -0.02,
+"global_manpower_modifier": 0.025
+},
+"left_specific": {
+"leader_fire": 0.25
+},
+"right_specific": {
+"reinforce_speed": 0.05
+}
+}
+],
+"advisors": {
+"philosopher": {
+"id": "philosopher",
+"name": "Filósofo",
+"modifiers": {
+"prestige": 0.005
+}
+},
+"natural_scientist": {
+"id": "natural_scientist",
+"name": "Naturalista",
+"modifiers": {
+"production_tech_investment": 3.0
+}
+},
+"artist": {
+"id": "artist",
+"name": "Artista",
+"modifiers": {
+"stability_investment": 3.0
+}
+},
+"statesman": {
+"id": "statesman",
+"name": "Estadista",
+"modifiers": {
+"government_tech_investment": 3.0
+}
+},
+"treasurer": {
+"id": "treasurer",
+"name": "Tesorero",
+"modifiers": {
+"trade_tech_investment": 3.0
+}
+},
+"naval_reformer": {
+"id": "naval_reformer",
+"name": "Reformista de la armada",
+"modifiers": {
+"naval_tech_investment": 3.0,
+"naval_tradition_cost": 0.1
+}
+},
+"army_reformer": {
+"id": "army_reformer",
+"name": "Reformista del ejército",
+"modifiers": {
+"land_tech_investment": 3.0,
+"army_tradition_cost": 0.1
+}
+},
+"trader": {
+"id": "trader",
+"name": "Mercader",
+"modifiers": {
+"merchant_compete_chance": 0.02,
+"naval_tradition_cost": 0.05
+}
+},
+"theologian": {
+"id": "theologian",
+"name": "Teólogo",
+"modifiers": {
+"missionary_placement_chance": 0.005
+}
+},
+"spymaster": {
+"id": "spymaster",
+"name": "Jefe de espionaje",
+"modifiers": {
+"spy_efficiency": 0.02
+}
+},
+"colonial_governor": {
+"id": "colonial_governor",
+"name": "Gober. colonial",
+"modifiers": {
+"global_tariffs": 0.02,
+"naval_tradition_cost": 0.05
+}
+},
+"diplomat": {
+"id": "diplomat",
+"name": "Diplomático",
+"modifiers": {
+"badboy": -0.05
+}
+},
+"sheriff": {
+"id": "sheriff",
+"name": "Alguacil",
+"modifiers": {
+"global_tax_modifier": 0.01
+}
+},
+"high_judge": {
+"id": "high_judge",
+"name": "Juez supremo",
+"modifiers": {
+"global_revolt_risk": -0.3
+}
+},
+"alderman": {
+"id": "alderman",
+"name": "Concejal",
+"modifiers": {
+"production_efficiency": 0.01
+}
+},
+"colonel": {
+"id": "colonel",
+"name": "Coronel",
+"modifiers": {
+"merc_maintenance_modifier": -0.05,
+"army_tradition_cost": 0.1
+}
+},
+"collector": {
+"id": "collector",
+"name": "Recaudador",
+"modifiers": {
+"trade_efficiency": 0.01,
+"naval_tradition_cost": 0.05
+}
+},
+"master_of_mint": {
+"id": "master_of_mint",
+"name": "Maestro acuñador",
+"modifiers": {
+"inflation_reduction": 0.02
+}
+},
+"banker": {
+"id": "banker",
+"name": "Banquero",
+"modifiers": {
+"interest": -0.01
+}
+},
+"lord_proprietor": {
+"id": "lord_proprietor",
+"name": "Encomendero",
+"modifiers": {
+"global_colonial_growth": 0.02,
+"naval_tradition_cost": 0.05
+}
+},
+"pioneer": {
+"id": "pioneer",
+"name": "Pionero",
+"modifiers": {
+"colonist_placement_chance": 0.04,
+"naval_tradition_cost": 0.05
+}
+},
+"grand_admiral": {
+"id": "grand_admiral",
+"name": "Gran almirante",
+"modifiers": {
+"naval_morale": 0.05,
+"naval_tradition_cost": 0.1
+}
+},
+"naval_organiser": {
+"id": "naval_organiser",
+"name": "Organizador naval",
+"modifiers": {
+"naval_forcelimit_modifier": 0.06,
+"naval_tradition_cost": 0.1
+}
+},
+"navigator": {
+"id": "navigator",
+"name": "Navegante",
+"modifiers": {
+"range": 0.05,
+"naval_tradition_cost": 0.1
+}
+},
+"rear_admiral": {
+"id": "rear_admiral",
+"name": "Contraalmirante",
+"modifiers": {
+"navy_tradition": 0.001,
+"naval_tradition_cost": 0.1
+}
+},
+"privateer": {
+"id": "privateer",
+"name": "Corsario",
+"modifiers": {
+"blockade_efficiency": 0.2,
+"naval_tradition_cost": 0.1
+}
+},
+"sergeant_major_general": {
+"id": "sergeant_major_general",
+"name": "Suboficial general",
+"modifiers": {
+"army_tradition": 0.001,
+"army_tradition_cost": 0.1
+}
+},
+"grand_captain": {
+"id": "grand_captain",
+"name": "Gran capitán",
+"modifiers": {
+"land_morale": 0.05,
+"army_tradition_cost": 0.1
+}
+},
+"army_organiser": {
+"id": "army_organiser",
+"name": "Organizador de ejércitos",
+"modifiers": {
+"land_forcelimit_modifier": 0.06,
+"army_tradition_cost": 0.1
+}
+},
+"commandant": {
+"id": "commandant",
+"name": "Comandante",
+"modifiers": {
+"discipline": 0.02,
+"army_tradition_cost": 0.1
+}
+},
+"quartermaster": {
+"id": "quartermaster",
+"name": "Intendente",
+"modifiers": {
+"reinforce_speed": 0.05,
+"army_tradition_cost": 0.1
+}
+},
+"recruitmaster": {
+"id": "recruitmaster",
+"name": "Reclutador",
+"modifiers": {
+"global_manpower_modifier": 0.04,
+"army_tradition_cost": 0.1
+}
+},
+"fortification_expert": {
+"id": "fortification_expert",
+"name": "Ingeniero militar",
+"modifiers": {
+"defensiveness": 0.1,
+"army_tradition_cost": 0.1
+}
+},
+"inquisitor": {
+"id": "inquisitor",
+"name": "Inquisidor",
+"modifiers": {
+"global_spy_defence": 0.04
+}
+},
+"ambassador": {
+"id": "ambassador",
+"name": "Embajador",
+"modifiers": {
+"diplomatic_skill": 0.5
+}
+}
+},
+"defines": {
+"tech_base_year_mult": 210.0,
+"tech_ahead_penalty": 0.2,
+"tech_province_table": [
+0.5,
+0.5,
+0.6,
+0.7,
+0.75,
+0.8,
+0.9,
+0.95,
+1.0
+],
+"tech_province_slope": 0.0125,
+"missionary_cost": 25.0,
+"missionary_maintenance": 5.0,
+"missionary_time_days": 365,
+"missionary_base_chance": 0.08,
+"advisor_hire_cost_per_skill": 10.0,
+"advisor_monthly_cost_per_skill": 0.5,
+"policy_cooldown_years": 10,
+"years_of_nationalism": 30
+}
+}
